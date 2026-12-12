@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>次の学習指導要領 変化の地図（校内向け）</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=BIZ+UDPMincho:wght@400;700&family=Shippori+Mincho+B1:wght@600;800&display=swap">
+<title>CURRICULUM NEXT｜次の学習指導要領ニュース</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Noto+Sans+JP:wght@500;700;900&family=Oswald:wght@500;700&display=swap">
 <style>
-:root{--paper:#f6f3ec;--card:#fff;--ink:#1f2430;--ink2:#4b5361;--ink3:#7a8290;--rule:#e0dacd;
- --blue:#2d6fb8;--red:#c2452d;--green:#1f7a4d;--brown:#7a5a12;--purple:#8a4fa8;--gray:#5b6b82;
- --old:#eef0f3;--new:#e5f4eb;--ex:#fdf4dc;}
+:root{--paper:#f4f4f5;--card:#fff;--ink:#1f2430;--ink2:#0b0b0c;--ink3:#7a8290;--rule:#dedede;
+ --blue:#1858d6;--red:#d7192d;--green:#0a8a52;--brown:#0b0b0c;--purple:#6b3fd4;--gray:#0b0b0c;
+ --old:#eef0f3;--new:#e5f4eb;--ex:#ffffff;}
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:"BIZ UDPGothic","Hiragino Sans","Yu Gothic",sans-serif;font-size:19px;line-height:1.8;font-feature-settings:"palt"}
 button{font:inherit;cursor:pointer}
@@ -79,12 +79,12 @@ h2{font-size:24px;margin:26px 0 10px}
 .scene .lab{display:inline-block;background:var(--brown);color:#fff;font-size:14px;border-radius:4px;padding:1px 8px;margin-right:6px}
 .scene h3{margin:0 0 10px;font-size:18.5px;color:var(--brown)}
 .steps{list-style:none;margin:0;padding:0;position:relative}
-.steps li{position:relative;padding:0 0 12px 22px;border-left:3px solid #e6cf92;margin-left:8px}
+.steps li{position:relative;padding:0 0 12px 22px;border-left:3px solid #0b0b0c;margin-left:8px}
 .steps li:last-child{border-left-color:transparent}
 .steps li::before{content:"";position:absolute;left:-9px;top:4px;width:15px;height:15px;border-radius:50%;background:var(--brown)}
 .steps b{display:block;font-size:15.5px;color:var(--brown)}
 .chat .bub{display:flex;gap:8px;margin:8px 0}
-.chat .who{flex:none;width:44px;height:44px;border-radius:50%;background:#fff;border:2px solid #e6cf92;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;color:var(--brown)}
+.chat .who{flex:none;width:44px;height:44px;border-radius:50%;background:#fff;border:2px solid #0b0b0c;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;color:var(--brown)}
 .chat .say{background:#fff;border-radius:4px 14px 14px 14px;padding:8px 12px;font-size:17px}
 .scene .nt{font-size:14px;color:var(--ink3);margin:8px 0 0}
 details.more{background:var(--card);border:1px solid var(--rule);border-radius:14px;margin:16px 0;padding:0 16px}
@@ -109,25 +109,25 @@ details.more div{padding:0 0 14px;font-size:17px}
 .pick button.on{border-color:var(--blue);background:var(--blue);color:#fff}
 .jt{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;overflow:hidden;font-size:17px}
 .jt td,.jt th{padding:7px 10px;border-bottom:1px solid var(--rule);text-align:left}
-.jt th{background:#f1ede3;font-size:15px}
+.jt th{background:#ececee;font-size:15px}
 .jt .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .jt .d{font-weight:700;white-space:nowrap}
 .jt .dn{color:var(--red)} .jt .up{color:var(--green)}
 .jt tr.cl{cursor:pointer} .jt tr.cl:hover td{background:#faf8f2}
 .jt .barc{width:30%}
-.mbar{height:12px;border-radius:6px;background:#e6e0d3;position:relative}
+.mbar{height:12px;border-radius:6px;background:#e6e6e9;position:relative}
 .mbar span{position:absolute;left:0;top:0;bottom:0;border-radius:6px;background:var(--blue)}
 .tot{font-size:16px;color:var(--ink2);margin:8px 2px}
 /* 1週間 */
 .wk{display:grid;grid-template-columns:44px repeat(5,1fr);gap:6px;background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:12px;font-size:18px}
 .wk>*{border-radius:10px;padding:8px 2px;text-align:center;min-height:48px;display:flex;align-items:center;justify-content:center;line-height:1.25}
 .wk .hd{font-weight:700;color:var(--ink3);background:none}
-.wk .em{background:repeating-linear-gradient(45deg,#f3f0e8,#f3f0e8 6px,#ece7dc 6px,#ece7dc 12px);color:var(--ink3);font-size:14px}
+.wk .em{background:repeating-linear-gradient(45deg,#efeff1,#efeff1 6px,#e6e6e9 6px,#e6e6e9 12px);color:var(--ink3);font-size:14px}
 .wk .s{background:var(--old)}
 .wk button{border:none;font:inherit;color:inherit;cursor:pointer;transition:transform .15s,box-shadow .15s}
 .wk button:hover{transform:translateY(-3px);box-shadow:0 6px 14px rgba(0,0,0,.14)}
 .wk button.sel{outline:3px solid var(--blue);outline-offset:1px}
-.wkhint{display:inline-block;background:#fff6d8;border:2px solid #e6cf92;border-radius:20px;padding:4px 14px;font-weight:700;color:var(--brown);margin:4px 0 10px;animation:nudge 1.6s ease-in-out 3}
+.wkhint{display:inline-block;background:#ffffff;border:2px solid #0b0b0c;border-radius:20px;padding:4px 14px;font-weight:700;color:var(--brown);margin:4px 0 10px;animation:nudge 1.6s ease-in-out 3}
 @keyframes nudge{0%,100%{transform:none}50%{transform:translateY(-4px)}}
 .wk .jo{background:var(--green);color:#fff;font-weight:700}
 .wk .ke{background:var(--purple);color:#fff;font-weight:700}
@@ -145,7 +145,7 @@ details.more div{padding:0 0 14px;font-size:17px}
 .mbtn button.ok{background:var(--green);border-color:var(--green);color:#fff}
 .mbtn button.ng{background:#eee;color:#999}
 .ans{border-radius:14px;padding:12px 16px;margin:6px 0;animation:fade .3s}
-.ans.good{background:var(--new)} .ans.bad{background:#fbe8e2}
+.ans.good{background:var(--new)} .ans.bad{background:#ffffff}
 .dots{display:flex;gap:6px;margin:6px 0 10px}
 .dots i{width:12px;height:12px;border-radius:50%;background:var(--rule)}
 .dots i.c{background:var(--green)} .dots i.x{background:var(--red)} .dots i.now{outline:3px solid var(--blue)}
@@ -161,7 +161,7 @@ details.more div{padding:0 0 14px;font-size:17px}
 .qz .op{display:flex;flex-direction:column;gap:6px;margin-top:8px}
 .qz .op button{text-align:left;border:2px solid var(--rule);background:#fff;border-radius:12px;padding:9px 14px}
 .qz .op button.ok{background:var(--green);color:#fff;border-color:var(--green)}
-.qz .op button.ng{background:#fbe8e2;border-color:var(--red)}
+.qz .op button.ng{background:#ffffff;border-color:var(--red)}
 .score{font-size:23px;font-weight:700}
 footer{max-width:1080px;margin:0 auto;padding:0 14px 40px;font-size:14.5px;color:var(--ink3)}
 .toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--ink);color:#fff;border-radius:24px;padding:8px 18px;font-size:16px;opacity:0;transition:opacity .3s;pointer-events:none;z-index:50}
@@ -181,10 +181,10 @@ footer{max-width:1080px;margin:0 auto;padding:0 14px 40px;font-size:14.5px;color
 @media print{.bar,.toast{display:none}}
 
 /* 答申の原文 */
-.quote{position:relative;background:#fffdf6;border:1px solid #e6dcc0;border-radius:6px 16px 16px 16px;padding:18px 20px 14px 56px;margin:18px 0;box-shadow:0 2px 0 #efe6cc;animation:fade .4s ease both}
-.quote::before{content:"“";position:absolute;left:14px;top:-4px;font-size:64px;color:#d9c27a;font-family:Georgia,serif;line-height:1}
+.quote{position:relative;background:#f4f4f5;border:1px solid #e6dcc0;border-radius:6px 16px 16px 16px;padding:18px 20px 14px 56px;margin:18px 0;box-shadow:0 2px 0 #efe6cc;animation:fade .4s ease both}
+.quote::before{content:"“";position:absolute;left:14px;top:-4px;font-size:64px;color:#0b0b0c;font-family:Georgia,serif;line-height:1}
 .quote .qh{font-size:15px;font-weight:700;color:var(--brown);letter-spacing:.05em;margin-bottom:6px}
-.quote .qt{font-size:19.5px;line-height:1.85;font-family:"BIZ UDPMincho","Hiragino Mincho ProN","Yu Mincho",serif}
+.quote .qt{font-size:19.5px;line-height:1.85;font-family:"BIZ UDPGothic","Noto Sans JP",sans-serif}
 .quote .qt mark{background:linear-gradient(transparent 55%,#ffe27a 55%);background-size:0 100%;background-repeat:no-repeat;animation:mark 1.1s .5s ease forwards;color:inherit}
 @keyframes mark{to{background-size:100% 100%}}
 .quote .qs{font-size:14px;color:var(--ink3);margin-top:8px}
@@ -199,7 +199,7 @@ footer{max-width:1080px;margin:0 auto;padding:0 14px 40px;font-size:14.5px;color
 .sheet .x{margin-left:auto;border:none;background:var(--old);border-radius:50%;width:44px;height:44px;font-size:22px;cursor:pointer}
 .sheet .num{display:flex;align-items:baseline;gap:10px;margin:14px 0 4px;font-size:18px}
 .sheet .num b{font-size:34px}
-.sheet .num .d{font-weight:700;color:var(--red,#c2452d);font-size:22px}
+.sheet .num .d{font-weight:700;color:var(--red,#d7192d);font-size:22px}
 .sheet .one{margin:10px 0}
 .sheet ul{margin:6px 0;padding-left:1.2em;font-size:18px}
 .sheet .quote{margin:14px 0}
@@ -214,7 +214,7 @@ button,[data-go],summary,.checks li{cursor:pointer}
 .btn:active{transform:translateY(2px);box-shadow:0 1px 0 rgba(0,0,0,.18)}
 .mbtn button,.pick button,.qz .op button{box-shadow:0 3px 0 var(--rule)}
 .mbtn button:hover,.pick button:hover,.qz .op button:hover,.mbtn button:focus-visible,.qz .op button:focus-visible{transform:translateY(-2px);border-color:var(--blue);box-shadow:0 5px 0 var(--rule),0 0 0 4px rgba(45,111,184,.2);background:#f4f8fd}
-.mbtn button.y:hover{border-color:var(--red);background:#fdf3f0}
+.mbtn button.y:hover{border-color:var(--red);background:#ffffff}
 .lk button,.st{box-shadow:0 3px 0 var(--rule);border-width:2px}
 .lk button:hover,.st:hover,.lk button:focus-visible,.st:focus-visible{transform:translateY(-3px);border-color:var(--blue);box-shadow:0 6px 0 var(--rule),0 0 0 4px rgba(45,111,184,.2)}
 .lk button:hover .t{color:var(--blue)}
@@ -239,7 +239,7 @@ details.more[open] summary::after{content:"押すと閉じます"}
 details.more summary:hover{background:#eef4fb}
 .checks li:hover{border-color:var(--green);background:#f3faf5}
 /* 読むだけの文：枠を細く平らに */
-.mq{box-shadow:none;border:none;background:#fbfaf6;border-left:6px solid var(--rule);border-radius:4px 14px 14px 4px}
+.mq{box-shadow:none;border:none;background:#fafafa;border-left:6px solid var(--rule);border-radius:4px 14px 14px 4px}
 .mq .lbl{display:inline-block;font-size:14px;font-weight:700;color:var(--ink3);margin-right:8px}
 /* 問い：大きく・はっきり */
 .qbig{display:flex;align-items:center;gap:12px;margin:18px 0 4px;font-size:23px;font-weight:700;color:var(--ink);line-height:1.5}
@@ -272,11 +272,11 @@ details.more summary:hover{background:#eef4fb}
 .km{margin-top:auto;padding-top:6px;font-size:15.5px;font-weight:700;color:var(--blue)}
 .kc:hover .km{text-decoration:underline}
 /* ◯ってなに */
-.what{background:#fdf1ee;border:2px solid #f0c9bd;border-radius:16px;padding:14px 18px;margin:8px 0 14px;max-width:820px}
+.what{background:#ffffff;border:2px solid #d7192d;border-radius:16px;padding:14px 18px;margin:8px 0 14px;max-width:820px}
 .what .wq{display:block;font-size:21px;color:var(--red);margin-bottom:4px}
 .what p{margin:4px 0}
 .what .three{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
-.what .three span{background:#fff;border:1px solid #f0c9bd;border-radius:20px;padding:2px 12px;font-weight:700;font-size:16.5px}
+.what .three span{background:#fff;border:1px solid #d7192d;border-radius:20px;padding:2px 12px;font-weight:700;font-size:16.5px}
 /* クイズ */
 .qbar{position:sticky;top:96px;z-index:5;display:flex;gap:18px;font-weight:700;background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:8px 14px;overflow:hidden;margin:6px 0 4px}
 .qbar i{position:absolute;left:0;bottom:0;height:5px;background:var(--green);transition:width .3s}
@@ -286,11 +286,11 @@ details.more summary:hover{background:#eef4fb}
 .qz{position:relative;padding:18px 18px 16px}
 .qz .qno{display:inline-block;background:var(--ink);color:#fff;border-radius:6px;padding:0 10px;font-weight:700;font-size:16px}
 .qz .qq{font-size:21px;font-weight:700;line-height:1.55;margin:6px 0 2px}
-.qz .qh2{font-size:16px;color:var(--ink2);background:#f6f3ec;border-radius:8px;padding:4px 10px;margin:6px 0 0;display:inline-block}
+.qz .qh2{font-size:16px;color:var(--ink2);background:#f4f4f5;border-radius:8px;padding:4px 10px;margin:6px 0 0;display:inline-block}
 .qz .qh2::before{content:"ことば　";color:var(--ink3);font-weight:700}
 .qz.good{border-color:var(--green)} .qz.bad{border-color:#e8b7a8}
 .qz .op button.dim{opacity:.55}
-.qe{margin-top:12px;background:#f6f3ec;border-radius:12px;padding:12px 14px;font-size:17.5px;line-height:1.7;animation:fade .3s}
+.qe{margin-top:12px;background:#f4f4f5;border-radius:12px;padding:12px 14px;font-size:17.5px;line-height:1.7;animation:fade .3s}
 .qe>b{display:block;font-size:19px;margin-bottom:2px}
 .qz.good .qe>b{color:var(--green)} .qz.bad .qe>b{color:var(--red)}
 .qe .qgo{display:block;margin-top:10px;font-size:16px;padding:6px 14px}
@@ -318,8 +318,8 @@ body.hasret .toast{bottom:90px}
 .ytab{display:grid;gap:6px;max-width:620px}
 .yr{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:6px}
 .yr span{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:10px;text-align:center;font-size:19px}
-.yr .k{background:#f1ede3;font-weight:700;font-size:16px}
-.yr.hi span{border-color:var(--red);background:#fdf1ee}
+.yr .k{background:#ececee;font-weight:700;font-size:16px}
+.yr.hi span{border-color:var(--red);background:#ffffff}
 .yr b.maru{color:var(--red);margin-left:2px}
 .faq{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:10px;align-items:start}
 .faq details{background:var(--card);border:2px solid var(--rule);border-radius:14px;padding:0 14px;box-shadow:0 3px 0 var(--rule)}
@@ -330,9 +330,9 @@ body.hasret .toast{bottom:90px}
 .faq details[open]{border-color:var(--blue)}
 .faq details div{padding:0 0 14px;font-size:17px;line-height:1.75}
 .checks2{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:8px}
-.checks2 div{background:#fbfaf6;border:1px dashed var(--ink3);border-radius:12px;padding:10px 12px;font-size:16.5px}
+.checks2 div{background:#fafafa;border:1px dashed var(--ink3);border-radius:12px;padding:10px 12px;font-size:16.5px}
 .ba.o h3,.ba.n h3{margin-bottom:4px}
-.when{background:#fff6d8;border:2px solid #e6cf92;border-radius:12px;padding:10px 14px;font-size:17px;margin:12px 0 0}
+.when{background:#ffffff;border:2px solid #0b0b0c;border-radius:12px;padding:10px 14px;font-size:17px;margin:12px 0 0}
 
 /* ===== 上のメニュー：押せるタイルにする ===== */
 .bar .in{display:grid;grid-template-columns:1fr auto;align-items:center;gap:6px 12px}
@@ -362,10 +362,10 @@ body.hasret .toast{bottom:90px}
 .hr span{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:10px;text-align:center;font-size:19px;display:flex;flex-direction:column;justify-content:center}
 .hr span:first-child{text-align:left;font-size:16.5px;font-weight:700}
 .hr span:nth-child(3){background:none;border:none;color:var(--ink3)}
-.hr.hd span{background:#f1ede3;font-weight:700;font-size:15px}
+.hr.hd span{background:#ececee;font-weight:700;font-size:15px}
 .hr b.m{color:var(--red);font-size:22px}
 .hr small{display:block;font-size:13px;color:var(--ink3)}
-.hr .x{color:var(--ink3);font-size:16px;background:#f6f3ec}
+.hr .x{color:var(--ink3);font-size:16px;background:#f4f4f5}
 .stp{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:12px;max-width:820px}
 .stp li{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--rule);border-left:8px solid var(--c);border-radius:6px 14px 14px 6px;padding:14px 16px;animation:fade .4s both}
 .stp li:nth-child(2){animation-delay:.08s}.stp li:nth-child(3){animation-delay:.16s}.stp li:nth-child(4){animation-delay:.24s}.stp li:nth-child(5){animation-delay:.32s}
@@ -373,7 +373,7 @@ body.hasret .toast{bottom:90px}
 .stp .sw2{display:inline-block;font-size:14px;font-weight:700;color:#fff;background:var(--c);border-radius:6px;padding:0 8px;margin-right:8px}
 .stp .sh{font-size:20px}
 .stp p{margin:6px 0 0;font-size:17.5px;line-height:1.75}
-.stp blockquote{margin:10px 0 0;padding:8px 12px;background:#fffdf6;border-left:4px solid #d9c27a;font-family:"BIZ UDPMincho","Hiragino Mincho ProN",serif;font-size:17px}
+.stp blockquote{margin:10px 0 0;padding:8px 12px;background:#f4f4f5;border-left:4px solid #0b0b0c;font-family:"BIZ UDPGothic","Noto Sans JP",sans-serif;font-size:17px}
 .stp cite{display:block;font-style:normal;font-family:inherit;font-size:13px;color:var(--ink3);margin-top:2px}
 @media (max-width:760px){.hr{grid-template-columns:1.3fr .6fr .3fr 1.2fr}.hr span{font-size:16px;padding:8px 4px}}
 .hr em.bm{font-style:normal}
@@ -388,21 +388,21 @@ body.hasret .toast{bottom:90px}
 .vpts{margin:12px 0 0;padding-left:1.2em;font-size:17px;line-height:1.75}
 .vnote{font-size:14.5px;color:var(--ink3);margin:8px 0 0}
 /* 通知表 */
-.paper{background:#fffef9;border:1px solid #d8d0bc;border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,.08),0 1px 0 #fff inset;padding:16px 18px;max-width:760px;font-family:"BIZ UDPMincho","Hiragino Mincho ProN",serif;position:relative}
+.paper{background:#ffffff;border:1px solid #dedede;border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,.08),0 1px 0 #fff inset;padding:16px 18px;max-width:760px;font-family:"BIZ UDPGothic","Noto Sans JP",sans-serif;position:relative}
 .paper::before{content:"";position:absolute;inset:6px;border:1px solid #e8e1cf;pointer-events:none}
 .pt{font-weight:700;font-size:18px;letter-spacing:.2em;text-align:center;margin-bottom:8px}
 .tst{width:100%;border-collapse:collapse;font-size:18px}
-.tst th,.tst td{border:1px solid #cfc6b0;padding:7px 6px;text-align:center}
-.tst tr:first-child th{font-size:14px;background:#f5f0e2}
+.tst th,.tst td{border:1px solid #cfcfd4;padding:7px 6px;text-align:center}
+.tst tr:first-child th{font-size:14px;background:#f0f0f2}
 .tst th{text-align:left;font-weight:700;font-size:16px}
-.tst td.off{background:repeating-linear-gradient(45deg,#f4f1e8,#f4f1e8 5px,#ece7da 5px,#ece7da 10px);color:#aaa}
-.tm{display:inline-block;color:#c2452d;font-size:24px;line-height:1;margin-left:2px;transform:scale(0) rotate(-30deg)}
+.tst td.off{background:repeating-linear-gradient(45deg,#f0f0f2,#f0f0f2 5px,#e6e6e9 5px,#e6e6e9 10px);color:#aaa}
+.tm{display:inline-block;color:#d7192d;font-size:24px;line-height:1;margin-left:2px;transform:scale(0) rotate(-30deg)}
 .vis.play .tm{animation:stamp .5s cubic-bezier(.2,1.6,.4,1) forwards}
 .vis.play tr:nth-child(2) .tm{animation-delay:.5s}.vis.play tr:nth-child(4) .tm{animation-delay:1s}.vis.play tr:nth-child(7) .tm{animation-delay:1.5s}
 @keyframes stamp{to{transform:scale(1) rotate(0)}}
 .tst s{color:#999}
-.shoken{margin-top:12px;border:1px solid #cfc6b0;min-height:96px}
-.sl{background:#f5f0e2;font-size:14px;font-weight:700;padding:3px 8px;border-bottom:1px solid #cfc6b0}
+.shoken{margin-top:12px;border:1px solid #cfcfd4;min-height:96px}
+.sl{background:#f0f0f2;font-size:14px;font-weight:700;padding:3px 8px;border-bottom:1px solid #cfcfd4}
 .sx{padding:8px 10px;font-size:17px;line-height:1.8;min-height:70px}
 .sx::after{content:"｜";color:var(--blue);animation:blink 1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
@@ -415,11 +415,11 @@ body.hasret .toast{bottom:90px}
 .vis.play .nl{animation:fade .5s forwards}
 .vis.play .n2{animation-delay:.6s}.vis.play .n3{animation-delay:1.2s}.vis.play .n4{animation-delay:1.8s}.vis.play .n5{animation-delay:2.6s}
 .tag{display:inline-block;margin-left:10px;font-size:14px;font-weight:700;color:#fff;border-radius:20px;padding:1px 10px;vertical-align:4px}
-.t1{background:#2d6fb8}.t2{background:#1f7a4d}.t3{background:#c2452d}
+.t1{background:#1858d6}.t2{background:#0a8a52}.t3{background:#d7192d}
 .tape{display:block;width:300px;max-width:100%;margin-top:6px}
 .tape .tp{fill:#fff;stroke:#223;stroke-width:1.5}.tape .tq{fill:#ffe27a;stroke:#223;stroke-width:1.5}
 .tape text{font-size:13px;text-anchor:middle;fill:#223}
-.sticky{position:absolute;right:14px;top:70px;width:122px;background:#fff59d;padding:10px 10px 8px;font-family:"Klee One","Hiragino Maru Gothic ProN",cursive;font-size:16px;line-height:1.45;box-shadow:2px 4px 10px rgba(0,0,0,.18);transform:rotate(4deg) scale(0);transform-origin:top right}
+.sticky{position:absolute;right:14px;top:70px;width:122px;background:#ffffff;padding:10px 10px 8px;font-family:"Klee One","Hiragino Maru Gothic ProN",cursive;font-size:16px;line-height:1.45;box-shadow:2px 4px 10px rgba(0,0,0,.18);transform:rotate(4deg) scale(0);transform-origin:top right}
 .sticky small{display:block;font-family:"BIZ UDPGothic",sans-serif;font-size:11.5px;color:#6b5d1e;margin-top:6px}
 .vis.play .sticky{animation:stick .5s 3.4s cubic-bezier(.2,1.5,.4,1) forwards}
 @keyframes stick{to{transform:rotate(4deg) scale(1)}}
@@ -428,23 +428,23 @@ body.hasret .toast{bottom:90px}
 .mtc b{font-size:19px;min-width:76px;text-align:center}
 .board{max-width:640px;margin:0 auto 8px;background:#2f5d46;color:#fff;text-align:center;border-radius:6px;font-size:14px;padding:3px}
 .seats{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;max-width:640px;margin:0 auto}
-.seat{position:relative;background:#f6f3ec;border:1px solid var(--rule);border-radius:8px;min-height:58px;padding:4px 6px;transition:background .3s,border-color .3s}
+.seat{position:relative;background:#f4f4f5;border:1px solid var(--rule);border-radius:8px;min-height:58px;padding:4px 6px;transition:background .3s,border-color .3s}
 .seat .sn2{font-size:12px;color:var(--ink3)}
 .dots2{display:flex;flex-wrap:wrap;gap:3px;margin-top:2px}
-.dots2 i,.mtleg i{display:inline-block;width:12px;height:12px;border-radius:50%;background:#2d6fb8;animation:pop .4s both}
-.seat.many{background:#fdf1ee;border-color:var(--red)}
+.dots2 i,.mtleg i{display:inline-block;width:12px;height:12px;border-radius:50%;background:#1858d6;animation:pop .4s both}
+.seat.many{background:#ffffff;border-color:var(--red)}
 .seat em,.mtleg em{font-style:normal;font-size:12px;font-weight:700;color:#fff;background:var(--red);border-radius:10px;padding:0 6px}
 .seat em{position:absolute;right:4px;bottom:4px;animation:pop .4s both}
 .mtleg{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin:10px 0 0;font-size:15px;color:var(--ink2)}
 .mtleg span{display:flex;align-items:center;gap:6px}
-.ka,.ks{color:#fff;border-radius:6px;padding:0 6px;font-size:13px}.ka{background:#1f7a4d}.ks{background:#b08a2e}
+.ka,.ks{color:#fff;border-radius:6px;padding:0 6px;font-size:13px}.ka{background:#0a8a52}.ks{background:#0b0b0c}
 /* 単元の逆算 */
 .tgrow{display:grid;grid-template-columns:repeat(5,1fr);gap:0;align-items:stretch}
 .tgrow .tga{display:none}
-.tgb{position:relative;background:#f6f3ec;border:2px solid var(--rule);border-radius:12px;padding:10px;margin:0 6px;font-size:15.5px;line-height:1.5;opacity:0}
+.tgb{position:relative;background:#f4f4f5;border:2px solid var(--rule);border-radius:12px;padding:10px;margin:0 6px;font-size:15.5px;line-height:1.5;opacity:0}
 .tgb b{display:block;font-size:17px;margin-bottom:2px}
 .vis.play .tgb{animation:fade .5s forwards}
-.vis.play .b2{animation-delay:0s;border-color:var(--red);background:#fdf1ee}
+.vis.play .b2{animation-delay:0s;border-color:var(--red);background:#ffffff}
 .vis.play .b1{animation-delay:.5s}.vis.play .b3{animation-delay:1s}.vis.play .b4{animation-delay:1.5s}.vis.play .b5{animation-delay:2s}
 .tgback{width:100%;height:40px;display:block}
 .tgback .bk{fill:none;stroke:var(--red);stroke-width:3;stroke-dasharray:1200;stroke-dashoffset:1200;marker-end:none}
@@ -453,9 +453,9 @@ body.hasret .toast{bottom:90px}
 .tgcap{text-align:center;font-weight:700;margin:2px 0 0}
 /* 教科書 */
 .book{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;max-width:720px;margin:0 auto;perspective:600px}
-.pp{height:110px;border-radius:4px 10px 10px 4px;background:#fff;border:1px solid #cfc6b0;box-shadow:2px 3px 0 #e6dfcd;display:flex;align-items:flex-end;justify-content:center;padding-bottom:8px;transform-origin:left center}
+.pp{height:110px;border-radius:4px 10px 10px 4px;background:#fff;border:1px solid #cfcfd4;box-shadow:2px 3px 0 #e6dfcd;display:flex;align-items:flex-end;justify-content:center;padding-bottom:8px;transform-origin:left center}
 .pp span{font-size:13px;font-weight:700;color:#fff;border-radius:6px;padding:0 6px}
-.pp.a span{background:#1f7a4d}.pp.s span{background:#b08a2e}
+.pp.a span{background:#0a8a52}.pp.s span{background:#0b0b0c}
 .vis.play .pp{animation:flip .6s var(--d) both}
 .vis.play .pp.s{animation:flip .6s var(--d) both,dim .6s calc(var(--d) + 1.2s) forwards}
 @keyframes flip{from{transform:rotateY(-80deg);opacity:0}}
@@ -463,11 +463,11 @@ body.hasret .toast{bottom:90px}
 /* 45→40 */
 .csrow{display:flex;align-items:center;gap:6px;margin:6px 0}
 .csd{width:72px;font-weight:700;font-size:15px}
-.cb{flex:1;position:relative;height:34px;background:#f1ede3;border-radius:6px;overflow:hidden}
+.cb{flex:1;position:relative;height:34px;background:#ececee;border-radius:6px;overflow:hidden}
 .cb i{position:absolute;left:0;top:0;bottom:0;background:#9bb4d3;width:0}
 .vis.play .cb i{animation:grow 1s ease forwards}
 .cb span{position:relative;font-size:14px;font-weight:700;padding-left:6px;line-height:34px}
-.cb.plus{flex:1.2;background:#fff6d8;border:2px dashed #e6cf92;opacity:0}
+.cb.plus{flex:1.2;background:#ffffff;border:2px dashed #0b0b0c;opacity:0}
 .vis.play .cb.plus{animation:fade .5s 1.2s forwards}
 @keyframes grow{from{width:0}}
 @media (max-width:760px){.notebook{padding-right:20px}.sticky{position:relative;right:auto;top:auto;margin:8px 0 0 auto}.tgrow{grid-template-columns:1fr 1fr}.tgb{margin:4px}.book{grid-template-columns:repeat(4,1fr)}.seats{gap:4px}.seat{min-height:48px}}
@@ -475,12 +475,12 @@ body.hasret .toast{bottom:90px}
 /* 年表 */
 .scl{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;position:relative;padding-top:18px}
 .scl::before{content:"";position:absolute;left:4%;right:4%;top:26px;height:4px;background:#e3ddd0;border-radius:2px}
-.sy{position:relative;background:#f9f7f1;border:1px solid var(--rule);border-top:5px solid var(--c);border-radius:10px;padding:22px 10px 10px;font-size:16px;line-height:1.55;opacity:0}
+.sy{position:relative;background:#f7f7f8;border:1px solid var(--rule);border-top:5px solid var(--c);border-radius:10px;padding:22px 10px 10px;font-size:16px;line-height:1.55;opacity:0}
 .vis.play .sy{animation:fade .5s var(--d) forwards}
 .sdot{position:absolute;top:-16px;left:50%;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:var(--c);border:3px solid #fff;box-shadow:0 0 0 2px var(--c)}
 .sy b{display:block;font-size:18px}.sy em{font-style:normal;font-size:12px;background:var(--c);color:#fff;border-radius:6px;padding:0 6px}
 .sy small{display:block;margin-top:6px;font-size:12.5px;color:var(--ink3)}
-.sy:last-child{background:#fdf1ee}
+.sy:last-child{background:#ffffff}
 .vis.play .sy:last-child .sdot{animation:pulse 1.2s 2.4s 3}
 @keyframes pulse{50%{box-shadow:0 0 0 10px rgba(194,69,45,.2)}}
 /* コマ */
@@ -488,18 +488,18 @@ body.hasret .toast{bottom:90px}
 .kmg{display:grid;grid-template-columns:30px repeat(5,1fr);gap:4px;max-width:520px}
 .kmg>b{text-align:center;font-size:14px;color:var(--ink2)}
 .kmc{height:34px;border-radius:6px;font-size:13px;display:flex;align-items:center;justify-content:center;animation:pop .3s var(--d) both}
-.kmc.on{background:#9bb4d3}.kmc.off{background:#f6f3ec;color:#b9b2a3;border:1px dashed #ddd5c4}
-.kmc.ken{background:#e8b04a;color:#fff;font-weight:700}
+.kmc.on{background:#9bb4d3}.kmc.off{background:#f4f4f5;color:#5a5a60;border:1px dashed #cfcfd4}
+.kmc.ken{background:#e05a00;color:#fff;font-weight:700}
 .vis.km .sw button{padding:5px 10px;font-size:14px}
 /* 総合 */
-.sgw{border:3px solid #6b4fa0;border-radius:16px;padding:12px;max-width:760px;margin:0 auto}
-.sgt{text-align:center;font-weight:700;color:#6b4fa0;font-size:18px;margin-bottom:8px}
+.sgw{border:3px solid #6b3fd4;border-radius:16px;padding:12px;max-width:760px;margin:0 auto}
+.sgt{text-align:center;font-weight:700;color:#6b3fd4;font-size:18px;margin-bottom:8px}
 .sgr{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .sgb{border-radius:12px;padding:12px;font-size:16px;line-height:1.6;opacity:0}
 .sgb b{display:block;font-size:19px;margin-bottom:4px}
 .sgb.a{background:#efe9f7}.sgb.b{background:#e6f0fa}
 .vis.play .sgb.a{animation:fade .5s forwards}.vis.play .sgb.b{animation:fade .5s .5s forwards}
-.sgarr{margin-top:10px;text-align:center;background:#fff6d8;border-radius:10px;padding:8px;font-weight:700;opacity:0}
+.sgarr{margin-top:10px;text-align:center;background:#ffffff;border-radius:10px;padding:8px;font-weight:700;opacity:0}
 .vis.play .sgarr{animation:fade .5s 1.1s forwards}
 @media (max-width:760px){.scl{grid-template-columns:1fr}.scl::before{display:none}.sgr{grid-template-columns:1fr}}
 
@@ -510,17 +510,17 @@ body.hasret .toast{bottom:90px}
 .jr{display:grid;grid-template-columns:150px 1fr 130px;gap:10px;align-items:center;font-size:15.5px}
 .jt{position:relative;height:20px}
 .jt i{position:absolute;left:0;height:9px;border-radius:4px}
-.jo{top:0;background:#ddd6c6}
+.jo{top:0;background:#dedede}
 .jw{top:10px;background:#9bb4d3;transform-origin:left}
-.jw.up{background:#3f9a6b}
+.jw.up{background:#0a8a52}
 .vis.play .jw{animation:sx .8s var(--d) both}
 @keyframes sx{from{transform:scaleX(0)}}
-.jv em{font-style:normal;font-size:13px;margin-left:6px;font-weight:700}.jv em.up{color:#1f7a4d}.jv em.dn{color:#2d6fb8}
+.jv em{font-style:normal;font-size:13px;margin-left:6px;font-weight:700}.jv em.up{color:#0a8a52}.jv em.dn{color:#1858d6}
 /* 1階2階 */
 .bld{max-width:760px;margin:0 auto;display:grid;gap:6px}
 .fl{border:2px solid var(--rule);border-radius:12px;padding:12px;font-size:16px;line-height:1.6;opacity:0}
 .fl b{display:block;font-size:18px;margin-bottom:6px}
-.f1{background:#eef4fb;border-color:#9bb4d3}.f2{background:#fbf1e3;border-color:#e6c48f;border-style:dashed}
+.f1{background:#eef4fb;border-color:#9bb4d3}.f2{background:#ffffff;border-color:#0b0b0c;border-style:dashed}
 .vis.play .f1{animation:fade .5s forwards}.vis.play .f2{animation:fade .5s 1.6s forwards}
 .stair{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;align-items:end;margin-bottom:8px}
 .stair span{background:#fff;border:1px solid #9bb4d3;border-radius:8px;padding:6px;font-size:14.5px;font-weight:700;text-align:center;opacity:0}
@@ -530,14 +530,14 @@ body.hasret .toast{bottom:90px}
 .aip{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .ap{position:relative;background:#f6f9f4;border:2px solid #b9d6c4;border-radius:14px;padding:14px;font-size:15.5px;line-height:1.6;opacity:0}
 .ap b{display:block;font-size:17.5px;margin:6px 0 4px}
-.ap.x{background:#fbf1ee;border-color:#e3a99a}
+.ap.x{background:#ffffff;border-color:#e3a99a}
 .ap em{position:absolute;top:-10px;right:10px;font-style:normal;font-size:12.5px;background:var(--red);color:#fff;border-radius:10px;padding:0 8px}
 .aico{width:44px;height:44px;border-radius:12px;background:#888;color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:18px}
-.aico.me{background:#1f7a4d}
+.aico.me{background:#0a8a52}
 .vis.play .ap{animation:fade .5s forwards}.vis.play .ap:nth-child(2){animation-delay:.5s}.vis.play .ap:nth-child(3){animation-delay:1s}
 @media (max-width:760px){.jr{grid-template-columns:96px 1fr 98px;font-size:13.5px}.aip,.stair{grid-template-columns:1fr 1fr}}
 
-.seat.lv1{background:#eef4fb}.seat.lv2{background:#d9e7f6}.seat.lv3{background:#bcd4ee;border-color:#7fa3cf}.seat.lv4{background:#9bbfe6;border-color:#2d6fb8}
+.seat.lv1{background:#eef4fb}.seat.lv2{background:#d9e7f6}.seat.lv3{background:#bcd4ee;border-color:#7fa3cf}.seat.lv4{background:#9bbfe6;border-color:#1858d6}
 .dots2 i{width:auto;height:auto;border-radius:4px;font-style:normal;font-size:14px;color:#fff;padding:0 4px;line-height:20px}
 .mtleg i{width:auto;height:auto;border-radius:4px;font-style:normal;font-size:11px;color:#fff;padding:0 3px}
 .lvk{display:inline-block;width:40px;height:14px;border-radius:4px;background:linear-gradient(90deg,#eef4fb,#9bbfe6)}
@@ -552,7 +552,7 @@ body.hasret .toast{bottom:90px}
 .hl{position:absolute;inset:0;width:100%;height:100%;z-index:0}
 .hl path{stroke:#c9b98f;stroke-width:4;fill:none;stroke-dasharray:260;stroke-dashoffset:260}
 .vis.play .hl path{animation:draw 1s .3s forwards}
-.hc{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);z-index:1;background:#7a5a12;color:#fff;border-radius:50%;width:150px;height:150px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 0 0 8px #f3ead3}
+.hc{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);z-index:1;background:#0b0b0c;color:#fff;border-radius:50%;width:150px;height:150px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 0 0 8px #efeff1}
 .hc small{font-size:12px;opacity:.85}.hc b{font-size:18px}
 .hs{position:absolute;z-index:1;background:#fff;border:3px solid var(--c);border-radius:14px;padding:8px 12px;text-align:center;width:210px;opacity:0}
 .hs em{display:block;font-style:normal;font-size:13px;font-weight:700;color:var(--c)}.hs b{font-size:16.5px}
@@ -560,28 +560,28 @@ body.hasret .toast{bottom:90px}
 .vis.play .hs{animation:pop .5s forwards}.vis.play .h1{animation-delay:.4s}.vis.play .h2{animation-delay:.8s}
 /* 社会 */
 .vsg{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-.vsc{background:#f9f7f1;border:1px solid var(--rule);border-radius:12px;padding:12px;opacity:0}
+.vsc{background:#f7f7f8;border:1px solid var(--rule);border-radius:12px;padding:12px;opacity:0}
 .vis.play .vsc{animation:fade .5s var(--d) forwards}
 .vsc>b{display:block;font-size:17px;margin:2px 0 8px}
 .vso{display:grid;gap:6px}
 .vso span{border-radius:8px;padding:6px 8px;font-size:15px;border:2px solid #c9d6e6;background:#fff}
-.vis.play .vso .pick,.vis.play .vso .pick2{border-color:#2d6fb8;background:#eaf2fb;font-weight:700}
+.vis.play .vso .pick,.vis.play .vso .pick2{border-color:#1858d6;background:#eaf2fb;font-weight:700}
 .vis.play .vso .a1{animation:alt 2.4s 1s infinite alternate}.vis.play .vso .a2{animation:alt 2.4s 1s infinite alternate-reverse}
-@keyframes alt{0%,40%{border-color:#c9d6e6;background:#fff}60%,100%{border-color:#2d6fb8;background:#eaf2fb}}
-.vis.play .vsc:nth-child(3) .pick{text-decoration:line-through;color:#999;border-color:#ddd;background:#f6f3ec;font-weight:400}
+@keyframes alt{0%,40%{border-color:#c9d6e6;background:#fff}60%,100%{border-color:#1858d6;background:#eaf2fb}}
+.vis.play .vsc:nth-child(3) .pick{text-decoration:line-through;color:#999;border-color:#ddd;background:#f4f4f5;font-weight:400}
 .vsc p{margin:8px 0 0;font-size:15px;font-weight:700;color:var(--red)}
 /* 算数 */
 .vmg{display:grid;grid-template-columns:1.4fr 1fr;gap:16px;align-items:center}
 .pvl{font-size:14px;font-weight:700;margin:4px 0}.pvl.s{color:var(--ink3)}
 .pvr{display:flex;gap:6px}
 .pvr span{flex:1;text-align:center;background:#eaf2fb;border:2px solid #9bb4d3;border-radius:8px;padding:8px 0;font-size:20px;font-weight:700}
-.pvr.mv span{background:#fff6d8;border-color:#e6cf92}
-.pvr span.mv{background:#fff6d8;border-color:#e6cf92}.vis.play .pvr span.mv{animation:mv 1.2s .6s both}.pvs{font-weight:400;color:var(--ink3)}
+.pvr.mv span{background:#ffffff;border-color:#0b0b0c}
+.pvr span.mv{background:#ffffff;border-color:#0b0b0c}.vis.play .pvr span.mv{animation:mv 1.2s .6s both}.pvs{font-weight:400;color:var(--ink3)}
 @keyframes mv{from{transform:translateY(30px);opacity:0}to{transform:none;opacity:1}}
 .ha{text-align:center}
-.hasq{position:relative;width:150px;height:150px;margin:0 auto;border:3px solid #1f7a4d;background:#eef7f1;border-radius:4px}
+.hasq{position:relative;width:150px;height:150px;margin:0 auto;border:3px solid #0a8a52;background:#eef7f1;border-radius:4px}
 .hasq span{position:absolute;bottom:-24px;left:0;right:0;font-size:14px;font-weight:700}
-.hasq i{position:absolute;left:6px;bottom:6px;width:18px;height:18px;border-radius:50%;background:#c2452d}
+.hasq i{position:absolute;left:6px;bottom:6px;width:18px;height:18px;border-radius:50%;background:#d7192d}
 .vis.play .hasq i{animation:walk 4s .5s infinite}
 @keyframes walk{0%{left:6px;bottom:6px}25%{left:120px;bottom:6px}50%{left:120px;bottom:120px}75%{left:6px;bottom:120px}100%{left:6px;bottom:6px}}
 .ha p{margin:30px 0 0;font-size:15px}
@@ -590,7 +590,7 @@ body.hasret .toast{bottom:90px}
 .vrq{height:90px;border-radius:14px;background:var(--c);color:#fff;font-size:22px;font-weight:700;display:flex;padding:12px;opacity:0}
 .q1{justify-content:flex-end}.q2{align-items:flex-end}.q3{align-items:flex-end;justify-content:flex-end}
 .vis.play .vrq{animation:pop .4s forwards}.vis.play .q1{animation-delay:.2s}.vis.play .q2{animation-delay:.4s}.vis.play .q3{animation-delay:.6s}
-.vrc{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) scale(0);background:#fff;border:4px solid #e8b04a;border-radius:16px;padding:10px 14px;text-align:center;width:230px}
+.vrc{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) scale(0);background:#fff;border:4px solid #e05a00;border-radius:16px;padding:10px 14px;text-align:center;width:230px}
 .vrc b{display:block;font-size:18px}.vrc small{font-size:13px}
 .vis.play .vrc{animation:cpop .5s 1.1s forwards}
 @keyframes cpop{to{transform:translate(-50%,-50%) scale(1)}}
@@ -599,7 +599,7 @@ body.hasret .toast{bottom:90px}
 .vly{text-align:center;background:#f6f9f4;border-radius:14px;padding:10px}
 .vly b{display:block;font-size:17px;margin-top:6px}
 .plant,.pet{position:relative;width:110px;height:100px;margin:0 auto}
-.plant .st{position:absolute;left:52px;bottom:0;width:6px;height:70px;background:#3f9a6b;border-radius:3px;transform-origin:bottom}
+.plant .st{position:absolute;left:52px;bottom:0;width:6px;height:70px;background:#0a8a52;border-radius:3px;transform-origin:bottom}
 .vis.play .plant .st{animation:hgt 1.2s both}
 @keyframes hgt{from{transform:scaleY(0)}}
 .plant .lf{position:absolute;width:30px;height:16px;background:#5fb383;border-radius:16px 0;bottom:34px}
@@ -608,15 +608,15 @@ body.hasret .toast{bottom:90px}
 .plant .fw{position:absolute;left:42px;top:4px;width:26px;height:26px;border-radius:50%;background:radial-gradient(#ffd34d 30%,#e86f8e 32%)}
 .vis.play .plant .fw{animation:grow2 .5s 1.6s both}
 @keyframes grow2{from{transform:scale(0)}}
-.pet .bd{position:absolute;left:20px;bottom:6px;width:70px;height:46px;border-radius:50%;background:#e9d8b8}
-.pet .ea{position:absolute;bottom:44px;width:14px;height:34px;border-radius:7px;background:#e9d8b8}
+.pet .bd{position:absolute;left:20px;bottom:6px;width:70px;height:46px;border-radius:50%;background:#e6e6e9}
+.pet .ea{position:absolute;bottom:44px;width:14px;height:34px;border-radius:7px;background:#e6e6e9}
 .pet .e1{left:56px}.pet .e2{left:70px}
 .vis.play .pet{animation:hop .8s 2s 3}
 @keyframes hop{50%{transform:translateY(-14px)}}
 /* 音楽 */
 .vog{display:grid;grid-template-columns:150px 1fr;gap:16px;align-items:center;max-width:620px;margin:0 auto}
 .vos{text-align:center;background:#f3ecf8;border-radius:50%;width:140px;height:140px;display:flex;flex-direction:column;align-items:center;justify-content:center}
-.nt1{font-size:44px;color:#6b4fa0}
+.nt1{font-size:44px;color:#6b3fd4}
 .vis.play .nt1{animation:hop 1s infinite}
 .vob{display:grid;gap:8px}
 .vot{background:#fff;border:2px solid #b9a5d6;border-radius:12px;padding:8px 12px;font-size:15px}
@@ -627,27 +627,27 @@ body.hasret .toast{bottom:90px}
 .vfg{display:grid;grid-template-columns:1fr 50px 1.3fr;max-width:680px;margin:0 auto}
 .vfb{border-radius:14px;padding:12px;position:relative}
 .vfb b{display:block;font-size:17px}
-.vfb.o{background:#f6f3ec;color:var(--ink2)}.vfb.o ul{margin:6px 0 0;padding-left:1.2em}
-.vfb.n{background:#fdf1ee}
+.vfb.o{background:#f4f4f5;color:var(--ink2)}.vfb.o ul{margin:6px 0 0;padding-left:1.2em}
+.vfb.n{background:#ffffff}
 .bub2{position:relative;background:#fff;border:2px solid var(--red);border-radius:14px;padding:6px 10px;margin:8px 0;font-size:15px}
 .vis.play .bub2{animation:pop .5s .6s both}
-.bag{width:110px;height:80px;margin:40px auto 0;border:3px solid #c2452d;border-radius:4px 4px 14px 14px;position:relative;background:#fff}
-.bag::before{content:"";position:absolute;left:24px;top:-33px;width:56px;height:30px;border:3px solid #c2452d;border-bottom:none;border-radius:30px 30px 0 0}
-.bag i{position:absolute;left:8px;right:8px;top:10px;border-top:3px dashed #c2452d;transform-origin:left}
+.bag{width:110px;height:80px;margin:40px auto 0;border:3px solid #d7192d;border-radius:4px 4px 14px 14px;position:relative;background:#fff}
+.bag::before{content:"";position:absolute;left:24px;top:-33px;width:56px;height:30px;border:3px solid #d7192d;border-bottom:none;border-radius:30px 30px 0 0}
+.bag i{position:absolute;left:8px;right:8px;top:10px;border-top:3px dashed #d7192d;transform-origin:left}
 .vis.play .bag i{animation:sx 1.6s 1.2s both}
 /* 体育 */
 .vtg{display:grid;grid-template-columns:1.3fr 1fr;gap:14px;align-items:start}
 .jump svg{width:100%;max-width:360px;display:block;margin:0 auto}
-.jump .gnd{stroke:#b9b2a3;stroke-width:3}
-.jump .arc{fill:none;stroke:#e8b04a;stroke-width:2;stroke-dasharray:5 5}
-.kid circle{fill:#2d6fb8}.kid line{stroke:#2d6fb8;stroke-width:4;stroke-linecap:round}
+.jump .gnd{stroke:#5a5a60;stroke-width:3}
+.jump .arc{fill:none;stroke:#e05a00;stroke-width:2;stroke-dasharray:5 5}
+.kid circle{fill:#1858d6}.kid line{stroke:#1858d6;stroke-width:4;stroke-linecap:round}
 .kid{offset-path:path("M40 128 Q160 10 280 128");offset-rotate:0deg;offset-distance:0%}
 .vis.play .kid{animation:jmp 2s .3s infinite}
 @keyframes jmp{0%{offset-distance:0%}70%,100%{offset-distance:100%}}
 .mrg{display:flex;justify-content:center;gap:8px;margin-top:6px}
-.mrg span{background:#f6f3ec;border:1px solid var(--rule);border-radius:8px;padding:2px 10px;font-size:14px}
+.mrg span{background:#f4f4f5;border:1px solid var(--rule);border-radius:8px;padding:2px 10px;font-size:14px}
 .vis.play .mrg span:first-child{animation:mrgl 1s 1s forwards}.vis.play .mrg span:last-child{animation:mrgr 1s 1s forwards}
-@keyframes mrgl{to{transform:translateX(4px);border-color:#e8b04a;background:#fff6d8}}@keyframes mrgr{to{transform:translateX(-4px);border-color:#e8b04a;background:#fff6d8}}
+@keyframes mrgl{to{transform:translateX(4px);border-color:#e05a00;background:#ffffff}}@keyframes mrgr{to{transform:translateX(-4px);border-color:#e05a00;background:#ffffff}}
 .jb{display:block;text-align:center;font-size:17px;margin-top:6px}
 .vis.play .jb{animation:fade .5s 1.8s both}
 .swim{position:relative;overflow:hidden;background:#e6f2fb;border-radius:14px;padding:12px 12px 24px}
@@ -660,7 +660,7 @@ body.hasret .toast{bottom:90px}
 .wr{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .wr .lb{width:56px;font-size:14px;font-weight:700;color:var(--ink2)}
 .w{border-radius:10px;padding:6px 12px;font-size:20px;font-weight:700;color:#fff}
-.w.a{background:#2d6fb8}.w.b{background:#c2452d}.w.c{background:#1f7a4d}
+.w.a{background:#1858d6}.w.b{background:#d7192d}.w.c{background:#0a8a52}
 .vis.play .wr.en .w{animation:pop .4s both}.vis.play .wr.en .w:nth-child(3){animation-delay:.6s}.vis.play .wr.en .w:nth-child(4){animation-delay:1.2s}
 .stp2{display:flex;gap:8px;align-items:flex-end;max-width:560px;margin:0 auto}
 .sp{flex:1;height:var(--h);background:#eaf2fb;border:2px solid #9bb4d3;border-radius:10px 10px 0 0;padding:6px;text-align:center;font-size:13px;display:flex;flex-direction:column;justify-content:flex-end}
@@ -669,22 +669,22 @@ body.hasret .toast{bottom:90px}
 /* 道徳 */
 .vdw{display:grid;grid-template-columns:1fr 50px 1fr;max-width:680px;margin:0 auto}
 .dwk{border-radius:14px;padding:12px}.dwk b{display:block;font-size:17px}.dwk p{margin:4px 0 0;font-size:15px}
-.dw1{background:#f6f3ec}.dw2{background:#eef7f1;border:2px solid #9bd0b2}
+.dw1{background:#f4f4f5}.dw2{background:#eef7f1;border:2px solid #9bd0b2}
 .vis.play .dwk{animation:fade .5s both}.vis.play .dw2{animation-delay:.6s}
 .vdd{text-align:center;margin-top:14px}
 .dts{display:inline-grid;grid-template-columns:repeat(18,18px);gap:5px}
-.dts i{width:18px;height:18px;border-radius:50%;background:#d8d0bc;animation:pop .3s var(--d) both}
-.dts i.fk{background:#1f7a4d}
-.fkt{color:#1f7a4d;font-size:22px}
+.dts i{width:18px;height:18px;border-radius:50%;background:#dedede;animation:pop .3s var(--d) both}
+.dts i.fk{background:#0a8a52}
+.fkt{color:#0a8a52;font-size:22px}
 /* 特活 */
 .cyc{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:560px;margin:0 auto}
 .cs2{position:relative;background:#fff;border:2px solid var(--rule);border-radius:14px;padding:12px 12px 12px 56px;min-height:76px}
-.cs2 .sn{position:absolute;left:10px;top:12px;width:36px;height:36px;border-radius:50%;background:#e8b04a;color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:18px}
+.cs2 .sn{position:absolute;left:10px;top:12px;width:36px;height:36px;border-radius:50%;background:#e05a00;color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:18px}
 .cs2 b{display:block;font-size:17px}.cs2 small{font-size:14px;color:var(--ink2)}
 .c2{order:4}.c3{order:3}
 .vis.play .cs2{animation:fade .5s var(--d) both,lit .6s calc(var(--d) + .3s)}
-@keyframes lit{50%{border-color:#e8b04a;box-shadow:0 0 0 6px #fbefd2}}
-.cyc0{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#e8b04a;color:#fff;border-radius:50%;width:84px;height:84px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px;box-shadow:0 0 0 6px #fff}
+@keyframes lit{50%{border-color:#e05a00;box-shadow:0 0 0 6px #fbefd2}}
+.cyc0{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#e05a00;color:#fff;border-radius:50%;width:84px;height:84px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px;box-shadow:0 0 0 6px #fff}
 @media (max-width:760px){.vsg,.vmg,.vtg{grid-template-columns:1fr}.hub{height:340px}.hs{width:140px}.h2{margin-left:-70px}.hc{width:120px;height:120px}.vog{grid-template-columns:1fr;justify-items:center}.vfg,.vdw,.vlr{grid-template-columns:1fr}.vla{transform:rotate(90deg)}.dts{grid-template-columns:repeat(9,18px)}.cyc0{display:none}}
 
 /* 教科ごとの変化 */
@@ -703,7 +703,7 @@ body.hasret .toast{bottom:90px}
 .sjh b{display:block;font-size:20px}.sjh small{font-size:14px;color:var(--ink3)}
 .sjhd{margin:10px 0 8px;font-size:18px;font-weight:700;color:var(--red);line-height:1.5}
 .sjp{list-style:none;margin:0 0 12px;padding:0;display:grid;gap:8px;flex:1}
-.sjp li{display:grid;grid-template-columns:1fr;gap:2px;background:#f9f7f1;border-radius:10px;padding:8px 10px}
+.sjp li{display:grid;grid-template-columns:1fr;gap:2px;background:#f7f7f8;border-radius:10px;padding:8px 10px}
 .sjb{font-size:14.5px;color:var(--ink3);text-decoration:line-through;text-decoration-color:#c9bfa8}
 .sja{display:none}
 .sjn{font-size:16.5px;line-height:1.6}
@@ -714,7 +714,7 @@ body.hasret .toast{bottom:90px}
 @media (max-width:760px){.sjc{grid-template-columns:1fr}.sjw{grid-template-columns:1fr}}
 
 /* 具体的にはこうなる */
-.det{margin:22px 0;background:#fbfaf6;border:2px solid #e3dccb;border-radius:20px;padding:16px 18px}
+.det{margin:22px 0;background:#fafafa;border:2px solid #e3dccb;border-radius:20px;padding:16px 18px}
 .det>h2{margin-top:2px}
 .dh{font-size:19px;margin:18px 0 8px;padding-left:10px;border-left:5px solid var(--brown)}
 .dleg{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:15px}
@@ -724,24 +724,24 @@ body.hasret .toast{bottom:90px}
 .dgr{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
 .dgc{background:#fff;border:1px solid var(--rule);border-left:6px solid var(--cc);border-radius:8px 12px 12px 8px;padding:10px 12px;animation:fade .4s var(--d) both}
 .dgt{display:flex;justify-content:space-between;align-items:center;gap:6px}
-.dgy{font-weight:700;font-size:16px;background:#f1ede3;border-radius:6px;padding:0 8px}
+.dgy{font-weight:700;font-size:16px;background:#ececee;border-radius:6px;padding:0 8px}
 .dce{font-size:12.5px;font-weight:700;color:#fff;background:var(--cc);border-radius:10px;padding:0 8px}
 .dgc p{margin:6px 0 0;font-size:16.5px;line-height:1.65}
 .dsc{background:#fff;border:1px solid var(--rule);border-radius:14px;padding:12px 14px}
 .dst{display:flex;justify-content:space-between;align-items:center;gap:10px;font-weight:700;font-size:18px;margin-bottom:8px}
 .dsg{display:grid;grid-template-columns:1fr 1.2fr;gap:12px}
 .dsb{border-radius:12px;padding:10px 12px}
-.dsb.o{background:#f3f0e8;color:var(--ink2)}.dsb.n{background:#eef7f1;border:2px solid #9bd0b2}
+.dsb.o{background:#efeff1;color:var(--ink2)}.dsb.n{background:#eef7f1;border:2px solid #9bd0b2}
 .dsb ol{margin:8px 0 0;padding-left:1.4em;font-size:16px;line-height:1.7}
 .dsb.n li{opacity:0}
 .dsg.play .dsb.n li{animation:fade .5s var(--d) forwards}
-.dsb.n li::marker{color:#1f7a4d;font-weight:700}
+.dsb.n li::marker{color:#0a8a52;font-weight:700}
 .dbxs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px;margin-top:16px}
 .dbx{background:#fff;border:1px solid var(--rule);border-radius:14px;padding:10px 14px}
 .dbx h3{display:flex;align-items:center;gap:8px;font-size:18px;margin:2px 0 6px}
 .dic{width:30px;height:30px;border-radius:8px;background:var(--brown);color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px}
 .dbx ul{margin:0;padding-left:1.2em;font-size:16px;line-height:1.7}
-.dq{margin:14px 0 0;padding:10px 14px;background:#fffdf6;border-left:5px solid #d9c27a;font-family:"BIZ UDPMincho","Hiragino Mincho ProN",serif;font-size:18px}
+.dq{margin:14px 0 0;padding:10px 14px;background:#f4f4f5;border-left:5px solid #0b0b0c;font-family:"BIZ UDPGothic","Noto Sans JP",sans-serif;font-size:18px}
 .dq cite{display:block;font-style:normal;font-family:inherit;font-size:13px;color:var(--ink3)}
 @media (max-width:760px){.dsg{grid-template-columns:1fr}}
 
@@ -749,14 +749,14 @@ body.hasret .toast{bottom:90px}
    新聞デザイン（変化新報）
    ===================================================================== */
 :root{
- --paper:#f4efe2;--card:#fbf8f0;--ink:#191714;--ink2:#3d3a34;--ink3:#6e6858;--rule:#cdc3ad;
- --desk:#d8d0bf;--shu:#b3261e;--sumi:#191714;
+ --paper:#f4efe2;--card:#fbf8f0;--ink:#0b0b0c;--ink2:#3d3a34;--ink3:#6e6858;--rule:#cdc3ad;
+ --desk:#d8d0bf;--shu:#b3261e;--sumi:#0b0b0c;
  --min:"Shippori Mincho B1","BIZ UDPMincho","Hiragino Mincho ProN","Yu Mincho","YuMincho",serif;
  --noise:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .32  0 0 0 0 .27  0 0 0 0 .18  0 0 0 .07 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
 }
 html{background:var(--desk)}
 body{background:var(--desk) radial-gradient(ellipse at 50% 0,#e6dfd0 0,transparent 70%);color:var(--ink)}
-#paper{position:relative;max-width:1200px;margin:18px auto 40px;background:var(--paper) var(--noise);box-shadow:0 0 0 1px #c9bfa9,0 18px 50px rgba(40,30,10,.22),0 2px 0 #fffaf0 inset;min-height:100vh}
+#paper{position:relative;max-width:1200px;margin:18px auto 40px;background:var(--paper) var(--noise);box-shadow:0 0 0 1px #cfcfd4,0 18px 50px rgba(40,30,10,.22),0 2px 0 #ffffff inset;min-height:100vh}
 #paper::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(0,0,0,.05),transparent 3%,transparent 97%,rgba(0,0,0,.05))}
 @media (max-width:1240px){#paper{margin:0 auto;box-shadow:none}}
 main{max-width:none;padding:18px 28px 90px}
@@ -956,7 +956,7 @@ details.more summary::before{border-radius:0;background:var(--ink)}
 .art .ab{font-family:var(--min);font-size:16px;line-height:1.85}
 .art .aj{align-self:end;font-size:14px;font-weight:700;color:var(--shu);font-family:var(--min)}
 .art::after{content:"";position:absolute;right:0;bottom:0;width:0;height:0;background:linear-gradient(315deg,var(--desk) 0,var(--desk) 50%,#fff 50%,#e9e2d2 100%);box-shadow:-3px -3px 6px rgba(0,0,0,.12);transition:width .25s,height .25s}
-.art:hover,.art:focus-visible{background:#fffdf7}
+.art:hover,.art:focus-visible{background:#ffffff}
 .art:hover::after,.art:focus-visible::after{width:34px;height:34px}
 .art:hover .aj{text-decoration:underline}
 .tcy{text-combine-upright:all}
@@ -981,7 +981,7 @@ details.more summary::before{border-radius:0;background:var(--ink)}
 .ixi .ip small{display:block;font-size:11.5px;color:var(--ink3)}
 .ixi .it{font-family:var(--min);font-weight:800;font-size:18.5px;line-height:1.4}
 .ixi .il{font-size:14px;color:var(--ink2);line-height:1.6}
-.ixi:hover,.ixi:focus-visible{background:#fffdf7}
+.ixi:hover,.ixi:focus-visible{background:#ffffff}
 .ixi:hover .it{color:var(--shu)}
 .ixi .ms{position:absolute;right:6px;top:6px;width:34px;height:34px;border:2px solid var(--shu);border-radius:50%;color:var(--shu);font-family:var(--min);font-weight:800;font-size:15px;display:flex;align-items:center;justify-content:center;transform:rotate(-12deg);opacity:.75}
 .kx{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px}
@@ -997,7 +997,7 @@ details.more summary::before{border-radius:0;background:var(--ink)}
 
 /* ---------- めくる・入りこむ ---------- */
 .leaf{position:fixed;inset:0;z-index:19;pointer-events:none;overflow:hidden;transform-style:preserve-3d;backface-visibility:hidden}
-.leaf .lc{position:absolute;margin:0!important;background:var(--paper) var(--noise);box-shadow:0 0 0 1px #c9bfa9,0 10px 40px rgba(40,30,10,.3);min-height:100vh}
+.leaf .lc{position:absolute;margin:0!important;background:var(--paper) var(--noise);box-shadow:0 0 0 1px #cfcfd4,0 10px 40px rgba(40,30,10,.3);min-height:100vh}
 .leaf .lc .bar{position:relative!important;top:0!important}
 .leaf .lc *{animation:none!important;transition:none!important}
 .leaf .lc .vis *,.leaf .lc li,.leaf .lc .dgc{opacity:1!important}
@@ -1007,7 +1007,7 @@ details.more summary::before{border-radius:0;background:var(--ink)}
 .zoomer .zc{position:absolute;inset:0;padding:inherit}
 .zoomer .zh{position:absolute;left:50%;top:38%;transform:translate(-50%,-50%);font-family:var(--min);font-weight:800;font-size:40px;white-space:nowrap;opacity:0}
 .unfold{position:fixed;inset:0;z-index:70;pointer-events:auto;cursor:pointer;display:flex;align-items:center;justify-content:center;perspective:1600px}
-.unfold .u1,.unfold .u2{position:absolute;left:0;right:0;height:50%;background:var(--paper) var(--noise);box-shadow:0 0 0 1px #c9bfa9}
+.unfold .u1,.unfold .u2{position:absolute;left:0;right:0;height:50%;background:var(--paper) var(--noise);box-shadow:0 0 0 1px #cfcfd4}
 .unfold .u1{top:0;transform-origin:bottom;display:flex;align-items:flex-end;justify-content:center;padding-bottom:4vh}
 .unfold .u2{bottom:0;transform-origin:top;display:flex;align-items:flex-start;justify-content:center;padding-top:4vh}
 .unfold .u1 b{font-family:var(--min);font-weight:800;font-size:min(16vw,120px);letter-spacing:.08em;line-height:1}
@@ -1023,7 +1023,7 @@ details.more summary::before{border-radius:0;background:var(--ink)}
 .nums .nh{position:absolute;left:0;top:-3px;transform:translateY(-100%);background:var(--shu);color:#fff;font-family:var(--min);font-weight:800;font-size:14px;padding:1px 10px;letter-spacing:.1em}
 .nums button{text-align:left;background:none;border:none;border-left:1px solid var(--rule);padding:8px 12px 10px;font:inherit;color:var(--ink);transition:background .15s}
 .nums button:first-of-type{border-left:none;padding-left:0}
-.nums button:hover{background:#fffdf7}
+.nums button:hover{background:#ffffff}
 .nums b{display:block;font-family:var(--min);font-weight:800;font-size:22px;line-height:1.2;white-space:nowrap}
 .nums em{font-style:normal;font-size:52px;color:var(--shu);letter-spacing:-.02em;margin:0 2px;display:inline-block;animation:count .9s var(--d,.6s) cubic-bezier(.2,.9,.3,1.3) both}
 @keyframes count{from{transform:translateY(24px) scale(.6);opacity:0}}
@@ -1070,6 +1070,350 @@ details.more summary::before{border-radius:0;background:var(--ink)}
 .ys h3,.yc h3,.yc b,.sjk h3,.sjk b,.ytl b{font-family:var(--min)}
 .stamp{white-space:nowrap}@media (max-width:760px){.stamp{font-size:13px}}
 
+/* =====================================================================
+   ニュースサイトの作り（CURRICULUM NEXT）— 新聞デザインの上に重ねる
+   ===================================================================== */
+:root{
+ --paper:#fff;--card:#fff;--ink:#0b0b0c;--ink2:#2b2b2e;--ink3:#66666c;--rule:#dedede;
+ --desk:#fff;--shu:#e1061e;--sumi:#0b0b0c;--blk:#0b0b0c;--soft:#f3f3f1;
+ --old:#eeeeee;--new:#dff3e7;--ex:#fff1bf;
+ --min:"Noto Sans JP","BIZ UDPGothic","Hiragino Sans","Yu Gothic",sans-serif;
+ --lat:"Oswald","Noto Sans JP",sans-serif;
+ --noise:none;
+}
+html,body{background:#fff}
+body{color:var(--ink);font-family:"BIZ UDPGothic","Noto Sans JP","Hiragino Sans",sans-serif}
+#paper{max-width:none;margin:0;background:#fff;box-shadow:none;min-height:100vh}
+#paper::before{display:none}
+main{max-width:1240px;margin:0 auto;padding:22px 32px 100px}
+footer{max-width:1240px;margin:0 auto;padding:22px 32px 48px;border-top:none;background:none;font-size:13.5px;color:var(--ink3);position:relative}
+footer::before{content:"";position:absolute;left:32px;right:32px;top:0;border-top:4px solid var(--ink)}
+@media (max-width:760px){main{padding:14px 16px 90px}footer{padding:18px 16px 40px}footer::before{left:16px;right:16px}}
+.mast{display:none!important}
+
+/* ---------- ロゴ（ワードマーク） ---------- */
+.wm{font-family:var(--lat);font-weight:700;letter-spacing:.02em;line-height:1;white-space:nowrap;font-style:normal}
+.wm em{font-style:normal;color:#fff;background:var(--shu);padding:.04em .22em .06em;margin-left:.18em}
+
+/* ---------- 上の黒い帯 ---------- */
+.bar{background:var(--blk);border-bottom:none;box-shadow:0 1px 0 #000;color:#fff}
+.bar .in{max-width:1240px;margin:0 auto;padding:12px 32px 0;display:grid;grid-template-columns:auto 1fr auto;gap:10px 18px;align-items:center}
+.brand{display:flex;align-items:baseline;gap:12px;font-family:inherit;font-size:inherit;color:#fff;cursor:pointer}
+.brand .wm{font-size:30px}
+.brand .wj{font-family:var(--min);font-weight:700;font-size:13px;letter-spacing:.12em;color:#bdbdc2;border-left:1px solid #444;padding-left:12px}
+.brand:hover .wm{color:#fff}.brand:hover .wm em{background:#ff2a3f}
+.prog{grid-column:3;grid-row:1;color:#bdbdc2;font-size:13px;font-family:var(--min);font-weight:700}
+.prog b{color:#fff;font-family:var(--lat);font-size:20px;margin:0 2px}
+.pbar{height:3px;background:#2a2a2e}.pbar div{background:var(--shu)}
+.bar .nav{grid-column:1/-1;grid-row:2;display:flex;gap:0;border:none;background:none;border-top:1px solid #2c2c30;margin:0 -10px;overflow:visible}
+.nav button{flex:1 1 0;display:block;min-width:0;text-align:left;border:none!important;background:none;padding:10px 10px 11px;color:#e9e9ec;border-radius:0;position:relative;overflow:hidden}
+.nav button i{display:inline;color:#8d8d94;font-family:var(--lat);font-weight:500;font-size:12px;letter-spacing:.06em;margin-right:6px;background:none}
+.nav button b{display:inline;font-family:var(--min);font-weight:700;font-size:15px;color:inherit;white-space:nowrap}
+.nav button small{display:none!important}
+.nav button::after{height:3px;background:var(--shu);bottom:0}
+.nav button:hover,.nav button:focus-visible{background:#1b1b1f;color:#fff}
+.nav button.on{background:none;color:#fff}
+.nav button.on i{color:var(--shu)}
+.nav button.on::after{transform:scaleX(1)}
+@media (max-width:1180px){.bar .nav{display:flex}.nav button{border:none!important;flex:none;padding:10px 12px}.bar .nav{overflow-x:auto;scrollbar-width:none}.bar .nav::-webkit-scrollbar{display:none}}
+@media (max-width:760px){
+ .bar .in{padding:10px 14px 0;grid-template-columns:auto 1fr}
+ .brand .wm{font-size:22px}.brand .wj{display:none}
+ .prog{grid-column:2;justify-self:end;font-size:12px}
+ .bar .nav{margin:0 -14px;padding:0 30px 0 4px}
+ .nav button{padding:9px 10px}
+ .nav button b{font-size:14px}
+ .bar .in::after{content:"横に送れます ▶";color:#ff6b78;bottom:-1px;right:10px;font-size:10.5px}
+ .bar .in{padding-bottom:0}
+}
+
+/* ---------- 柱 → 面のラベル ---------- */
+.hashira{font-family:var(--min);border-bottom:none;padding:0;margin:0 0 14px;gap:12px;align-items:center;color:var(--ink3);font-size:13px}
+.hashira .hn{background:var(--shu);color:#fff;font-family:var(--min);font-weight:900;font-size:13px;padding:3px 10px;letter-spacing:.06em}
+.hashira b{font-weight:900;font-size:14px;color:var(--ink)}
+.hashira .hd{font-family:var(--lat);letter-spacing:.06em;font-size:12px}
+.hashira .hr{font-size:12.5px}
+
+/* ---------- 見出し ---------- */
+h1,.view h1{font-family:var(--min);font-weight:900;letter-spacing:-.005em}
+.view h1{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(16px);clip-path:inset(0 0 100% 0)}to{opacity:1;transform:none;clip-path:inset(0 0 -10% 0)}}
+.view h2{font-family:var(--min);font-weight:900;font-size:25px;border-top:4px solid var(--ink);border-bottom:none;padding:12px 0 2px;margin:38px 0 14px;gap:10px}
+.view h2::before{width:10px;height:22px;background:var(--shu)}
+.view h3{font-family:var(--min);font-weight:900}
+.sub{color:var(--ink2)}
+
+/* ---------- 記事の頭 ---------- */
+.ahd{display:block;border-bottom:1px solid var(--rule);padding:4px 0 22px;margin-bottom:24px;max-width:960px}
+.ahd .vtag{writing-mode:horizontal-tb;display:inline-block;background:var(--ink);color:#fff;font-family:var(--min);font-weight:900;font-size:13px;letter-spacing:.1em;padding:3px 10px;margin:0 8px 10px 0;animation:slide .5s both}
+.akick{display:inline-flex;gap:10px;font-size:14px;color:var(--ink2);vertical-align:top;margin-top:2px}
+.akick .kb{background:var(--shu);font-family:var(--min);font-weight:900;padding:2px 10px;font-size:13px}
+.ahd h1{font-size:50px;line-height:1.25;margin:6px 0 14px}
+.ahd .lead{font-family:var(--min);font-weight:500;font-size:20px;line-height:1.85;color:var(--ink2);border-top:none;padding-top:0;max-width:880px}
+.ahd .lead b{background:linear-gradient(transparent 60%,#ffe066 60%);color:var(--ink);font-weight:700}
+@media (max-width:760px){.ahd h1{font-size:30px}.ahd .lead{font-size:17px}}
+.stamp{width:auto;height:auto;border:none;border-radius:0;background:var(--ink);color:#fff;font-family:var(--min);font-weight:900;font-size:12.5px!important;letter-spacing:.1em;padding:4px 10px;transform:none;opacity:1;mix-blend-mode:normal;top:6px;right:0}
+.stamp::before{content:"";display:inline-block;width:7px;height:7px;background:var(--shu);margin-right:6px;vertical-align:1px}
+.stamp.new{animation:pop .4s 1s cubic-bezier(.3,1.5,.5,1) both}
+@keyframes pop{from{transform:scale(.4);opacity:0}}
+@media (max-width:760px){.ahd .stamp{top:auto;bottom:6px;right:0}.ahd{padding-bottom:40px}}
+
+/* ---------- 本文 ---------- */
+.stp{column-count:1;max-width:860px;column-rule:none}
+.stp li{border-top:1px solid var(--rule);padding:18px 0 18px;gap:14px}
+.stp .sn{font-family:var(--lat);font-weight:700;font-size:34px;color:var(--c)}
+.stp .sh{font-family:var(--min);font-weight:900;font-size:22px}
+.stp p{font-family:inherit;font-size:18px;line-height:1.95;text-align:left;color:var(--ink2)}
+.stp blockquote{border:none;border-left:4px solid var(--ink);background:var(--soft);padding:10px 14px;color:var(--ink2)}
+
+/* ---------- 図解・囲み ---------- */
+.vis{border:none;background:var(--soft);box-shadow:none;padding-top:34px}
+.vis::before{left:0;top:0;background:var(--ink);font-family:var(--min);font-weight:900;font-size:12px;padding:3px 12px}
+.quote{border-top:4px solid var(--ink);border-bottom:1px solid var(--rule);padding-left:66px}
+.quote::before{background:var(--shu);font-family:var(--min);font-weight:900}
+.quote .qh{color:var(--shu)}
+.quote .qt{font-family:var(--min);font-weight:700}
+.panel,.qz,.mq,.ck,.sjk{border:1px solid var(--rule);box-shadow:none;background:#fff}
+.scene{background:#ffffff;border:none;border-left:6px solid #f5b800;box-shadow:none}
+.det{border-top:4px solid var(--ink)}
+details.more{border-color:var(--rule)}
+details.more summary::before{background:var(--ink)}
+.wk{border-color:var(--rule)}
+.sheet{background:#fff}
+.sw{background:#ececec}
+.sw button.on.n{background:var(--ink)}
+
+/* ---------- ボタン ---------- */
+.btn{background:var(--ink);color:#fff;font-family:var(--min);font-weight:700;letter-spacing:.02em;box-shadow:none;padding:11px 20px;transition:background .15s,transform .15s}
+.btn::after{content:" →";font-family:var(--lat)}
+.btn.g{background:#0f7a4a}.btn.r{background:var(--shu);box-shadow:none}.btn.w{background:#fff;color:var(--ink);border:2px solid var(--ink);box-shadow:none}
+.btn:hover,.btn:focus-visible{transform:none;box-shadow:none;background:var(--shu)}
+.btn.r:hover{background:#b0001a;box-shadow:none}.btn.w:hover{background:var(--ink);color:#fff;box-shadow:none}
+.btn:active{transform:translateY(1px);box-shadow:none}
+.lk button,.st{border:1px solid var(--rule);box-shadow:none;background:#fff}
+.lk button:hover,.st:hover{box-shadow:0 8px 24px rgba(0,0,0,.1);border-color:var(--ink);transform:translateY(-2px)}
+.lk .t{font-family:var(--min);font-weight:900}
+.retb,.toast{box-shadow:none;font-family:var(--min);background:var(--ink)}
+.crumb a{font-family:var(--min)}
+
+/* ---------- 1面（トップページ） ---------- */
+.ticker{border:none;background:var(--ink);font-size:15px;margin:0 0 26px}
+.ticker b{background:var(--shu);font-family:var(--min);font-weight:900;padding:6px 16px;letter-spacing:.12em}
+.ticker .tk{padding:6px 0}
+.ticker .tk span::before{content:"";display:inline-block;width:6px;height:6px;background:var(--shu);margin-right:10px;vertical-align:3px}
+
+.top{grid-template-columns:minmax(0,1fr) 320px;gap:0 40px;border-bottom:none;padding-bottom:30px}
+.view .vhb{grid-column:1;writing-mode:horizontal-tb;font-family:var(--min);font-weight:900;font-size:76px;line-height:1.1;letter-spacing:-.02em;border:none;padding:0;margin:4px 0 18px;animation:rise .8s .1s cubic-bezier(.2,.8,.2,1) both}
+.view .vhb br{display:none}
+.view .vhb em{color:var(--shu)}
+.tbody{grid-column:1}
+.idxbox{grid-column:2;grid-row:1/3}
+.kick{background:none;color:var(--shu);font-family:var(--min);font-weight:900;font-size:15px;letter-spacing:.08em;padding:0 0 0 14px;border-left:4px solid var(--shu)}
+.view .sh1{font-family:var(--min);font-weight:700;font-size:24px;color:var(--ink2);margin:10px 0 16px}
+.lead1{font-family:inherit;font-weight:400;font-size:19px;line-height:1.95;border-top:1px solid var(--rule);padding-top:16px;text-align:left;color:var(--ink)}
+.cols{font-family:inherit;font-size:16.5px;column-rule:1px solid var(--rule);color:var(--ink2);text-align:left}
+.cols p{text-indent:0}
+.idxbox{border-left:none;padding:0}
+.idxbox h3{background:none;color:var(--ink);border-top:4px solid var(--ink);padding:10px 0 4px;font-size:15px;letter-spacing:.1em;margin:0 0 4px}
+.idxbox li button{grid-template-columns:52px 1fr;border-bottom:1px solid var(--rule);padding:10px 2px;font-family:var(--min);font-weight:700;font-size:15.5px}
+.idxbox li button i{font-family:var(--lat);font-weight:500;color:var(--shu);font-size:14px}
+.idxbox li button small{font-family:inherit;font-weight:400}
+.idxbox li button:hover{background:var(--soft);padding-left:8px}
+.idxbox .first{background:var(--ink);color:#fff;border:none;padding:16px 16px 10px;margin-top:20px}
+.idxbox .first b{font-family:var(--min);font-weight:900;font-size:17px}
+.idxbox .first .btn{background:#fff;color:var(--ink)}
+.idxbox .first .btn.g{background:var(--shu);color:#fff}
+.idxbox .first .btn:hover{background:var(--shu);color:#fff}
+@media (max-width:1100px){.top{grid-template-columns:1fr}.idxbox{grid-column:1;grid-row:auto;margin-top:24px;border-top:none}}
+@media (max-width:760px){.view .vhb{font-size:44px;border:none;padding:0;margin-bottom:12px}.kick{font-size:13.5px;white-space:normal}.view .sh1{font-size:19px}.lead1{font-size:17px}}
+
+.nums{border-top:4px solid var(--ink);border-bottom:1px solid var(--rule);margin-top:22px;padding-top:12px}
+.nums .nh{background:none;color:var(--ink);top:auto;bottom:100%;transform:none;font-family:var(--min);font-weight:900;font-size:13px;padding:0 0 8px;letter-spacing:.12em}
+.nums b{font-family:var(--min);font-weight:900;font-size:20px}
+.nums em{font-family:var(--lat);font-weight:700;font-size:64px;color:var(--shu);letter-spacing:0;line-height:1}
+.nums button:hover{background:var(--soft)}
+@media (max-width:760px){.nums em{font-size:46px}}
+
+/* 主な5本：カード */
+.keyrow{grid-template-columns:repeat(5,minmax(0,1fr));gap:22px;border-bottom:none;padding:6px 0 10px;border-top:4px solid var(--ink);padding-top:22px}
+.keyrow::before{content:"主な記事";grid-column:1/-1;font-family:var(--min);font-weight:900;font-size:13px;letter-spacing:.12em;margin:-10px 0 -8px}
+.art{display:flex;flex-direction:column;gap:8px;border:none!important;padding:0!important;background:none;overflow:visible}
+.art .avh{writing-mode:horizontal-tb;order:2;max-height:none;border:none;padding:0;font-family:var(--min);font-weight:900;font-size:22px;line-height:1.35;letter-spacing:0}
+.art .avh .tcy{text-combine-upright:none}
+.art::before{content:"";order:0;display:block;height:96px;background:var(--c);background-image:linear-gradient(135deg,rgba(255,255,255,.16) 0 25%,transparent 25% 50%,rgba(255,255,255,.16) 50% 75%,transparent 75%);background-size:28px 28px;transition:filter .2s}
+.art .ak{order:1;font-family:var(--min);font-weight:900;color:var(--c);font-size:12.5px;letter-spacing:.04em}
+.art .ab{order:3;font-family:inherit;font-size:15px;line-height:1.75;color:var(--ink2)}
+.art .aj{order:4;font-family:var(--min);font-weight:900;color:var(--ink);font-size:13.5px}
+.art::after{display:none}
+.art:hover,.art:focus-visible{background:none}
+.art:hover::before{filter:brightness(1.12)}
+.art:hover .avh{text-decoration:underline;text-decoration-color:var(--shu);text-decoration-thickness:3px;text-underline-offset:4px}
+@media (max-width:1100px){.keyrow{grid-template-columns:repeat(3,minmax(0,1fr))}.art:nth-child(n+4){border-top:none}}
+@media (max-width:760px){.keyrow{grid-template-columns:1fr 1fr;gap:18px 14px}.art .avh{font-size:18px}.art::before{height:60px}}
+@media (max-width:480px){.keyrow{grid-template-columns:1fr}}
+
+/* 地図・索引・教科 */
+.zk{border-bottom:none;border-top:4px solid var(--ink);padding:26px 0 10px;margin-top:30px}
+.zk .mapbox{border:none;background:var(--soft);box-shadow:none}
+.zcap{font-family:inherit}
+.zcap b{background:var(--ink);font-family:var(--min);font-weight:900}
+.ztitle{font-family:var(--min);font-weight:900;font-size:30px}
+.ztitle small{color:var(--shu);font-weight:900;font-size:13px;letter-spacing:.1em}
+.zk .sub{font-family:inherit}
+.band{background:none!important;color:var(--ink)!important;border-top:4px solid var(--ink)!important;padding:12px 0 2px!important}
+.band::before{background:var(--shu)!important}
+.ix{gap:0 30px}
+.ixi{grid-template-columns:56px 1fr;border-bottom:1px solid var(--rule);padding:14px 4px}
+.ixi .ip{font-family:var(--lat);font-weight:700;font-size:28px;color:var(--ink);border-right:none;text-align:left}
+.ixi .ip small{font-family:var(--min);color:var(--shu);font-weight:900}
+.ixi .it{font-family:var(--min);font-weight:900;font-size:18px}
+.ixi:hover,.ixi:focus-visible{background:var(--soft)}
+.ixi:hover .it{color:var(--shu)}
+.ixi .ms,.kxi .ms{border:none;border-radius:0!important;background:var(--ink);color:#fff;font-family:var(--min);font-weight:900;font-size:11px;width:auto;height:auto;padding:1px 6px;transform:none;opacity:1}
+.kx{gap:14px}
+.kxi{background:#fff;border:1px solid var(--rule);border-top:5px solid var(--ink);box-shadow:none;padding:12px 14px 14px}
+.kxi .ip{font-family:var(--lat);font-weight:500;color:var(--shu);font-size:13px}
+.kxi b{font-family:var(--min);font-weight:900;font-size:20px}
+.kxi:hover,.kxi:focus-visible{transform:translateY(-3px);box-shadow:0 10px 26px rgba(0,0,0,.12);border-top-color:var(--shu)}
+.colm{grid-template-columns:1fr;border-top:4px solid var(--ink);padding-top:12px;background:none}
+.view .colm h3{writing-mode:horizontal-tb;font-size:15px;letter-spacing:.12em;border:none;padding:0;margin:0 0 6px}
+.colm p{font-family:inherit;color:var(--ink2);font-size:15px}
+
+/* ---------- 動き：場面の切りかえ・記事に入る・はじめの画面 ---------- */
+.leaf .lc{background:#fff;box-shadow:none}
+.zoomer{background:#fff;border:none;box-shadow:0 30px 80px rgba(0,0,0,.25)}
+.zoomer::before{content:"";position:absolute;left:0;top:0;right:0;height:6px;background:var(--shu)}
+.zoomer .zh{font-family:var(--min);font-weight:900;color:var(--ink)}
+.unfold{background:var(--blk);perspective:none}
+.unfold .u1{position:static;height:auto;background:none;box-shadow:none;display:flex;flex-direction:column;align-items:center;gap:16px;padding:0;color:#fff;transform:none}
+.unfold .u1 .wm{font-size:min(11vw,96px)}
+.unfold .u1 .ul{display:block;width:min(70vw,560px);height:4px;background:var(--shu);transform-origin:left}
+.unfold .u1 span{font-family:var(--min);font-weight:700;font-size:min(3.8vw,20px);color:#cfcfd4;letter-spacing:.08em}
+@media print{.bar{background:#fff;color:#000}}
+.unfold .u1 .wm{font-size:min(8.6vw,96px)}
+@media (max-width:760px){.bar .in::after{display:none}}
+.nav button{white-space:nowrap}
+.nums{margin-top:44px}
+.art::before{display:none}
+.art .aim{order:0;position:relative;display:flex;align-items:center;justify-content:center;height:112px;background:var(--c);color:#fff;overflow:hidden;transition:filter .2s}
+.art .aim i{font-style:normal;font-family:var(--min);font-weight:900;font-size:60px;line-height:1;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.art .aim small{position:absolute;left:10px;bottom:6px;font-family:var(--lat);font-weight:700;font-size:13px;letter-spacing:.08em;opacity:.8}
+.art .aim::after{content:"";position:absolute;right:-30px;top:-30px;width:90px;height:90px;border:14px solid rgba(255,255,255,.14);border-radius:50%}
+.art:hover .aim i{transform:scale(1.14)}
+.art:hover .aim{filter:brightness(1.1)}
+@media (max-width:760px){.art .aim{height:72px}.art .aim i{font-size:40px}}
+.art .aj{align-self:flex-start;margin-top:auto}
+.ahd{max-width:none;display:grid;grid-template-columns:minmax(0,1fr) 300px;grid-template-rows:auto auto auto 1fr;column-gap:36px}
+.ahd>.vtag,.ahd>.akick{grid-column:1;justify-self:start}
+.ahd>.vtag{grid-row:1}
+.ahd>.akick{grid-row:2;margin-bottom:4px}
+.ahd>h1{grid-column:1;grid-row:3}
+.ahd>.lead{grid-column:1;grid-row:4}
+.ahero{grid-column:2;grid-row:1/5;position:relative;min-height:240px;background:var(--c);color:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden;animation:heroin .8s .15s cubic-bezier(.2,.8,.2,1) both}
+.ahero i{font-style:normal;font-family:var(--min);font-weight:900;font-size:120px;line-height:1}
+.ahero small{position:absolute;left:14px;bottom:10px;font-family:var(--lat);font-weight:700;letter-spacing:.2em;font-size:13px;opacity:.85}
+.ahero::before{content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;border:28px solid rgba(255,255,255,.14);border-radius:50%}
+.ahero::after{content:"";position:absolute;left:0;top:0;width:100%;height:6px;background:rgba(0,0,0,.25)}
+@keyframes heroin{from{clip-path:inset(0 0 0 100%)}to{clip-path:inset(0 0 0 0)}}
+.ahd .stamp{grid-column:1;grid-row:1;justify-self:end;position:static;align-self:start}
+@media (max-width:900px){.ahd{grid-template-columns:1fr}.ahero{grid-column:1;grid-row:auto;min-height:120px;margin-top:16px}.ahero i{font-size:70px}}
+@media (max-width:760px){.ahd{padding-bottom:22px}.ahd .stamp{position:static}}
+@media (max-width:760px){.view .vhb{font-size:clamp(30px,9.6vw,44px)}}
+
+/* ===== 検品1回目のあと ===== */
+:root{--soft:#f4f4f5}
+/* 1〜3 上の帯：1行で横に送る */
+.bar .nav{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent);padding-right:40px}
+.bar .nav::-webkit-scrollbar{display:none}
+.nav button{flex:0 0 auto!important;padding:10px 14px 11px}
+.nav button i{font-size:11.5px}
+@media (min-width:1300px){.bar .nav{-webkit-mask-image:none;mask-image:none;padding-right:0;justify-content:space-between}}
+@media (max-width:760px){.brand{flex-direction:column;align-items:flex-start;gap:2px}.brand .wj{display:block;border:none;padding:0;font-size:10px;letter-spacing:.08em}}
+/* 4 通知表の図 */
+.paper{background:#fff!important;border:1px solid #cfcfd4!important;border-radius:0!important;box-shadow:none!important}
+.paper *{font-family:"BIZ UDPGothic","Noto Sans JP",sans-serif!important}
+.dq,.stp blockquote{font-family:"BIZ UDPGothic","Noto Sans JP",sans-serif}
+.dq{background:var(--soft);border-left:5px solid var(--ink)}
+/* 5 クリームの囲み */
+.scene{background:#fff!important;border:1px solid var(--rule)!important;border-left:6px solid var(--shu)!important}
+.when,.wkhint{background:#fff;border:2px solid var(--ink);border-radius:0!important;color:var(--ink)}
+.pvr.mv span,.pvr span.mv{background:#fff;border:2px solid var(--ink)!important;border-radius:0!important}
+.vis .pvr span,.vis .kmc,.vis .cb{border-radius:0!important}
+.kmc.off{color:#5a5a60!important;background:#f4f4f5!important}
+/* 7 主な記事カード */
+.art .aim small{font-family:var(--min);font-weight:700;font-size:12.5px;letter-spacing:.04em;opacity:.95}
+.art .aim::after{display:none}
+.art .aim{justify-content:flex-start;padding:0 18px}
+.art .aim i{font-size:64px}
+.art .aim small{left:auto;right:12px;bottom:10px}
+@media (max-width:760px){
+ .keyrow{grid-template-columns:1fr!important;gap:0}
+ .art{display:grid!important;grid-template-columns:84px 1fr;gap:4px 14px;padding:14px 0!important;border-top:1px solid var(--rule)!important}
+ .art .aim{grid-row:1/4;height:84px;justify-content:center;padding:0}
+ .art .aim i{font-size:40px}.art .aim small{display:none}
+ .art .ak{grid-column:2}.art .avh{grid-column:2;font-size:18px}.art .ab{grid-column:2;font-size:14.5px}.art .aj{display:none}
+ .art:first-child{grid-template-columns:1fr;border-top:none!important}
+ .art:first-child .aim{grid-row:auto;height:150px}.art:first-child .aim i{font-size:72px}
+ .art:first-child>*{grid-column:1!important}
+}
+/* 8 段組みをやめる */
+.cols{column-count:auto!important;column-rule:none;display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+.cols p:last-child{grid-column:1/-1}
+@media (max-width:760px){.cols{grid-template-columns:1fr}}
+.colm p{column-width:auto!important;column-count:1!important;column-rule:none!important;max-width:900px}
+/* 9 番号 */
+.ixi .ip{font-size:26px;line-height:1}
+.ixi .ip small{display:block;font-family:var(--lat);color:var(--shu);font-size:11px;font-weight:700;letter-spacing:.08em}
+/* 10 開いた印を記事の頭から外す */
+.ahd .stamp{display:none}
+/* 11 記事のページは真ん中に */
+body.topic main{max-width:1060px}
+body.topic .stp{max-width:none}
+/* 13 折り返し */
+h1,h2,h3,.sh,.sh1,.it,.avh,.ztitle,.vhb,.lead,.lead1{text-wrap:balance;word-break:auto-phrase}
+/* 15 安っぽい部品 */
+.ask{border:3px solid var(--ink)!important;background:#fff!important;color:var(--ink)!important;border-radius:0!important}
+.ask:hover{background:var(--ink)!important;color:#fff!important}
+.what{border:3px solid var(--ink)!important;border-radius:0!important;background:#fff!important}
+.vis .vy,.vy{background:var(--ink)!important;border-radius:0!important}
+.sticky{border-radius:0!important}
+.checks2 div{border:1px solid var(--rule)!important;border-radius:0!important;background:#fff!important}
+/* 16〜18 動き */
+.rv{transition:opacity .3s ease,transform .3s ease;transform:translateY(10px)}
+.view h1{animation-duration:.45s}
+body.unfolding .view .vhb{animation-delay:.75s}
+/* 20 要点の帯 */
+.ticker .tk{animation:tick 70s linear infinite}
+.tst td.off{background:repeating-linear-gradient(45deg,#f4f4f5,#f4f4f5 5px,#e6e6e9 5px,#e6e6e9 10px)!important;color:#55555b!important;font-weight:700}
+.wk .em{background:repeating-linear-gradient(45deg,#f4f4f5,#f4f4f5 6px,#e6e6e9 6px,#e6e6e9 12px)!important;color:#55555b}
+.art{animation:none!important}
+.ahd .vtag{display:none}
+@media (max-width:760px){.art:first-child{display:flex!important;flex-direction:column}.art:first-child .aim{height:150px}}
+/* ===== 検品2回目のあと ===== */
+@media (max-width:1299px){.nav button{padding:10px 8px 11px}.nav button b{font-size:14px}.nav button i{margin-right:4px}}
+.nums button:nth-of-type(3) em{font-size:clamp(34px,3.6vw,56px)}
+.nums b{white-space:normal}
+.view :is(p,li,b,span,button,small,td,th,div,h1,h2,h3){word-break:auto-phrase}
+.sticky{background:#fff!important;border:2px solid var(--ink)!important;box-shadow:none!important;transform:none!important}
+.sticky,.hw{font-family:"BIZ UDPGothic","Noto Sans JP",sans-serif!important}
+.sticky b,.sticky strong{color:var(--shu)}
+.cols{display:block!important}
+.cols p:last-child{grid-column:auto}
+.paper{max-width:none!important}
+.paper::before{border-color:#e6e6e9!important}
+.sx::after{display:none}
+/* ===== 検品3回目のあと ===== */
+.ixi .it{padding-right:34px}
+.cyc0{z-index:3;position:relative}
+.cyc .cyc0{z-index:3}
+.yconc{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:12px}
+.yconc .yc{max-width:none!important;width:auto!important}
+@media (max-width:760px){.yconc{grid-template-columns:1fr!important}}
+b.rec{display:inline-block;background:var(--shu);color:#fff;font-size:12.5px;padding:0 8px;margin-right:6px;vertical-align:2px}
+.lk .w:empty::before{content:"関連記事"}
+.lk .t{white-space:normal}
+.pet .bd,.pet .ea{background:#3d3d42!important}
+
 </style>
 </head>
 <body>
@@ -1077,22 +1421,22 @@ details.more summary::before{border-radius:0;background:var(--ink)}
 <header class="mast" id="mast">
  <div class="mtop"><span>次の学習指導要領を読む</span><span class="opt">校内向け</span><span class="opt">中教審「答申（案）」特集</span><span class="mno">第1号</span></div>
  <div class="mrow">
-  <div class="mtitle" data-go="home" role="link" aria-label="1面へ"><span class="mv">答申（案）特集</span><b>変化新報</b></div>
+  <div class="mtitle" data-go="home" role="link" aria-label="1面へ"><b class="wm">CURRICULUM<em>NEXT</em></b></div>
   <div class="mdate"><div>2026年（令和8年）</div><div class="md">12月12日<small>土曜日</small></div><div>令和8年12月11日の答申（案）を読む</div></div>
   <div class="mread"><small>開いた記事</small><b id="mreadn">0</b><span>／26</span><div class="mrb"><i id="mrbar"></i></div></div>
  </div>
 </header>
 <div class="bar"><div class="in">
- <div class="brand" data-go="home"><i>答申</i>変化新報</div>
+ <div class="brand" data-go="home"><span class="wm">CURRICULUM<em>NEXT</em></span><span class="wj">学習指導要領ニュース</span></div>
  <div class="nav" id="nav">
-  <button data-go="home" style="--c:#2d6fb8"><i>1面</i><b>地図</b><small>全体のつながり</small></button>
-  <button data-go="me" style="--c:#1f7a4d"><i>2面</i><b>わたしの場合</b><small>学年の時数</small></button>
-  <button data-go="chain" style="--c:#5b6b82"><i>3面</i><b>もし〜なら？</b><small>問いで一周</small></button>
-  <button data-go="year" style="--c:#c2452d"><i>4面</i><b>評価の1年間</b><small>先生は何をする</small></button>
-  <button data-go="maruGame" style="--c:#c2452d"><i>5面</i><b>◯を付けてみよう</b><small>体験してみる</small></button>
-  <button data-go="week" style="--c:#2d6fb8"><i>6面</i><b>1週間で見る</b><small>時間割で比べる</small></button>
-  <button data-go="subj" style="--c:#8a6d1e"><i>7面</i><b>教科ごとの変化</b><small>11教科を見比べる</small></button>
-  <button data-go="quiz" style="--c:#7a5a12"><i>8面</i><b>確かめクイズ</b><small>18問</small></button>
+  <button data-go="home" style="--c:#1858d6"><i>01</i><b>地図</b><small>全体のつながり</small></button>
+  <button data-go="me" style="--c:#0a8a52"><i>02</i><b>わたしの場合</b><small>学年の時数</small></button>
+  <button data-go="chain" style="--c:#0b0b0c"><i>03</i><b>もし〜なら？</b><small>問いで一周</small></button>
+  <button data-go="year" style="--c:#d7192d"><i>04</i><b>評価の1年間</b><small>先生は何をする</small></button>
+  <button data-go="maruGame" style="--c:#d7192d"><i>05</i><b>◯を付けてみよう</b><small>体験してみる</small></button>
+  <button data-go="week" style="--c:#1858d6"><i>06</i><b>1週間で見る</b><small>時間割で比べる</small></button>
+  <button data-go="subj" style="--c:#0b0b0c"><i>07</i><b>教科ごとの変化</b><small>11教科を見比べる</small></button>
+  <button data-go="quiz" style="--c:#0b0b0c"><i>08</i><b>確かめクイズ</b><small>18問</small></button>
  </div>
  <div class="prog" id="prog"></div>
 </div><div class="pbar"><div id="pbar"></div></div></div>
@@ -1104,21 +1448,21 @@ details.more summary::before{border-radius:0;background:var(--ink)}
 // ===== 話（テーマ） =====
 // g: 印の文字 / c: 色 / x,y: 地図の位置（0〜1000, 0〜640）
 const T = {
-schedule:{g:'時',c:'#5b6b82',x:500,y:70,title:'いつから変わる？',one:'改訂は今年度末。<b>令和10年度に先行実施</b>、<b>令和12年度に小学校で全面実施</b>。今年度採用の先生は5年目に全面実施を迎える。',
+schedule:{g:'時',c:'#0b0b0c',x:500,y:70,title:'いつから変わる？',one:'改訂は今年度末。<b>令和10年度に先行実施</b>、<b>令和12年度に小学校で全面実施</b>。今年度採用の先生は5年目に全面実施を迎える。',
  before:['今の学習指導要領は平成29年告示・令和2年度から全面実施'],
  after:['令和8年度末：小・中学校の学習指導要領を改訂（告示＝国が正式に公表）<span class="pg">P92</span>','令和10年度：時数の組み替え・情報の領域・不登校の子の特別の教育課程が先行実施<span class="pg">P37・81・388</span>','令和10年度末まで：「◯」の付け方と見取る姿が国から示される<span class="pg">P67</span>','令和12年度：小学校で全面実施（中学校は令和13年度）'],
  ex:{t:'若い先生の5年間',s:[['1年目（R8）','今の学習指導要領で授業。答申（案）が出て、年度末に新しい学習指導要領が告示。'],['2年目（R9）','解説・教科書づくりが進む。'],['3年目（R10）','先行実施。情報の領域や時数の組み替えを試す学校が出る。'],['5年目（R12）','新しい教科書・時数・評価で全面実施。']]},
  more:'告示案は年度内にもう一度、意見募集がある（参考資料1）。12月18日に初等中等教育分科会で審議し、その後の総会で正式な答申になる予定（文部科学省Webの開催案内）。',
  links:[['joho','令和10年度から段階的に始まる'],['chosei','令和10年度から現行の時数を基礎に使える'],['maru','◯の付け方は令和10年度末までに示される'],['ima','全面実施を待たずにできること']]},
 
-hyoka:{g:'評',c:'#c2452d',x:250,y:200,title:'評価がいちばん変わる',one:'3つ目の観点「主体的に学習に取り組む態度」に<b>ABCを付けるのをやめ</b>、評定にも入れない。その子のよさは<b>所見に文章で</b>、学びの姿は<b>思考・判断・表現の「◯」</b>で表す。',
+hyoka:{g:'評',c:'#d7192d',x:250,y:200,title:'評価がいちばん変わる',one:'3つ目の観点「主体的に学習に取り組む態度」に<b>ABCを付けるのをやめ</b>、評定にも入れない。その子のよさは<b>所見に文章で</b>、学びの姿は<b>思考・判断・表現の「◯」</b>で表す。',
  before:['知識・技能 A','思考・判断・表現 B','主体的に学習に取り組む態度 B','→ 3つから評定'],
  after:['知識・技能 A','思考・判断・表現 <b>B◯</b>','3つ目はABCを付けない','→ 2つから評定。伸びやよさは総合所見に'],
  ex:{t:'職員室で',s:[['若手','態度の評価がなくなるなら、楽になりますね。'],['先輩','なくなるんじゃないよ。ABCを付けないだけ。思考・判断・表現の学習で見られた姿を◯で表すし、所見にも書く。'],['若手','ノートの提出回数で付けていたのは？'],['先輩','それは答申がはっきり問題にしている。提出や締め切りは「勤勉さ」で、学びに向かう力とは別だよ。']]},
  more:'答申（案）が扱うのは指導要録の評価の考え方。通知表の形は、それに合わせて学校・設置者が決める。3つ目の観点の名前は「学びに向かう力・人間性」などとすることが考えられている。<span class="pg">P64〜65</span>',
  links:[['maru','では◯はどんな子に付けるの？'],['hyokasyorui','評価の書類と評定の時期も変わる'],['tangen','評価課題から単元を考える'],['k_tokkatsu','特別活動の◯は意味が変わる'],['k_taiiku','体育の評価も変わる']]},
 
-maru:{g:'◯',c:'#c2452d',x:120,y:330,title:'「◯」はどんな子に付ける？',one:'<b>「◯」は、思考・判断・表現の評価（A・B・C）の横に付け足す新しい印</b>（例：B◯）。なぜこんな印ができたのか、下の①〜⑤の順に読むと分かります。',
+maru:{g:'◯',c:'#d7192d',x:120,y:330,title:'「◯」はどんな子に付ける？',one:'<b>「◯」は、思考・判断・表現の評価（A・B・C）の横に付け足す新しい印</b>（例：B◯）。なぜこんな印ができたのか、下の①〜⑤の順に読むと分かります。',
  before:['主体的な態度をA・B・Cで評価','粘り強さ＝ノートの提出回数、になりがち'],
  after:['①自分から問いを見いだす（取り組みの積極さだけではない）','②うまくいかないとき、やり方を変える・考えを直す','③友達の考えを取り入れ、根拠を示して話し合う','→ これが続けて見られたら「B◯」のように付ける'],
  ex:{t:'5年 算数 1年間を通して',s:[['4月 小数のかけ算','「かける数が1より小さいと、どうして小さくなるの？」と自分から問いを出す（①）'],['秋 速さ','図でうまくいかず、数直線に変えて考え直す（②）'],['冬 割合','友達の図を見て「その方が分かりやすい」と自分のノートを直す（③）'],['学年末','こうした姿が続けて見られたので、思考・判断・表現を「B◯」に']]},
@@ -1126,35 +1470,35 @@ maru:{g:'◯',c:'#c2452d',x:120,y:330,title:'「◯」はどんな子に付け�
  game:true,
  links:[['hyoka','評価の全体像に戻る'],['hyokasyorui','学年末にまとめて判断できる'],['k_sansu','算数の授業で見取る']]},
 
-hyokasyorui:{g:'書',c:'#c2452d',x:250,y:450,title:'評価の書類と評定の時期',one:'<b>単元の目標がそのまま評価規準</b>。「指導と評価の計画」は文書の形にしなくてもよい方向。<b>評定は学年末だけにできる</b>。学期中は途中で見取って学び直させる評価が中心に。',
+hyokasyorui:{g:'書',c:'#d7192d',x:250,y:450,title:'評価の書類と評定の時期',one:'<b>単元の目標がそのまま評価規準</b>。「指導と評価の計画」は文書の形にしなくてもよい方向。<b>評定は学年末だけにできる</b>。学期中は途中で見取って学び直させる評価が中心に。',
  before:['学校で「内容のまとまりごとの評価規準」をつくる','毎時間、いくつもの観点で記録（1時間ごとに授業を完結させようとする「本時主義」とも重なって）','学期ごとに評定を確定し、あとから変えない'],
  after:['「内容のまとまりごとの評価規準」は国が例を示すので、学校でつくらなくてよい<span class="pg">P71</span>','単元の評価規準は単元の目標そのもの。つくるのは知識・技能と思考・判断・表現だけ','学年末だけで評定をまとめられる。あとで伸びた子の伸びが入る<span class="pg">P72</span>'],
  ex:{t:'3年 算数「わり算」',s:[['3時間目','3問だけの小テスト。点は成績に入れない。'],['4時間目','結果で「図で考え直す組」「文章題に進む組」に分かれる。'],['2週間後・1か月後','同じ種類の問題を少しだけ出す（間をあけて思い出す練習）。'],['単元の終わり','「この式になる問題をつくって説明する」課題で、思考・判断・表現を見る。']]},
  more:'形成的評価＝学習の途中で見取り、子供が学び方を直すのに生かす評価。総括的評価＝成績としてまとめる評価。思考・判断・表現は、ペーパーテストに偏らず、論述・レポート・口頭での説明・プレゼン・作品で見る。小学校では単元テストだけで評価する例が多いことが課題とされている。<span class="pg">P64〜66・72</span>',
  links:[['tangen','評価課題から単元を逆算する'],['hataraki','書類が減ると働き方も変わる'],['maru','◯も学年末にまとめて判断']]},
 
-jisu:{g:'数',c:'#2d6fb8',x:750,y:200,title:'授業時数はこう変わる',one:'1年間の総時数は<b>変わらない</b>。3年生以上に<b>情報の領域</b>（3・4年30、5・6年35）ができる分、ほかの教科を<b>3〜4%ずつ</b>減らす。1・2年生と道徳・特活は変わらない。',
+jisu:{g:'数',c:'#1858d6',x:750,y:200,title:'授業時数はこう変わる',one:'1年間の総時数は<b>変わらない</b>。3年生以上に<b>情報の領域</b>（3・4年30、5・6年35）ができる分、ほかの教科を<b>3〜4%ずつ</b>減らす。1・2年生と道徳・特活は変わらない。',
  before:['5年 国語175・算数175','5年 社会100・理科105','5年 総合70'],
  after:['5年 国語169・算数169（各−6）','5年 社会96・理科101（各−4）','5年 総合＝探究の領域67＋情報の領域35'],
  ex:{t:'1年で6時間減るとは',s:[['国語（5年）','175→169。1年で6時間。小さな単元1つ分くらい。'],['週にすると','0.17コマ。1か月に1時間も減らない。'],['どう吸収？','同じ授業を急ぐのではなく、内容そのものを減らす（精選）。']]},
  more:'減り方は3年生以上の各学年で3〜4%。年35コマ以下の教科（道徳・特活・外国語活動）は減らさない。6年間でいちばん減るのは国語（30コマ）、次が算数（24コマ）。数字は答申（案）の標準授業時数の案（P82）と現行（P83）の比較で、最終的には法令で決まる。<span class="pg">P80〜83</span>',
  links:[['joho','減らした分が情報の領域になる'],['seisen','減る時間は内容の精選で吸収'],['chosei','さらに学校で最大15%組み替えられる'],['me','自分の学年の時数を見る']]},
 
-joho:{g:'情',c:'#1f7a4d',x:880,y:330,title:'情報の領域ができる',one:'総合的な探究の時間の中に、3年生以上の<b>情報の領域</b>。パソコンの使い方の時間ではなく、<b>探究や各教科を支える力</b>を育てる時間。',
+joho:{g:'情',c:'#0a8a52',x:880,y:330,title:'情報の領域ができる',one:'総合的な探究の時間の中に、3年生以上の<b>情報の領域</b>。パソコンの使い方の時間ではなく、<b>探究や各教科を支える力</b>を育てる時間。',
  before:['タイピング・グラフづくり・データ分析を各教科でばらばらに','プログラミングは算数・理科の単元の中で'],
  after:['情報の領域にまとめて学ぶ（どこから移すかはこれから整理）<span class="pg">P144・261</span>','ミニ探究ユニット：小さな単元で、情報のスキルと探究を行き来する','情報ブロック：情報モラル・情報の特徴・しくみなど基礎のまとまり<span class="pg">P255・333</span>'],
  ex:{t:'4年「わたしたちのタブレットルール」',s:[['1','1週間の使い方をふり返り、よかったこと・困ったことを出す'],['2','表やグラフで、クラスの使い方の傾向を整理する'],['3','長く使うと体や生活にどう影響するかを調べる<span class="pg">P76</span>'],['4','「マイルール」を1か月試し、データで確かめて直す']]},
  more:'育てる力は3つ：①使って解決する（中心）②正しく安全に扱う（情報モラル、ネットの情報の見分け方、個人情報・著作権、AI）③しくみを知る（コンピュータ、AI、プログラミング、データ）。学年の流れの例：3年＝うそやまちがった情報／4年＝AIの答えもうのみにしない／5・6年＝SNSの特性。年間の置き方は自由で、1学期にまとめる案もある。国が授業動画つきの教材をつくり毎年更新する。小学校向けの研修教材は令和9年度末までにつくる。小学校でだれが教えるかは書かれていない。<span class="pg">P75・241〜266・333</span>',
  links:[['jisu','この時間はほかの教科から生まれる'],['sogo','総合の「探究の領域」と2本立て'],['ai','AIとの付き合い方も学ぶ'],['k_kokugo','ローマ字入力はここが中心に'],['k_sansu','グラフ・データの扱いも関係']]},
 
-chosei:{g:'組',c:'#2d6fb8',x:750,y:450,title:'時数を学校で組み替える',one:'各教科を学校の判断で<b>最大15%</b>下げ、ほかの教科・学校独自の時間・<b>先生の研修</b>に回せる（調整授業時数制度）。国への申請はいらない。',
+chosei:{g:'組',c:'#1858d6',x:750,y:450,title:'時数を学校で組み替える',one:'各教科を学校の判断で<b>最大15%</b>下げ、ほかの教科・学校独自の時間・<b>先生の研修</b>に回せる（調整授業時数制度）。国への申請はいらない。',
  before:['標準の時数どおりに組む','時数を動かせるのは国の指定を受けた特例校だけ'],
  after:['①ほかの教科に上乗せ ②新しい教科をつくる ③裁量的な時間（週2コマ程度まで）','裁量的な時間のうち週1コマ程度は先生の研究・研修に<span class="pg">P33・35</span>','学習指導要領の内容はすべて扱うのが前提'],
  ex:{t:'ある小学校が使ったら',s:[['時間を生む','1コマを45分→40分に（先に試した研究開発学校の多くがこのやり方）<span class="pg">P36</span>'],['子供の時間','週1回「学びの時間」：学び直し、読書、マイ探究、ソーシャルスキル'],['先生の時間','水曜6時間目を全校そろって研究・研修。打ち合わせや事務連絡には使わない方向'],['手続き','教育委員会への届けに書き、学校のWebサイトで公表']]},
  more:'道徳・特活・外国語活動など年35コマ以下の時間は下げられない。行事・クラブ・児童会には上乗せできない。学校運営協議会（保護者や地域の人が学校運営に参加する会）がある学校は承認を受ける。今の授業時数特例校・教育課程特例校はこの制度にまとまる。先取りして試すサキドリ研究校332校＋研究開発学校68校＝400校。<span class="pg">P30〜39</span>',
  links:[['koma','週のコマ数も減らす'],['hataraki','研修の時間が生まれる'],['jisu','もとになる標準の時数'],['k_kokugo','国語の時間を新聞の読み比べに回す例']]},
 
-koma:{g:'週',c:'#2d6fb8',x:880,y:560,title:'週のコマ数を減らす',one:'年間を<b>40週</b>で考え、まずは週28コマに。めざすのは<b>授業27コマ＋研究・研修1コマ</b>。',
+koma:{g:'週',c:'#1858d6',x:880,y:560,title:'週のコマ数を減らす',one:'年間を<b>40週</b>で考え、まずは週28コマに。めざすのは<b>授業27コマ＋研究・研修1コマ</b>。',
  before:['35週で割って週29コマ','予備を積み増して年1086コマを超える学校も'],
  after:['40週を標準に（授業日196日以上の小学校は約99%）<span class="pg">P38</span>','27コマ×40週＝1080。標準の1015を満たす（40週は行事なども含む週数なので、実際の余裕はこれより少ない）<span class="pg">P35</span>','4月は少なめ・秋は多め、と週ごとに変えてよい<span class="pg">P56</span>'],
  ex:{t:'計算してみると',s:[['いま','29コマ×35週＝1015（ぴったりで余裕がない）'],['これから','27コマ×40週＝1080（40週は行事も含むので、全部が授業の週ではない）'],['すでに','小学校の約3割（31.1%）が週28コマ以下<span class="pg">P55</span>']]},
@@ -1162,49 +1506,49 @@ koma:{g:'週',c:'#2d6fb8',x:880,y:560,title:'週のコマ数を減らす',one:'�
  more:'「1コマ45分」は今の法令の表に書かれているが、各学校が適切に決められることを法令と総則ではっきりさせる。時数を上乗せしがちな2つの心配（不測の事態・教科書が終わらない）は、裁量的な時間と教科書の精選で解消する。<span class="pg">P38・55〜56</span>',
  links:[['chosei','組み替えで研修の時間をつくる'],['hataraki','先生の働き方'],['seisen','教科書が終わらない心配を減らす']]},
 
-seisen:{g:'減',c:'#7a5a12',x:620,y:330,title:'教える内容を減らす',one:'時数を減らすだけでなく、<b>内容そのものを減らす</b>（精選）。教科書も「必ず扱う所」と「必要に応じて扱う所」が分かる形に。「教科書を教える」から「教科書で教える」へ。',
+seisen:{g:'減',c:'#0b0b0c',x:620,y:330,title:'教える内容を減らす',one:'時数を減らすだけでなく、<b>内容そのものを減らす</b>（精選）。教科書も「必ず扱う所」と「必要に応じて扱う所」が分かる形に。「教科書を教える」から「教科書で教える」へ。',
  before:['教科書を最初から最後まで全部扱う','6年の歴史を通史として全部','4年で「億・兆」'],
  after:['国語の教科書は「基幹教材」と「関連教材」に<span class="pg">P143</span>','6年の歴史は「通史として網羅しない」<span class="pg">P157</span>','億・兆は3年の「万」の学習にまとめる'],
  ex:{t:'5年 理科「植物の発芽と成長」',s:[['これまで','発芽の条件の実験と、種子の養分の実験を別々に'],['これから','「発芽に必要なものはどこから来る？」の1つの問いでつなぐ'],['浮いた時間','子供が自分で条件を変えた実験を計画する']]},
  more:'精選は「学力向上に役立つ精選」。時数を15%下げても教科書の内容をおおむね扱える作り方を国が検討する。算数・理科では指導書で必ず扱う内容が分かるようにする方向。教科ごとの一覧は各教科の画面へ。<span class="pg">P57〜63</span>',
  links:[['jisu','減った時間を吸収する'],['tangen','浮いた時間で深く学ぶ'],['k_sansu','算数で減る・移る内容'],['k_shakai','社会で減る内容'],['k_rika','理科でまとまる内容']]},
 
-tangen:{g:'単',c:'#7a5a12',x:500,y:450,title:'単元のつくり方が変わる',one:'1時間ずつ教科書を進めるのではなく、<b>単元のゴール（力が付いたかを見る課題）を先に決め</b>、そこから授業を逆算する。',
+tangen:{g:'単',c:'#0b0b0c',x:500,y:450,title:'単元のつくり方が変わる',one:'1時間ずつ教科書を進めるのではなく、<b>単元のゴール（力が付いたかを見る課題）を先に決め</b>、そこから授業を逆算する。',
  before:['教科書の順に1時間ずつ考える','評価は「この時間はこの観点」と割り振る'],
  after:['①目標＝評価規準 → ②評価課題 → ③学習の流れ → ④途中で見取る場面 → ⑤授業 → ⑥まとめの評価<span class="pg">P71〜73</span>','この考え方は告示とともに国が示すことが望ましいとされた'],
  ex:{t:'高学年 国語「読む・書く・話す」を1本の線で',s:[['1学期 論説を読む','筆者が主張と根拠をどう組み立てているかを読む'],['2学期 意見文を書く','同じ観点を自分の文章に使う'],['3学期 提案スピーチ','聞き手を納得させる'],['つなぐ線','3つとも「主張の構築と吟味」という言葉の働き<span class="pg">P135・138</span>']]},
  more:'新しいキーワード：<b>統合的な理解</b>＝ばらばらの知識がつながり、ほかの場面でも使える理解になること。<b>総合的な発揮</b>＝むずかしい課題に、いくつもの考える力を組み合わせて使うこと。学習指導要領は各教科のこの2つを表の形で示し、Webで検索できる形でも出る。これだけを取り出して評価する必要はない。<span class="pg">P12〜14・20・70</span>',
  links:[['hyokasyorui','単元の目標＝評価規準'],['seisen','教科書の基幹教材に時間をかける'],['k_kokugo','国語の「話や文章の機能」'],['sogo','総合の探究も同じ考え方']]},
 
-sogo:{g:'探',c:'#1f7a4d',x:750,y:70,title:'総合的な探究の時間',one:'名前が小学校から高校まで<b>「総合的な探究の時間」</b>にそろう。3年生以上は<b>「探究の領域」と「情報の領域」</b>の2本立て。',
+sogo:{g:'探',c:'#0a8a52',x:750,y:70,title:'総合的な探究の時間',one:'名前が小学校から高校まで<b>「総合的な探究の時間」</b>にそろう。3年生以上は<b>「探究の領域」と「情報の領域」</b>の2本立て。',
  before:['1年間に1つの大きなテーマを学年みんなで','「課題設定→収集→整理→表現」を毎回なぞる','評価規準は3観点×10要素'],
  after:['<b>テーマ探究</b>（共通テーマで広げる）と<b>マイ探究</b>（自分の興味で深める）を組み合わせる<span class="pg">P326〜327</span>','研究するだけでなく、行動する・つくる探究も<span class="pg">P328</span>','評価規準は5要素程度に簡単に<span class="pg">P339</span>'],
  ex:{t:'5年の1年間',s:[['1学期','テーマ探究「わたしたちの町の防災」。地域の人に聞き、町を歩く'],['2学期','マイ探究。家の備蓄を見直す／外国の人向けの避難所案内をつくる／防災クイズのアプリをつくる'],['3学期','地域の人に発表し、意見をもらって改善']]},
  more:'6年の卒業研究のような「節目の探究」を置くのが望ましい。論述・レポート・プレゼン・作品づくりを学習指導要領に書く。遠足・宿泊学習は探究として成り立つ部分だけ代わりにできる（儀式や、文化的行事・運動会などの準備は原則だめ。学習発表会は除く）。地域の人とは「出会い・伴走・協働」の3つの関わり方で。見た目は立派でも力が付いていない「偽の熟達」に注意。<span class="pg">P327〜346</span>',
  links:[['joho','もう1つの柱、情報の領域'],['ai','AIに頼りすぎた探究に注意'],['tangen','ゴールから考えるのは同じ'],['k_tokkatsu','行事との関係']]},
 
-ai:{g:'AI',c:'#1f7a4d',x:620,y:200,title:'AI・端末との付き合い方',one:'端末は<b>いつでも使える前提</b>に書き直す。そのうえで、<b>AIに考えることを任せすぎない</b>ことが、どの教科でも強調される。',
+ai:{g:'AI',c:'#0a8a52',x:620,y:200,title:'AI・端末との付き合い方',one:'端末は<b>いつでも使える前提</b>に書き直す。そのうえで、<b>AIに考えることを任せすぎない</b>ことが、どの教科でも強調される。',
  before:['端末は「5人に1台」の時代の書き方','調べ学習はまとめを提出して終わり'],
  after:['書く・話す・つくる「外に出す」活動を大事に<span class="pg">P27</span>','AI要約のコピペ対策：口で説明させる、テストモードでブラウザを使えなくする<span class="pg">P25</span>','国語の要約・外国語の宿題・図工の表現はAIに任せない'],
  ex:{t:'コピペを防ぐ単元の終わり方',s:[['いつもの終わり','調べたことをスライドにまとめて提出'],['これから','最後に1人2分の「説明タイム」'],['質問する','「どうしてそう言えるの？」「どこで確かめた？」'],['見るもの','答えられるか＝自分で考えたか']]},
  more:'教科ごとの考え方：国語＝要約や最初の考えを書く単元では不用意に使わない<span class="pg">P144</span>／外国語＝AI翻訳で済む宿題は出さない。AIとの会話は人と話すための練習<span class="pg">P286</span>／図工・音楽＝表現の過程をAIに任せない<span class="pg">P225</span>／道徳＝AIの使い方そのものを教材にできる<span class="pg">P318</span>。宿題も、一律から少しずつ子供が選べる形へ<span class="pg">P9</span>。',
  links:[['joho','AIのしくみや危険は情報の領域で'],['sogo','総合の「偽の熟達」'],['k_gaikokugo','外国語とAI'],['k_kokugo','国語とAI']]},
 
-shien:{g:'支',c:'#8a4fa8',x:120,y:560,title:'一人一人に合わせる',one:'学びの場は<b>通常の学級から</b>考える。不登校の子と、特定の分野に特異な才能のある子のための<b>特別の教育課程</b>が新しくできる。',
+shien:{g:'支',c:'#6b3fd4',x:120,y:560,title:'一人一人に合わせる',one:'学びの場は<b>通常の学級から</b>考える。不登校の子と、特定の分野に特異な才能のある子のための<b>特別の教育課程</b>が新しくできる。',
  before:['支援は特別支援学級・通級が中心と受け取られがち','教育支援センターで学んでも、教育課程の上では位置付けが弱い'],
  after:['①通常の学級の授業づくり→②校内委員会→③通級→④特別支援学級の順<span class="pg">P120</span>','不登校の子：本人も計画づくりに加わり、時数を校長が柔軟に決める<span class="pg">P371〜388</span>','才能のある子：学年はそのまま、一部の教科を先に学ぶ。飛び級はしない<span class="pg">P390〜404</span>'],
  ex:{t:'通常の学級の授業で',s:[['板書','写すのが苦手な子は端末で撮影してよい'],['書く','難しい子は音声入力やキーボードで'],['課題','量や順番を選べる'],['ポイント','特別扱いでなく、だれでも選べる授業の形にしておく']]},
  more:'合理的配慮の流れ（申し出→話し合って合意→負担が重すぎない範囲で提供）を総則に書く。通級（通常の学級に在籍し、一部の時間だけ別の場で受ける指導）では、特に必要な場合の特例として、期間を区切って教科の指導もできる（設置者が定める）。不登校の子の特別の教育課程は、校内・校外の教育支援センター（学校に行きづらい子が学ぶ部屋・施設）に通う子が対象。下の学年の内容で評価したら評定に「※」（例「4※」）。令和10年度から先行実施。<span class="pg">P120〜124・371〜404</span>',
  links:[['chosei','学校全体の組み替えと、一人一人の特別な計画'],['ai','端末は合理的配慮の土台'],['k_tokkatsu','特別活動は特別支援教育の要']]},
 
-hataraki:{g:'働',c:'#8a4fa8',x:380,y:560,title:'先生の働き方・書類',one:'<b>授業27コマ＋研修1コマ</b>、評価の書類を減らす、キャリア・パスポートの引き継ぎは求めない。「余白」をつくって、深い学びと先生の学びに使う。',
+hataraki:{g:'働',c:'#6b3fd4',x:380,y:560,title:'先生の働き方・書類',one:'<b>授業27コマ＋研修1コマ</b>、評価の書類を減らす、キャリア・パスポートの引き継ぎは求めない。「余白」をつくって、深い学びと先生の学びに使う。',
  before:['週29コマ以上の時間割','評価規準・指導と評価の計画を学校でつくる','キャリア・パスポートを学校間で引き継ぐ','教科等横断の単元配列表づくり'],
  after:['週28→「27＋研修1」へ。研修は勤務時間内に<span class="pg">P33・55〜56</span>','単元の目標＝評価規準。計画は文書の形にしなくてもよい方向<span class="pg">P71〜72</span>','国の例示資料を廃止。引き継ぎは求めない<span class="pg">P362〜363</span>','表づくりを目的にしない。ねらい→組む・直す→ふり返る、の3ステップ<span class="pg">P87〜89</span>'],
  ex:{t:'研究・研修の時間でできること',s:[['教材研究・授業研究','学年で次の単元の評価課題を考える'],['校内研修','◯の見取りの事例を持ち寄る'],['子供の情報共有','気になる子の様子を学年で話し合う'],['対象外の方向','単なる打ち合わせ・事務連絡']]},
  more:'学級経営では「学級全体のウェルビーイング」（心も体も満たされたよい状態）をめざす。学年の先生で学年全体を見る「チーム学年経営」も効果的。総合の全体計画も、育てたい力を簡潔に書けばよい。<span class="pg">P33・99・339</span>',
  links:[['koma','週のコマ数'],['chosei','研修の時間を生む制度'],['hyokasyorui','評価の書類が減る']]},
 
-ima:{g:'今',c:'#5b6b82',x:500,y:200,title:'今日から始められること',one:'全面実施を待たずに、<b>今の学習指導要領のままでも</b>できることがたくさんある。',
+ima:{g:'今',c:'#0b0b0c',x:500,y:200,title:'今日から始められること',one:'全面実施を待たずに、<b>今の学習指導要領のままでも</b>できることがたくさんある。',
  before:[],after:[],
  check:['単元を始める前に「終わりに子供がどんな課題をできればよいか」を1つ決める','その単元でいちばん大事な教材（基幹教材）に時間をかける','途中で、点をつけない小テストや説明タイムを入れる','態度をノートの提出や締め切りだけで評価していないか見直す','子供が問いを出した・やり方を変えた・友達の考えを取り入れた場面をメモする','AIや検索の答えを写して終わる課題になっていないか確かめる','道徳で1つの教材を2時間扱ってみる','学級会で、多数決の前に「少数意見の子も納得できる案」を考える','（学年・学校）来年度の時数が多すぎないか点検する（4〜6年で年1086コマを超えていないか、1年956・2年1016・3年1051コマ以上になっていないか）<span class="pg">P55</span>','（学年・学校）40週で週28コマの時間割を試しにつくる','（学年・学校）令和9年2月19日のサキドリフォーラム（オンライン。時数の組み替えを先に試している学校の発表会）で例を見る'],
  links:[['tangen','単元づくり'],['maru','◯の練習'],['koma','週のコマ数'],['schedule','いつから？']]},
@@ -1311,7 +1655,7 @@ const CHAIN=[
 ];
 
 // ===== クイズ =====
-const QUIZ_G=[['評',"評価","#c2452d"],['数',"時数・時間割","#2d6fb8"],['減',"内容・しくみ","#7a5a12"],['時',"いつから","#5b6b82"]];
+const QUIZ_G=[['評',"評価","#d7192d"],['数',"時数・時間割","#1858d6"],['減',"内容・しくみ","#0b0b0c"],['時',"いつから","#0b0b0c"]];
 const QUIZ=[
  {g:0,q:'3つ目の観点「主体的に学習に取り組む態度」は、どうなる？',o:['ABCは付けない（所見と「◯」で見る）','今までどおりABCを付ける','評価そのものをしない'],a:0,e:'ABCをやめるだけで、見取りはやめない。子供のよさは所見に文章で、学びの姿は「◯」で表す。「◯」は思考・判断・表現を通して評定にも関わる<span class="pg">P69</span>。',p:'P65',l:'hyoka'},
  {g:0,q:'新しくできる「◯」は、どの観点の評価に付け足す印？',h:'「◯」は、A・B・Cの横に付け足す新しい印（例：B◯）。',o:['知識・技能','思考・判断・表現','主体的に学習に取り組む態度'],a:1,e:'思考・判断・表現の評価に付け足す。考えている学習の中で、学びに向かう姿が特に見られた子に付ける。',p:'P65・66',l:'maru'},
@@ -1363,21 +1707,21 @@ k_tokkatsu:['『生成AI時代の主権者』として、<mark>確かな民主�
 
 // ===== まずはここだけ（5つのポイント） =====
 const KEY=[
- ['評','#c2452d','評価が変わる','「態度」のABCをやめる。よさは所見に文章で、学びの姿は「◯」で。','hyoka'],
- ['数','#2d6fb8','総時数は同じ','3年生以上に「情報の領域」。ほかの教科を3〜4%ずつ減らす。','jisu'],
- ['減','#7a5a12','内容を減らす','「全部教える」から「大事な所を深く」へ。単元のゴールから考える。','seisen'],
- ['組','#2d6fb8','学校で時間を組み替える','各教科を最大15%動かせる。まず週28コマ、研修1コマを入れた週27コマも。','chosei'],
- ['時','#5b6b82','令和12年度から','小学校で全面実施。令和10年度から先に始められる。','schedule']
+ ['評','#d7192d','評価が変わる','「態度」のABCをやめる。よさは所見に文章で、学びの姿は「◯」で。','hyoka'],
+ ['数','#1858d6','総時数は同じ','3年生以上に「情報の領域」。ほかの教科を3〜4%ずつ減らす。','jisu'],
+ ['減','#0b0b0c','内容を減らす','「全部教える」から「大事な所を深く」へ。単元のゴールから考える。','seisen'],
+ ['組','#1858d6','学校で時間を組み替える','各教科を最大15%動かせる。まず週28コマ、研修1コマを入れた週27コマも。','chosei'],
+ ['時','#0b0b0c','令和12年度から','小学校で全面実施。令和10年度から先に始められる。','schedule']
 ];
 const MARU_WHAT='<div class="what"><b class="wq">「◯」ってなに？</b><p>思考・判断・表現の評価（A・B・C）の横に付け足す<b>新しい印</b>です（例：<b>B◯</b>）。「主体的に学習に取り組む態度」のABCをやめ、子供のよさは<b>所見</b>に、学びに向かう姿は<b>「◯」</b>で見ます。次の3つの姿が<b>長い期間くり返し</b>見られた子に付けます。</p><p class="three"><span>① 自分から問いを見いだす<small>（初発の思考や行動）</small></span><span>② やり方を変える<small>（学びの主体的な調整）</small></span><span>③ 人と考え合う<small>（対話や協働）</small></span></p></div>';
 
 // ===== 「◯」ができた理由（答申の流れ） =====
 const MARU_STORY=[
- ['いま','#5b6b82','3つの観点に、それぞれABC','国語・算数など教科ごとに、<b>知識・技能／思考・判断・表現／主体的に学習に取り組む態度</b>の3つにA・B・Cを付け、まとめて評定にしている。','P64',null],
- ['問題','#c2452d','「態度」のABCが、形だけになりがち','「粘り強さ」がノートの提出回数や締め切りを守ったかで決まる。振り返りで見ようとすると先生の負担が大きく、子供は先生の期待する書き方を気にする。','P64','ノート提出の頻度や課題の締切遵守等、形式的な「勤勉さ」の評価に留まっている例が散見される'],
- ['示された方向','#1f7a4d','「態度」は教科ごとのABCをやめる','その子のよさや成長は、<b>総合所見欄に文章で</b>書く（ほかの子と比べず、その子の伸びを見る＝個人内評価）。','P65',null],
- ['でも','#2d6fb8','考えている学習の中で、よく見える姿がある','学びに向かう力のうち3つは、思考・判断・表現の学習の中で表れやすく、先生にも見える。<br><b>①初発の思考や行動</b>（自分から問いを見いだす）<b>②学びの主体的な調整</b>（うまくいかないとやり方を変える）<b>③対話と協働</b>（人と考え合う）','P66','（「初発の思考や行動」「学びの主体的な調整」「対話と協働」）が、特に表出した場合には、「思・判・表」の観点別評価に「◯」を付記する'],
- ['だから','#c2452d','その姿がくり返し見えたら、思考・判断・表現に「◯」','1回の場面で決めず、<b>評価の期間を通して続けて見えたか</b>で判断する。単元ごとに付ける必要はない（求められない）。評定へは思考・判断・表現と一緒に考えて関わる（自動で1段上がるわけではない）。','P67〜69','「見取る姿」に示す行動の「継続的な発揮」を見取る']
+ ['いま','#0b0b0c','3つの観点に、それぞれABC','国語・算数など教科ごとに、<b>知識・技能／思考・判断・表現／主体的に学習に取り組む態度</b>の3つにA・B・Cを付け、まとめて評定にしている。','P64',null],
+ ['問題','#d7192d','「態度」のABCが、形だけになりがち','「粘り強さ」がノートの提出回数や締め切りを守ったかで決まる。振り返りで見ようとすると先生の負担が大きく、子供は先生の期待する書き方を気にする。','P64','ノート提出の頻度や課題の締切遵守等、形式的な「勤勉さ」の評価に留まっている例が散見される'],
+ ['示された方向','#0a8a52','「態度」は教科ごとのABCをやめる','その子のよさや成長は、<b>総合所見欄に文章で</b>書く（ほかの子と比べず、その子の伸びを見る＝個人内評価）。','P65',null],
+ ['でも','#1858d6','考えている学習の中で、よく見える姿がある','学びに向かう力のうち3つは、思考・判断・表現の学習の中で表れやすく、先生にも見える。<br><b>①初発の思考や行動</b>（自分から問いを見いだす）<b>②学びの主体的な調整</b>（うまくいかないとやり方を変える）<b>③対話と協働</b>（人と考え合う）','P66','（「初発の思考や行動」「学びの主体的な調整」「対話と協働」）が、特に表出した場合には、「思・判・表」の観点別評価に「◯」を付記する'],
+ ['だから','#d7192d','その姿がくり返し見えたら、思考・判断・表現に「◯」','1回の場面で決めず、<b>評価の期間を通して続けて見えたか</b>で判断する。単元ごとに付ける必要はない（求められない）。評定へは思考・判断・表現と一緒に考えて関わる（自動で1段上がるわけではない）。','P67〜69','「見取る姿」に示す行動の「継続的な発揮」を見取る']
 ];
 
 const MARU_TOP=`<div class="hyo"><div class="hr hd"><span>観点</span><span>いま</span><span></span><span>これから</span></div>
@@ -1408,7 +1752,7 @@ const SUBJ_PTS={
  k_tokkatsu:['民主主義の担い手を育てる土台に',[['ルールは先生が決めて伝えがち','児童会が学校のきまりについて提案する「意見表明」（最終の責任は校長）','P349・359'],['クラブは主に4年生以上','異学年を原則に、学年や活動内容をより柔軟に','P360'],['活動ごとに十分満足なら◯','その子の成長を見る評価に。成長が特に顕著なときに◯','P365']]]
 };
 
-const STORY_X={"hyoka": {"steps": [["いま", "#5b6b82", "評価のほとんどが評定のため", "学習の途中で生かす評価（<b>形成的評価</b>）と、成績に残す評価（総括的評価）が十分に分かれず、多くが評定に向けて行われている。", "P64", null], ["問題", "#c2452d", "「思考・判断・表現」もテスト頼み", "小学校は担当教科が多く評価計画を作る余裕がないこともあり、<b>知識・技能も思考・判断・表現も業者の単元テスト</b>で評価する例が多い。", "P65", "「知・技」及び「思・判・表」の両方を業者から購入した単元テストによって評価する例が多い"], ["示された方向", "#1f7a4d", "「態度」は教科ごとに付けない", "「学びに向かう力」は教科ごとのABCではなく、<b>総合所見欄で一人一人のよさや成長を見る評価（個人内評価）</b>にする方向。", "P65", "総合所見欄において教育課程全体を通じた「個人内評価」を実施することとすべきである"], ["具体的には", "#2d6fb8", "思考・判断・表現に「◯」を添える", "考える過程で<b>初発の思考や行動・学びの調整・対話と協働</b>が特に表れた場合、「思・判・表」のABCに「◯」を付記する方向で検討する。", "P66", null], ["だから", "#c2452d", "記録の場面をしぼり、途中で返す", "単元を見通して<b>成績に残す評価の場面をしぼる</b>。それで、学習の途中で見取って返す評価（形成的評価）の余白を生み出す。", "P65", "形成的評価に必要な余白を生み出す観点からも、単元を見通し総括的評価の場面の精選を一層進める必要がある"]], "vis": ["思・判・表の評価方法の例：論述・レポート・口頭試問・プレゼンテーション・作品制作等（P66）", "「見取る姿」の例（中学校数学）：事象に知的好奇心や目的意識をもって問題を見いだし、数学を活用しようとしている（P67）", "評定の例：知・技と思・判・表がABなら評定4か5。思・判・表が「B◯」なら5とする判断もあり得るが、4もあり得る（P69）（中学校の5段階の例。小学校は3段階）"]}, "hyokasyorui": {"steps": [["いま", "#5b6b82", "評価規準を何段階も作っている", "学校で「内容のまとまりごとの評価規準」を作り、さらに単元の目標とは別に単元の評価規準を作る。中身は<b>指導要領の語尾を変えたもの</b>が多い。", "P71", null], ["問題", "#c2452d", "学期ごとに評定を確定して終わり", "評定を学期ごとに確定し、その後は変えない扱いが多い。<b>通知表づくりの負担は大きい</b>のに、うまく学べなかった教科を学び直す動機付けは弱い。", "P64", "学期ごとに評定を細分化して確定し、その後の学習状況の如何にかかわらず、変更しない取扱いが多い"], ["示された方向", "#1f7a4d", "評価規準の二重づくりをやめる", "学校による「内容のまとまりごとの評価規準」づくりは<b>不要</b>とし、<b>単元の目標をそのまま評価規準</b>として使うことを前提にする。", "P71", "単元の目標はそのまま評価規準として用いることを前提とすることが適当である"], ["具体的には", "#2d6fb8", "評定は学年末だけでもよい", "評定へのまとめは<b>学年末だけに行うこともできる</b>と明確に示す。その場合、学期中は途中で見取って返す形成的評価を中心に行うよう促す。", "P72", "評定への総括は学年末のみに行うことが可能であることを明確に示しつつ"], ["だから", "#c2452d", "書類づくりから「構想」へ", "「指導と評価の計画」という<b>文書の作成自体</b>を手順として示さず、授業の「構想」で何を意識するかを示す。文書の形でなくても指導と評価の一体化を図れるように。", "P72〜73", null]], "vis": ["語尾を変えるだけの例：目標「～を身に付ける」→評価規準「～を身に付けている」（P71）", "新しい評価の流れ6つ：目標と評価規準→評価課題のデザイン→学習過程のデザイン→形成的評価→授業の実施→総括的評価（P73）", "小学校は複数教科を担当し、全単元で「指導と評価の計画」を作るのは現実的でないとの声（P72）"]}, "tangen": {"steps": [["いま", "#5b6b82", "単元計画は「内容の並べ方」", "単元計画案が、学習内容の順番を<b>1時間ごとに並べただけ</b>のものになっていることも多い。", "P21", "単元計画案は個別の学習内容の順番を各時ごとに示すものに留まっていることも多い"], ["問題", "#c2452d", "教科書「を」こなす本時主義", "育てたい資質・能力を意識しないまま、<b>教科書「を」網羅的に教える授業</b>や、1時間ずつ完結させる「本時主義」から抜け出しにくい。", "P21・P65", null], ["示された方向", "#1f7a4d", "「統合的な理解」は単元の方向目標", "「統合的な理解・総合的な発揮」（いくつもの内容に共通する大事な考えをつかみ、使えること）は、<b>それだけを取り出した評価は求めず</b>、単元を考えるときに<b>めざす方向</b>にする。", "P70", "それ自体の達成状況を独立して評価する必要はないが、…単元構想を行う際の方向目標となる"], ["具体的には", "#2d6fb8", "評価課題を先に考える", "①身に付けさせたい力を決める ②その発揮を見取る<b>評価課題</b>を考える ③それに向けた学習過程を組み立てる。この3つを<b>一体的に構想</b>する。", "P72〜73", null], ["だから", "#c2452d", "力のつながりで単元を描く", "単元を「学習内容の羅列」でなく<b>資質・能力のつながりで捉える</b>。国が教科ごとに参考イメージを示すが、教師が常に作ることは想定していない。", "P21", "資質・能力のつながりで単元全体を捉え、資質・能力を関連付けて深めていくプロセスを描く"]], "vis": ["「A：十分満足」と判断するときは「統合的な理解・総合的な発揮」の記載を踏まえる。複数の力を総合的に使うパフォーマンス課題も考えられる（P70）", "避けたい評価課題の例：（問）化学反応の前後で原子の数はどうなるか（答）変わらない、のような抽象的な暗記を問う課題（P70）", "論述・レポート・作品制作等の「外化」に至るまで一定の時間をかける、学びの調整が要る学習課題を核にする（P27）"]}, "ai": {"steps": [["いま", "#5b6b82", "1人1台端末が当たり前に", "今の指導要領は<b>5人に1台程度</b>の端末を前提に書かれた。その後1人1台端末と高速ネットワークが整い、令和3年度から本格的に使われている。", "P24", null], ["問題", "#c2452d", "AIの要約をそのまま写す", "検索結果の最上部に出るAIの要約を<b>そのままコピー＆ペースト</b>している子に、適切な指導がされていない実態もある。", "P25", "検索結果の最上部にAIによる要約が表示され、その内容を単純にコピー＆ペーストしている児童生徒"], ["示された方向", "#1f7a4d", "書く・話す「外化」を重視する", "書く・話すなどで考えを表す<b>「外化」</b>を重視し、読む・聞く「内化」と往還させる。AIの出力をそのまま使い<b>学習過程を省く</b>弊害を乗り越えるため。", "P27", "自身の思考を経ずに、AIの出力をそのまま使うことで、学習過程の省略"], ["具体的には", "#2d6fb8", "AI頼みが通用しない評価", "最終的な評価で、AIに頼り自分で考えていない成果物が通用しない工夫が急務。例えば<b>口頭試問</b>や、ブラウザを使えなくする<b>ソフトを使ったテスト</b>。", "P25", "最終的な評価の段階でAIに頼って自らの思考を経ていない成果物は通用しないような評価の工夫"], ["だから", "#c2452d", "デジタルかリアルかで分けない", "端末は<b>常に使える前提</b>で各教科を示す。デジタルかリアルかの二項対立に陥らず、AIの活用が深い学びにつながる事例・つながりにくい事例も発信する。", "P25", null]], "vis": ["評価の工夫の例：口頭試問の要素を取り入れる／端末でのテスト時にブラウザ閲覧等をできなくするソフトを使い、自分の考えを根拠をもって書かせる（P25）", "小学校総合「情報の領域」の活動例：生成AIの特性やリスクを踏まえた作品制作を行う（P333）", "総合でAIを使うときは、元になった一次情報（発信者、発信時期、妥当性）を検証する（P334）"]}, "sogo": {"steps": [["いま", "#5b6b82", "総合は創設から約30年", "探究のプロセス（課題の設定→情報の収集→整理・分析→まとめ・表現）が広まり、探究に取り組んだ子は<b>学習意欲などに肯定的</b>に答える傾向がある。", "P78", null], ["問題", "#c2452d", "切り貼りの調べ学習で終わる", "ネットの情報や<b>AI要約を切り貼りするだけ</b>の調べ学習に終わったり、学校が決めたテーマに当てはめて子供の「好き」「得意」が生きなかったりする。", "P78", "インターネット上の情報やAI要約を単に切り貼りするだけの「調べ学習」に終始したり"], ["示された方向", "#1f7a4d", "小学校総合に「情報の領域」", "小学校の総合を<b>「探究の領域」と「情報の領域」</b>の2つで構成する。情報の領域は、探究の領域や各教科の学びを支える土台という位置付け。", "P332", null], ["具体的には", "#2d6fb8", "テーマ探究とマイ探究", "学級などで共通の課題に取り組む<b>「テーマ探究」</b>と、一人一人の「好き」「得意」を追究する<b>「マイ探究」</b>をバランスよく組み合わせる。", "P79・P327", "「テーマ探究」と、個々の児童生徒が自身の「好き」や「得意」を追究する「マイ探究」をバランスよく組み合わせて"], ["だから", "#c2452d", "名前も「総合的な探究の時間」に", "小中高で目標を一貫して整理したので名前もそろえる。小中の<b>「総合的な学習の時間」を「総合的な探究の時間」</b>に変える。", "P79・P347", "「総合的な学習の時間」から「総合的な探究の時間」に変更し、小学校から高校まで一貫して"]], "vis": ["「ミニ探究ユニット」の活動例：デジタル技術の正と負の側面を踏まえたマイルールをつくる／プログラムでオリジナルロボットを動かす／生成AIの特性やリスクを踏まえた作品制作（P333）", "「情報の領域」の授業時数の試算：3・4年は各学年30コマ、5・6年は各学年35コマ（探究の領域とは別に設定）（P80）", "探究の形にかかわらず、論述・レポート・プレゼン・作品制作等の「外化」の機会を設けることを明確化（P327）"]}, "jisu": {"steps": [["いま", "#5b6b82", "1年の総時数は増やさない約束", "文部科学大臣の諮問（相談）で、<b>年間の標準総授業時数を今より増やさない</b>ことが前提とされた。各教科の時数も、原則いまを超えないようにする。", "P80", null], ["問題", "#c2452d", "情報の学びに新しい時間が要る", "小学校総合に「情報の領域」、中学校に「情報・技術科」を新しく作る。この2つは、<b>時数を増やす例外</b>として扱われる。", "P80", "新教科・領域の創設は、今次改訂において特定の教科等に標準授業時数を増加させる例外である"], ["示された方向", "#1f7a4d", "情報の領域は3・4年30、5・6年35", "学習活動を最小単位で積み上げて計算し、小学校総合「情報の領域」は<b>3・4年で各30コマ、5・6年で各35コマ</b>が必要とした。「探究の領域」とは別に時数を決める。", "P80", null], ["具体的には", "#2d6fb8", "ほかの教科を3〜4%ずつ「広く薄く」", "特定の教科だけを削らず、3年以上の各教科を同じ考え方で<b>3〜4%程度</b>減らす。いま<b>35コマ以下の教科は減らさない</b>（週1コマ程度は残すため）。", "P81", "一律で3-4%程度の時数を言わば「広く薄く」"], ["だから", "#c2452d", "総時数は今のまま", "新しい教科・領域を足しても、1年の総時数は<b>現行のまま</b>（4年以上は1015）。学力調査のスコア低下もあり、総時数をさらに減らすことには慎重とした。", "P81", "標準総授業時数は現行を維持することとすべきである"]], "vis": ["国語は3・4年245→236、5・6年175→169コマに（P82・P83の表）", "小学校4〜6年の合計は1015のまま（P82）", "小学校は令和10年度から情報の領域を先行実施できるよう経過措置を講じる方向（中身はこれから検討）（P81）"]}, "joho": {"steps": [["いま", "#5b6b82", "小学校に情報の居場所がない", "いまの小学校では、情報活用能力（情報や情報機器を使いこなす力）を育てる教科の位置付けがなく、<b>時数も内容も決まっていない</b>。", "P74", "授業時数や指導内容の具体が示されていないため、地域や学校による指導の格差が大きい"], ["問題", "#c2452d", "偽情報やAI頼みのリスク", "SNSでの<b>偽・誤情報の拡散</b>やフィルターバブル（似た情報ばかり届く状態）、学ぶ過程を省きすぎる心配が出てきた。賢い使い手を育てる必要がある。", "P74", null], ["示された方向", "#1f7a4d", "総合に「情報の領域」を足す", "小学校の総合を<b>「探究の領域」と「情報の領域」の2つ</b>で構成する。名前も「総合的な学習の時間」から「総合的な探究の時間」に変える。", "P332・P79", "総合を「探究の領域」「情報の領域」の２つの領域から構成することが適当である"], ["具体的には", "#2d6fb8", "ミニ探究ユニットと情報ブロック", "小学校は<b>体験を重視し「活用」が中心</b>。情報の力を使って課題を解く小さな単元（ミニ探究ユニット）と、基礎を学ぶ小さなまとまり（情報ブロック）を組み合わせる。", "P254・P333", null], ["だから", "#c2452d", "情報は探究を支える土台", "情報技術を学ぶこと自体が総合の目的ではない。「情報の領域」は<b>「探究の領域」や各教科の学びを支える土台</b>として位置付けられた。", "P332", "情報技術の学習自体が総合の目的であるとの誤解を受けないよう"]], "vis": ["ミニ探究ユニットの例：マイルールをつくる／オリジナルロボットを動かす／生成AIの特性やリスクを踏まえた作品制作（P255・P333）", "例えば1学期に「情報の領域」を集中的に配置する工夫を、国が参考例として示す（P255・P333）", "受け取る情報の例：3年で偽・誤情報を理解→4年でAIの出力を鵜呑みにしない→5・6年でSNSの特性やフィルターバブル（P255）"]}, "chosei": {"steps": [["いま", "#5b6b82", "時数は国の標準どおりに確保", "年度初めに各教科の標準時数を確保して教育課程を作る。時数を組み替えたいときは、特例校として<b>国の審査・指定</b>が要る。", "P30", null], ["問題", "#c2452d", "工夫が「特別なこと」に", "手間がかかって使いにくく、子供の個性や地域に合わせた学びが組みにくい。学校の創意工夫が<b>「特別なこと」</b>になっていた。", "P30", "国の審査・指定を要するなど、時間や手間がかかり活用しにくいとの声もあり"], ["示された方向", "#1f7a4d", "申請なしで学校の判断で", "<b>調整授業時数制度</b>を作る。各教科の内容をすべて扱うことを前提に、標準を下回って編成できる。国への申請は不要で、<b>学校の判断</b>で使える。", "P30", "「特別な選択肢」ではなく、「常に利用可能な選択肢」とする方向とすべきである"], ["具体的には", "#2d6fb8", "各教科最大15%、使い道は3つ", "標準を下回れるのは各教科<b>最大15%</b>（35コマ以下の教科は対象外）。生んだ時間は、他教科への上乗せ・新教科・裁量的な時間（学校が使い道を決める時間：子供の学びの「学習枠」や先生の「研究・研修等枠」）に充てられる。", "P31・P36", null], ["だから", "#c2452d", "子供と先生に「余白」", "一人一人に合わせた学びに加え、先生の研究・研修の時間も生まれる。<b>先生の力が上がり子供の学びにつながる</b>好循環をねらう。", "P30", null]], "vis": ["先行研究開発学校68校：標準を下回った時数は平均で小学校124コマ（14%相当）。多くは1コマ45分を40分に短縮するなどして生み出した（P36）", "上限：裁量的な時間は週2コマ程度（最大70）、うち研究・研修等枠は週1コマ程度（最大35）（P35〜P37）", "学習枠の例：マイ探究の課題の深掘り、下学年の未習得事項の学び直し、ソーシャルスキルの育成（P32）"]}, "koma": {"steps": [["いま", "#5b6b82", "「35週以上」が週29コマに", "総則の「年間35週以上」という決まりが、<b>標準時数を35週で割って週29コマ</b>やらなければ、という思い込みにつながっていると指摘された。", "P55", "「標準授業時数を35週で割り、週当たり29コマの授業を行う必要がある」との硬直的な認識"], ["問題", "#c2452d", "予備を積んで時数が多すぎる", "「標準を絶対に下回れない」という意識から、予備の時数を多く上乗せしがち。いまも平均で<b>標準より週1コマ程度多い</b>。", "P55", null], ["示された方向", "#1f7a4d", "「年間40週」を標準に", "実際は小学校の約99%が40週以上授業をしている。そこで<b>年間40週を標準</b>とし、週の時数が子供の負担にならないよう計画する示し方に改める。", "P38・P56", "年間40週を標準として、週当たりの授業時数が児童生徒の過重負担とならないよう配慮して計画する"], ["具体的には", "#2d6fb8", "2つの心配を取り除く", "①不測の事態で足りなくなる心配は、<b>裁量的な時間</b>を確保して途中で融通する。②教科書が終わらない心配は、<b>教科書の精選</b>で解消をねらう。", "P56", null], ["だから", "#c2452d", "週28コマ、さらに27＋研修1", "40週で平らにならせば<b>週28コマ</b>が実現しやすくなる。さらに<b>週27コマの授業＋研究・研修1コマ</b>という週時程も無理なくできる環境を整える。", "P35・P56", "週27コマの授業＋研究・研修１コマといった週時程が無理なく一般的に実施できる環境整備"]], "vis": ["週28コマ以下とする学校が増加：小学校31.1%、中学校10.4%（R7計画）（P55）", "年度当初は少なく、軌道に乗る年度中盤以降で増やすなど、週コマ数を時期で変える工夫（P56）", "小1は956コマ以上（週28以上）、小3は1,051コマ以上（週30以上）を「標準を大きく上回る」として見直しを促している（P55）"]}, "seisen": {"steps": [["いま", "#5b6b82", "教科書を全部教える授業", "いまの教科書は必要な情報の大半を網羅している。そのため、<b>教科書「を」網羅的に教える</b>授業から抜け出せていない実態がある。", "P57", null], ["問題", "#c2452d", "時数がないと教科書が終わらない", "「教科書の内容は全部教えなければ」という意識があり、<b>時数を多めに取らないと終わらない</b>という心配が、時数の上乗せにつながっている。", "P56", "時数を確保しないと教科書が終わらないという学校現場の懸念がある"], ["示された方向", "#1f7a4d", "学力を上げるための精選", "減らすこと自体が目的ではない。各教科の本質の理解に必要かを見直し、<b>深い学びの余白をつくる</b>ための「学力向上に資する精選」とした。", "P58", "端的に言えば、「学力向上に資する精選」でなければならない"], ["例", "#7a5a12", "重なりをまとめ、選べるように", "算数は4年の「億・兆」を3年の「万」の学習へ<b>統合</b>。社会は3つ学んでいた「県内の特色ある地域」のうち2種類を<b>いずれか1つ</b>に。3年のタイピングは情報の領域へ。", "P59・P60", null], ["だから", "#c2452d", "15%減っても扱える教科書へ", "調整授業時数制度で最大15%下回っても、教科書を<b>おおむね適切に扱える</b>よう、教科書の分量や作り方を検定の審議会で検討する。", "P57", "教科書の内容をおおむね適切に取り扱った指導が可能となるような教科書編纂を促すための仕組み作り"]], "vis": ["算数：4年の「億・兆」を3年の「万」の学習へ統合。帯分数やa・haは概念理解を中心に（P60）", "社会：3つ学んでいた「県内の特色ある地域」のうち、2種類はいずれか1つを扱う形に（P59）", "体育：「幅跳び」「高跳び」を「跳の運動」としてまとめて示す（P62）"]}, "shien": {"steps": [["いま", "#5b6b82", "特別支援教育を受ける子が急増", "通級・特別支援学級・特別支援学校の<b>どの場でも子供の数が増え続けている</b>。通常の学級でも、学習面・行動面で著しい困難を示す子の割合が増えている。", "P119", null], ["問題", "#c2452d", "「まず通常の学級で」が共有されていない", "通常の学級で学べる子は通常の学級で学ぶ、という前提が<b>十分に理解・共有されていない</b>。通常の学級での手立てを尽くさず通級に任せる傾向も一部にある。", "P120・122", "通常の学級で学ぶことが可能な子供は通常の学級で学ぶという前提が十分に理解・共有されていない"], ["示された方向", "#1f7a4d", "重層的な指導・支援と合理的配慮", "まず通常の学級で全員が学びやすい授業、次に個別の工夫、その上で通級、特別支援学級と段階的に考える。<b>合理的配慮</b>（一人一人に合わせた調整）は本人・保護者との対話で決める旨を総則に位置付ける。", "P120・121", null], ["具体的には", "#2d6fb8", "不登校・特異な才能に「2階」", "通常の教育課程（1階）では対応が難しい子に、<b>特別の教育課程（2階）</b>をつくる。不登校の子は計画づくりに自分も関わり、先生は学びに伴走する。", "P371・376・391", "児童生徒が計画の作成過程にも関与、教師はその学びに伴走しながら必要な指導を行う"], ["だから", "#c2452d", "先行実施で事例をためる", "特に特異な才能の子への支援は<b>直ちに全ての学校に求めるものではない</b>とされる。令和10年度からの先行実施で取組を可能にし、事例をためていく方向。", "P391", "本制度による支援を直ちに全ての学校に求めることは現実的ではない"]], "vis": ["通級の特例：自立活動を行った上で、指導期間を一定期間に限るなどして各教科の指導を行う（P122）", "不登校の特別の教育課程で行う活動の例：①各教科等（下学年の学び直しを含む）②教科等に当たらない活動③オンラインで原籍級の授業に参加（P375）", "特異な才能：算数・数学や理科などの認知的な側面に着目し、相当する教科等の一部または全部を実施しないA・B・Cのパターン（P394）"]}, "hataraki": {"steps": [["いま", "#5b6b82", "週29コマが当たり前", "「年間35週以上」の規定から<b>週29コマで組むもの</b>という認識が根強い。標準を下回らないよう、予備時数を多く上乗せする傾向も続いてきた。", "P54・55", null], ["問題", "#c2452d", "研修の時間も、書類の意味も見えにくい", "標準時数を確保してから組むので<b>研究・研修の時間</b>をとりにくい。評価でも、指導要領の文末を変えて規準を作るなど意義の見えにくい作業が多い。", "P54・71・72", "全ての単元について「指導と評価の計画」を作成することは現実的ではないとの声もあり"], ["示された方向", "#1f7a4d", "週1コマ程度の研究・研修等枠", "調整授業時数制度で生んだ「裁量的な時間」に<b>研究・研修等枠</b>を設け、まず週1コマ（最大35コマ）程度を上限にする。週27コマ＋研修1コマをめざす。", "P33・35", "週27コマの授業＋研究・研修１コマといった週時程が無理なく一般的に実施できる環境"], ["具体的には", "#2d6fb8", "評価やキャリア・パスポートの書類を減らす", "各学校の「内容のまとまりごとの評価規準」は<b>作成不要</b>に。単元の目標をそのまま評価規準に。キャリア・パスポートは例示資料を廃止し、学校による引継ぎは求めない。", "P71・63・363", null], ["だから", "#c2452d", "先生の熱意だけに頼らない", "「余白」は単なる空き時間ではなく<b>子供の深い学びのための時間</b>。教職員定数の改善や支援スタッフの充実も含め、働き方改革と合わせて進める。", "P54・94", "教師の熱意と努力に過度に依存することのない、次期学習指導要領の円滑な実施"]], "vis": ["研究・研修等枠の類型：①教材研究・授業研究②学校が企画する研修③児童生徒理解の情報共有・協議④地域・企業・他校種との連携（P33）", "週時程のイメージ：週27コマの授業＋研究・研修1コマ（P35・56）", "評定への総括は学年末のみに行うことが可能と明確に示し、学期中は形成的評価を中心に（P72）"]}, "schedule": {"steps": [["今年度", "#5b6b82", "本年度末に学習指導要領を改訂", "<b>本年度末に学習指導要領を改訂</b>した後、全国の先生一人一人まで届く周知を行う。サキドリ研究校は今年度中に追加募集する方向で検討。", "P92・37", null], ["令和9年度", "#2d6fb8", "サキドリ研究校を大幅に増やす", "現在全国332校のサキドリ研究校を<b>令和9年度に大幅に増やす方向で検討</b>。市町村ごとにモデルをつくり、知見をためていく。", "P37", null], ["令和10年度", "#1f7a4d", "先行実施が始まる", "<b>現行の標準授業時数のまま</b>調整授業時数制度を使えるようにする方向で検討。新教科・領域も小学校は先行実施できるよう経過措置を講じる方向（中身はこれから検討）。", "P37・81", "全面実施を待たずして部分的な指導が可能となるよう、小学校は令和10年度から"], ["令和10年度末", "#2d6fb8", "評価の「見取る姿」が届く", "<b>思考・判断・表現</b>に◯を付けるときの着眼点「見取る姿」と運用方法を、<b>令和10年度末までに</b>学校・教育委員会へ周知し、準備期間を設ける。", "P67", "令和10年度末までに確実に学校や教育委員会に周知する"], ["令和12年度", "#c2452d", "小学校で全面実施", "<b>小学校は令和12年度、中学校は令和13年度</b>から全面実施（想定）。施行後も運用の実態を見て、調整授業時数制度は必要に応じて見直す。", "P37", "全面実施（小学校：令和12年度～、中学校：令和13年度～を想定）"]], "vis": ["新教科・領域の学習動画・教材等の整備に、令和7年度補正予算で着手している（P81）", "過去の例：現行学習指導要領では、全面実施前の2年間（平成30年度・令和元年度）に小学校3年生以降で外国語活動の時数を先行して追加（P81）", "生成AIの利活用ガイドラインを、学習指導要領の改訂を待たず令和8年度中に改定（P266）"]}, "ima": {"steps": [["いま", "#5b6b82", "改訂前でも見直せることがある", "答申は、<b>改訂を待たずに可能な</b>授業時数・週当たりコマ数の見直しを、国として促していくとしている。", "P55", null], ["問題", "#c2452d", "「標準を下回ってはならない」の思い込み", "不測の事態で標準を下回っただけで法令違反ではないと示されているのに、<b>予備時数を多く上乗せ</b>する傾向が続いてきた。", "P55", "不測の事態により標準を下回ったことのみをもって法令に反するものではない"], ["具体的には", "#2d6fb8", "年間40週で週28コマ以下に", "多くの学校は実際に年間40週程度授業している。40週で平準化し<b>週28コマ以下</b>にする学校が増えている（小学校31.1%）。国は編成の具体例を令和7年度に示した。", "P55", null], ["例", "#7a5a12", "研究校では45分を40分に", "国の指定を受けて先に試した学校（先行研究開発学校）の多くは、1コマ45分を40分にするなどして時間を生んだ。一般の学校で標準を下回れるのは<b>令和10年度の先行実施から</b>。", "P36", "現行の学習指導要領の下でも、デジタル学習基盤の活用による効率化"], ["だから", "#c2452d", "待たずに挑戦できる道を広げる", "全面実施を待たず<b>活用を望む学校が挑戦できるように</b>する。サキドリ研究校の今年度中の追加募集や、令和10年度からの先行実施が示されている。", "P37", "活用を望む学校が挑戦できるようにしていく必要が"]], "vis": ["道徳：現行でも「一つの内容項目を複数の時間で扱う指導を取り入れる」とされており、1教材を複数コマで扱う方向（P313）", "形成的評価の充実は、これまでと質的に異なる新たな取組を求めるものではない（P72）", "始業日を後ろ倒しにして多忙な時期に余白を生んだり、三連休をつくったりしている自治体がある（P55）"]}, "k_kokugo": {"steps": [["いま", "#5b6b82", "3領域の学習がバラバラになりがち", "学習過程が領域ごとに細かく分かれ、話す・書く・読むが<b>別々の学習</b>と受け止められ、つなげて深めにくい実態があった。", "P138", "各領域の学習が個別のものと意識されてしまい、関連付けて学びを深めることが難しい実態があった"], ["問題", "#c2452d", "AIの要約を写して終わる子も", "検索結果の上に出るAI要約を写すだけの姿も見られる。<b>情報の信頼性を確かめ</b>、自分で考えて表現する指導が重要。", "P133", "その内容を単純にコピー＆ペーストして、十分な思考を働かせていない実態等も散見される"], ["示された方向", "#1f7a4d", "「話や文章の機能」で領域をつなぐ", "「主張の構築と吟味」など<b>話や文章の機能</b>（社会の中での働き）を軸に、話す・聞く、書く、読むの指導事項を整理する。", "P138", null], ["具体的には", "#2d6fb8", "読む・書く・話すを1つの機能で関連", "「論説を読む」「意見文を書く」「提案のスピーチをする」を<b>同じ機能</b>で関連付けて配置でき、学んだことを繰り返し使える。", "P143", null]], "vis": ["「論説を読む」「意見文を書く」「提案のスピーチをする」を「主張の構築と吟味」で関連付けて配置する例（P143）", "「漢字の読みと書き」と「漢字の偏やつくり、由来や特質」を統合し、一括りの事項として示す例（P142）"]}, "k_shakai": {"steps": [["いま", "#5b6b82", "問いで追究する授業は道半ば", "問題解決的な学習を進めてきたが、<b>学習上の課題（問い）</b>による追究や「主体的・対話的で深い学び」の授業改善は道半ばとされる。", "P148", null], ["問題", "#c2452d", "知識中心の授業と多すぎる教科書", "断片的な知識を身に付ける授業も残り、その背景に<b>教科書の分量の多さ</b>などを指摘する声もある。", "P148", "断片的な知識の習得中心の授業が行われている実態も見受けられ"], ["示された方向", "#1f7a4d", "教科書「で」教える授業へ", "内容を増やさずに精選し、教科書も知識の網羅でなく<b>探究的な学びにつながる形</b>への見直しを促す。", "P151", "教科書「を」教えるから、教科書「で」教える学習への転換を促進する"], ["具体的には", "#2d6fb8", "小学校の内容をしぼって扱う", "3年は生産と販売を<b>どちらかに重点</b>を置き一体的に、4年の特色ある地域は2つのうちいずれか、6年の歴史は通史として網羅しない旨を明記。", "P157", null]], "vis": ["3年「地域に見られる生産や販売の仕事」：地域の実態にあわせてどちらかに重点を置きつつ一体的に扱う（P157）", "4年「県内の特色ある地域の様子」：「伝統的な技術を生かした地場産業が盛んな地域」と「地域の資源を保護・活用している地域」のいずれかを扱う方向（P157）", "6年「我が国の歴史上の主な事象」：「通史として網羅的に取り扱うものではない」旨を明記（P157）"]}, "k_sansu": {"steps": [["いま", "#5b6b82", "学年が上がると「楽しい」が減る", "学年が進むにつれ算数・数学を楽しいと捉える子が<b>減る傾向</b>。今の学びが将来とどうつながるか見えづらい状況もある。", "P167", null], ["問題", "#c2452d", "つまずきが雪だるま式にふくらむ", "系統性がとても強い教科なので、一つの単元のつまずきが後の学習に響き、<b>苦手意識が固まっていく</b>構造がある。", "P170", "学習困難な事項が雪だるま式に増加していく傾向がある"], ["示された方向", "#1f7a4d", "小中高で目標と「分野」をそろえる", "目標・見方・考え方と内容の「分野」「区分」を<b>小・中・高で統一</b>する。教科名の統一は引き続きの検討課題とした。", "P170", null], ["具体的には", "#2d6fb8", "割合・比・分数は配列から見直し", "課題の多い割合・比・分数は、学習内容や<b>配列の改善を検討</b>する。中学校以降の論証につながる、論理的に説明する活動も充実する。", "P175", "課題が見られる内容については、確実な習得・定着を図るため、学習内容やその配列の改善を検討する"]], "vis": ["4年の「億・兆」の単位を知る学習を、3年の「万」の学習（万、十万、百万、千万）へ統合（P60）", "アール・ヘクタールは複雑な換算練習より概念理解（1haは100m×100mの面積）を中心に。特に5年は過密との指摘から重点的に精選（P60）"]}, "k_rika": {"steps": [["いま", "#5b6b82", "学年が上がると理科ばなれ", "学年が進むにつれ理科を楽しいと捉える子が減り、既習を基に<b>科学的に考えようとする子</b>の割合も低い。", "P185", null], ["問題", "#c2452d", "分野をまたぐ課題を学ぶ場がない", "エネルギーや環境など<b>分野をまたぐ社会課題</b>が増えているのに、小学校理科にはそれを扱う学習内容が決まっていない。", "P186", "科学的な社会課題が増えているにもかかわらず、分野横断的な学習内容が規定されていない"], ["示された方向", "#1f7a4d", "小中高で目標と4分野をそろえる", "教科の目標を小・中・高で統一し、内容を<b>物理・化学・生物・地学</b>の4分野で整理。「科学的な探究」の過程も全体に位置付ける。", "P187", null], ["具体的には", "#2d6fb8", "小学校に「理科と日常生活」", "既習を基に<b>分野横断的な課題</b>を学ぶ内容「理科と日常生活」を小学校に新たに設定するのが適当とした。", "P191", "分野横断的な課題について学ぶ学習内容「理科と日常生活」を新たに設定することが適当である"]], "vis": ["「種子の中の養分」と「植物の発芽」を統合（P60）", "雲の動き・太陽の動きなど目視に時間がかかる観察はICTを併用して効率化。「電気の利用」ではプログラミングを必須としない（P60）"]}, "k_seikatsu": {"steps": [["いま", "#5b6b82", "直接体験の機会が減っている", "仮想空間の活動が増えがちな中、生活科では体で対象と関わる<b>直接体験</b>が期待されているが、その機会が学校内外で減っている。", "P204", "現状では、学校内外でこうした直接体験の機会が減少している"], ["問題", "#c2452d", "活動が「深い学び」につながりにくい", "思いや願いを生かした活動は広がったが、<b>深い学びにつながるイメージ</b>がもちにくい。合科的な指導も入学当初に限られがち。", "P205", null], ["示された方向", "#1f7a4d", "生活科の意義を4つで整理し直す", "<b>身体性</b>・対象と自分との関わり・他者と自分との関わり・自己認識の4つで本質的意義を整理し、教育課程を改善する。", "P206", "AIで代替できない「実感を伴う知」を育み、「深い学び」を実装する人間的な学び方を体得する教科"], ["具体的には", "#2d6fb8", "内容を組み合わせ2年間で見通す", "内容(1)〜(9)を固定的・均等に扱わず、複数の内容を組み合わせた単元や<b>2年間を見通した</b>活動などの工夫が考えられる。", "P211", null]], "vis": ["1年で植物の栽培のみ、2年で動物の飼育のみを実施することも可能と示す例（P63）", "スタートカリキュラムの対象時期は学校や児童の実態に応じて柔軟に設定可能と明確化し、様々な実施形態を例示（P210）"]}, "k_ongaku": {"steps": [["いま", "#5b6b82", "学ぶ意義の実感が十分でない", "音楽や図工を学ぶ<b>意義</b>を、子どもが十分に実感できている状況には至っていないと考えられる。", "P216", null], ["問題", "#c2452d", "考えることと表すことが切れている", "音楽は思いや意図を言葉にするだけで<b>技能と一体になっていない</b>。図工は構想と工夫して表す段階の違いが分かりにくい。", "P216", "構想することと工夫して表すことは連続している場合が多く、両者の違いが分かりにくい"], ["示された方向", "#1f7a4d", "思いをもつ→体で表すを一連に", "思いや考えをもつことと、諸感覚を働かせ<b>身体性を伴った技能</b>で表すことを一連の過程として重視。唯一の答えに導かない。", "P217", null], ["具体的には", "#2d6fb8", "小学校音楽は「歌唱・器楽」に統合", "小学校音楽は歌唱と器楽を<b>一つの区分</b>にまとめ、柔軟な指導をしやすくする。図工の「共同してつくりだす活動」も示し方を改める。", "P223", "「歌唱」及び「器楽」を「歌唱・器楽」の区分として統合し、内容をまとめて示す"]], "vis": ["小学校音楽の教科書構成の例：一つの教材を歌唱又は器楽、さらには合唱奏で扱えるようにする（P223）", "図工「共同してつくりだす活動」：活動自体を目的とせず、互いに関わる中で一人一人の豊かな発想につなげる方向で示す（P223）"]}, "k_katei": {"steps": [["いま", "#5b6b82", "問題解決的な学習に成果も", "計画・実践・評価・改善の学習過程を重視し、生活の中から問題を見いだして<b>課題を設定する</b>ことに成果も見られる。", "P227", null], ["問題", "#c2452d", "課題を先生が決めてしまう", "小・中学校では<b>課題を先生主体で設定</b>していることなどがあり、問題を見つけ解決する力の育成を一層充実する必要がある。", "P227", "特に小・中学校の問題解決的な学習においては、教師主体の課題設定がされているなどの現状があり"], ["示された方向", "#1f7a4d", "社会の変化と生活文化の両方を", "少子高齢化や電子マネーの普及などの変化に対応しつつ、<b>生活文化の継承と創造</b>も念頭に内容を整理し直す。", "P230", null], ["具体的には", "#2d6fb8", "調理は1項目に、縫い方は目的から", "小学校の調理の基礎は細かく分かれた項目を<b>一つに整理</b>。布の製作は個別の技能中心を改め、製作の目的を重視する。", "P230", "なみ縫いなど個別の技能の習得が学習の中心となる傾向を改めるため"]], "vis": ["布を用いた製作で「なぜその縫い方を用いるのか」など製作の目的・趣旨を重視（P230）", "小学校A(1)「自分の成長と家族・家庭生活」とA(3)を「自分の成長と家族や地域の人々との関わり」に整理。「住まいの主な働き」は高校へ移行（P230・P231）"]}, "k_taiiku": {"steps": [["いま", "#5b6b82", "楽しみな子は多いが考える力に課題", "体育を楽しみにする子は多い一方、運動の目的や<b>課題の解決の仕方を工夫する</b>思考力・判断力に課題がある。", "P268", null], ["問題", "#c2452d", "示された運動を全部こなすのが負担", "学習指導要領の具体的な運動を<b>欠かさず実施すること</b>が、子どもと先生の双方の課題になり得る状況がある。", "P276", "具体的な運動等を欠かさず実施することが児童生徒・教師双方の課題となり得る"], ["示された方向", "#1f7a4d", "小4までは「動き」を軸に示す", "小4までは運動のやり方を示すのを改め、どんな<b>「動き」</b>の習得をねらうかを軸に示す。2年間のまとまりで学ぶことを基本とする。", "P276", null], ["だから", "#c2452d", "「好き」「楽しい」を引き出す", "これらの改善は、子どもの「好き」「楽しい」を引き出し、<b>深い学びとの好循環</b>につなげる方向性といえる。", "P270", "児童生徒の「好き」や「楽しい」を豊かに引き出し"]], "vis": ["「幅跳び」と「高跳び」を「跳の運動」として整理し、「短い助走から踏み切って跳ぶ」動きの習得をねらうと示す（P62）", "水泳は「浮き沈みをしながら続けて長く浮くこと」を必ず学び、2つの泳ぎはいずれかのみの指導も可能と示す（P62）"]}, "k_gaikokugo": {"steps": [["いま", "#5b6b82", "小学生の8割以上が意欲的", "3・4年の外国語活動から音声に慣れ親しんだ積み重ねに成果。全学年で<b>8割以上</b>の児童が英語を学ぶ意欲が高い。", "P280", null], ["問題", "#c2452d", "AIで翻訳できる時代の学ぶ意味", "高精度な翻訳が手軽になり、<b>外国語を学ぶ意義の再定義</b>が必要に。英語が「好き」な子の減少など動機の弱まりも指摘される。", "P281", "手軽に高精度の翻訳が可能になる中、AIの活用が当たり前となる社会を前提として"], ["示された方向", "#1f7a4d", "学ぶ意義を2つの観点で整理", "「言葉、文化、コミュニケーションへの深い理解」と「思考が深まり<b>人間関係が豊かになる</b>」の観点で整理。AIの適切な活用も記述すべきとした。", "P282", null], ["具体的には", "#2d6fb8", "活動→教科、小→中を段差なく", "外国語活動から外国語科、小から中へと<b>話題や活動を段階的に</b>高め、学年段階の目安とともに示す。", "P285", null]], "vis": ["小学校外国語科で、日本語と英語の語順の違い等（文構造）への気付きを促す（P285）", "国が「基盤語彙リスト」を作り教科書での使用を推奨。小学校では「社会的な話題」につながる内容を日常的な「身近な事柄」等に（P62）"]}, "k_doutoku": {"steps": [["いま", "#5b6b82", "「考え、議論する道徳」を実装へ", "教科化以降、量の確保や先生の意識に一定の成果。今回は骨格を維持し、「考え、議論する道徳」の<b>実装</b>の段階とする。", "P305", null], ["問題", "#c2452d", "心情理解と予定調和の授業", "登場人物の気持ちの読み取りに偏る授業や、<b>価値を表面的に確認して終わる</b>授業がまだ相当数見られる。", "P305", "登場人物の心情理解に偏った授業、道徳的価値を表面的に確認して終わるといった予定調和的な授業"], ["示された方向", "#1f7a4d", "1つの教材を複数時間でじっくり", "1時間1教材では考え議論する時間が足りない。発達の段階を踏まえ<b>1教材を複数コマ</b>で扱い、じっくり学ぶ道徳を推進。", "P313", null], ["具体的には", "#2d6fb8", "読み物を減らし「深める教材」を", "読み物教材を精選し、「深める教材」の目安を高学年<b>8</b>・中学年<b>4</b>・低学年0（各学年、読み物教材と合わせて35教材）とするのが適当とした。", "P316", null]], "vis": ["複数コマは連続2コマでなく翌週の取扱いを想定。2コマ目に読み物教材でない「深める教材」を用いることも想定（P313）", "低学年［節度、節制］の「わがままをしない」は子供の主体性を抑制する趣旨でない旨を解説で明確化（P311）"]}, "k_tokkatsu": {"steps": [["いま", "#5b6b82", "対話と合意がより大切な時代に", "社会の分断も指摘される中、考えの異なる人と当事者として<b>対話や合意</b>ができることが、これまで以上に重要になっている。", "P349", null], ["問題", "#c2452d", "行き過ぎた「同調圧力」", "学校で<b>意見表明や社会参画</b>の機会が十分に確保されていない状況もあり、過度な同調圧力から脱け出すことが課題。", "P349", "我が国の積年の課題である過度な「同調圧力」への偏りから脱却し"], ["示された方向", "#1f7a4d", "民主主義の担い手を育てる土台に", "特別活動を「確かな<b>民主主義の担い手</b>を育み、共生社会を実現する基盤」と位置付ける。", "P349", null], ["具体的には", "#2d6fb8", "評価は個人内評価と「○」に", "三つの柱に分けた目標準拠の評価は行わず個人内評価に。過度な<b>評価材料集め</b>を抑え、成長が特に顕著なときに「○」を付ける。", "P365", "成長が特に顕著に見られる場合に、「○」を付記する形で評価を行うことが適当"]], "vis": ["合意形成の典型的なプロセス「課題の設定→発散（意見表明・受容）→収束（吟味・創造）→実践・振り返り」を解説等で示す（P364）", "クラブ活動は学年の縛り（主として4年生以上）や活動をより柔軟に設定でき、特定の期間に集中させることも可能と明確化（P360）"]}};
+const STORY_X={"hyoka": {"steps": [["いま", "#0b0b0c", "評価のほとんどが評定のため", "学習の途中で生かす評価（<b>形成的評価</b>）と、成績に残す評価（総括的評価）が十分に分かれず、多くが評定に向けて行われている。", "P64", null], ["問題", "#d7192d", "「思考・判断・表現」もテスト頼み", "小学校は担当教科が多く評価計画を作る余裕がないこともあり、<b>知識・技能も思考・判断・表現も業者の単元テスト</b>で評価する例が多い。", "P65", "「知・技」及び「思・判・表」の両方を業者から購入した単元テストによって評価する例が多い"], ["示された方向", "#0a8a52", "「態度」は教科ごとに付けない", "「学びに向かう力」は教科ごとのABCではなく、<b>総合所見欄で一人一人のよさや成長を見る評価（個人内評価）</b>にする方向。", "P65", "総合所見欄において教育課程全体を通じた「個人内評価」を実施することとすべきである"], ["具体的には", "#1858d6", "思考・判断・表現に「◯」を添える", "考える過程で<b>初発の思考や行動・学びの調整・対話と協働</b>が特に表れた場合、「思・判・表」のABCに「◯」を付記する方向で検討する。", "P66", null], ["だから", "#d7192d", "記録の場面をしぼり、途中で返す", "単元を見通して<b>成績に残す評価の場面をしぼる</b>。それで、学習の途中で見取って返す評価（形成的評価）の余白を生み出す。", "P65", "形成的評価に必要な余白を生み出す観点からも、単元を見通し総括的評価の場面の精選を一層進める必要がある"]], "vis": ["思・判・表の評価方法の例：論述・レポート・口頭試問・プレゼンテーション・作品制作等（P66）", "「見取る姿」の例（中学校数学）：事象に知的好奇心や目的意識をもって問題を見いだし、数学を活用しようとしている（P67）", "評定の例：知・技と思・判・表がABなら評定4か5。思・判・表が「B◯」なら5とする判断もあり得るが、4もあり得る（P69）（中学校の5段階の例。小学校は3段階）"]}, "hyokasyorui": {"steps": [["いま", "#0b0b0c", "評価規準を何段階も作っている", "学校で「内容のまとまりごとの評価規準」を作り、さらに単元の目標とは別に単元の評価規準を作る。中身は<b>指導要領の語尾を変えたもの</b>が多い。", "P71", null], ["問題", "#d7192d", "学期ごとに評定を確定して終わり", "評定を学期ごとに確定し、その後は変えない扱いが多い。<b>通知表づくりの負担は大きい</b>のに、うまく学べなかった教科を学び直す動機付けは弱い。", "P64", "学期ごとに評定を細分化して確定し、その後の学習状況の如何にかかわらず、変更しない取扱いが多い"], ["示された方向", "#0a8a52", "評価規準の二重づくりをやめる", "学校による「内容のまとまりごとの評価規準」づくりは<b>不要</b>とし、<b>単元の目標をそのまま評価規準</b>として使うことを前提にする。", "P71", "単元の目標はそのまま評価規準として用いることを前提とすることが適当である"], ["具体的には", "#1858d6", "評定は学年末だけでもよい", "評定へのまとめは<b>学年末だけに行うこともできる</b>と明確に示す。その場合、学期中は途中で見取って返す形成的評価を中心に行うよう促す。", "P72", "評定への総括は学年末のみに行うことが可能であることを明確に示しつつ"], ["だから", "#d7192d", "書類づくりから「構想」へ", "「指導と評価の計画」という<b>文書の作成自体</b>を手順として示さず、授業の「構想」で何を意識するかを示す。文書の形でなくても指導と評価の一体化を図れるように。", "P72〜73", null]], "vis": ["語尾を変えるだけの例：目標「～を身に付ける」→評価規準「～を身に付けている」（P71）", "新しい評価の流れ6つ：目標と評価規準→評価課題のデザイン→学習過程のデザイン→形成的評価→授業の実施→総括的評価（P73）", "小学校は複数教科を担当し、全単元で「指導と評価の計画」を作るのは現実的でないとの声（P72）"]}, "tangen": {"steps": [["いま", "#0b0b0c", "単元計画は「内容の並べ方」", "単元計画案が、学習内容の順番を<b>1時間ごとに並べただけ</b>のものになっていることも多い。", "P21", "単元計画案は個別の学習内容の順番を各時ごとに示すものに留まっていることも多い"], ["問題", "#d7192d", "教科書「を」こなす本時主義", "育てたい資質・能力を意識しないまま、<b>教科書「を」網羅的に教える授業</b>や、1時間ずつ完結させる「本時主義」から抜け出しにくい。", "P21・P65", null], ["示された方向", "#0a8a52", "「統合的な理解」は単元の方向目標", "「統合的な理解・総合的な発揮」（いくつもの内容に共通する大事な考えをつかみ、使えること）は、<b>それだけを取り出した評価は求めず</b>、単元を考えるときに<b>めざす方向</b>にする。", "P70", "それ自体の達成状況を独立して評価する必要はないが、…単元構想を行う際の方向目標となる"], ["具体的には", "#1858d6", "評価課題を先に考える", "①身に付けさせたい力を決める ②その発揮を見取る<b>評価課題</b>を考える ③それに向けた学習過程を組み立てる。この3つを<b>一体的に構想</b>する。", "P72〜73", null], ["だから", "#d7192d", "力のつながりで単元を描く", "単元を「学習内容の羅列」でなく<b>資質・能力のつながりで捉える</b>。国が教科ごとに参考イメージを示すが、教師が常に作ることは想定していない。", "P21", "資質・能力のつながりで単元全体を捉え、資質・能力を関連付けて深めていくプロセスを描く"]], "vis": ["「A：十分満足」と判断するときは「統合的な理解・総合的な発揮」の記載を踏まえる。複数の力を総合的に使うパフォーマンス課題も考えられる（P70）", "避けたい評価課題の例：（問）化学反応の前後で原子の数はどうなるか（答）変わらない、のような抽象的な暗記を問う課題（P70）", "論述・レポート・作品制作等の「外化」に至るまで一定の時間をかける、学びの調整が要る学習課題を核にする（P27）"]}, "ai": {"steps": [["いま", "#0b0b0c", "1人1台端末が当たり前に", "今の指導要領は<b>5人に1台程度</b>の端末を前提に書かれた。その後1人1台端末と高速ネットワークが整い、令和3年度から本格的に使われている。", "P24", null], ["問題", "#d7192d", "AIの要約をそのまま写す", "検索結果の最上部に出るAIの要約を<b>そのままコピー＆ペースト</b>している子に、適切な指導がされていない実態もある。", "P25", "検索結果の最上部にAIによる要約が表示され、その内容を単純にコピー＆ペーストしている児童生徒"], ["示された方向", "#0a8a52", "書く・話す「外化」を重視する", "書く・話すなどで考えを表す<b>「外化」</b>を重視し、読む・聞く「内化」と往還させる。AIの出力をそのまま使い<b>学習過程を省く</b>弊害を乗り越えるため。", "P27", "自身の思考を経ずに、AIの出力をそのまま使うことで、学習過程の省略"], ["具体的には", "#1858d6", "AI頼みが通用しない評価", "最終的な評価で、AIに頼り自分で考えていない成果物が通用しない工夫が急務。例えば<b>口頭試問</b>や、ブラウザを使えなくする<b>ソフトを使ったテスト</b>。", "P25", "最終的な評価の段階でAIに頼って自らの思考を経ていない成果物は通用しないような評価の工夫"], ["だから", "#d7192d", "デジタルかリアルかで分けない", "端末は<b>常に使える前提</b>で各教科を示す。デジタルかリアルかの二項対立に陥らず、AIの活用が深い学びにつながる事例・つながりにくい事例も発信する。", "P25", null]], "vis": ["評価の工夫の例：口頭試問の要素を取り入れる／端末でのテスト時にブラウザ閲覧等をできなくするソフトを使い、自分の考えを根拠をもって書かせる（P25）", "小学校総合「情報の領域」の活動例：生成AIの特性やリスクを踏まえた作品制作を行う（P333）", "総合でAIを使うときは、元になった一次情報（発信者、発信時期、妥当性）を検証する（P334）"]}, "sogo": {"steps": [["いま", "#0b0b0c", "総合は創設から約30年", "探究のプロセス（課題の設定→情報の収集→整理・分析→まとめ・表現）が広まり、探究に取り組んだ子は<b>学習意欲などに肯定的</b>に答える傾向がある。", "P78", null], ["問題", "#d7192d", "切り貼りの調べ学習で終わる", "ネットの情報や<b>AI要約を切り貼りするだけ</b>の調べ学習に終わったり、学校が決めたテーマに当てはめて子供の「好き」「得意」が生きなかったりする。", "P78", "インターネット上の情報やAI要約を単に切り貼りするだけの「調べ学習」に終始したり"], ["示された方向", "#0a8a52", "小学校総合に「情報の領域」", "小学校の総合を<b>「探究の領域」と「情報の領域」</b>の2つで構成する。情報の領域は、探究の領域や各教科の学びを支える土台という位置付け。", "P332", null], ["具体的には", "#1858d6", "テーマ探究とマイ探究", "学級などで共通の課題に取り組む<b>「テーマ探究」</b>と、一人一人の「好き」「得意」を追究する<b>「マイ探究」</b>をバランスよく組み合わせる。", "P79・P327", "「テーマ探究」と、個々の児童生徒が自身の「好き」や「得意」を追究する「マイ探究」をバランスよく組み合わせて"], ["だから", "#d7192d", "名前も「総合的な探究の時間」に", "小中高で目標を一貫して整理したので名前もそろえる。小中の<b>「総合的な学習の時間」を「総合的な探究の時間」</b>に変える。", "P79・P347", "「総合的な学習の時間」から「総合的な探究の時間」に変更し、小学校から高校まで一貫して"]], "vis": ["「ミニ探究ユニット」の活動例：デジタル技術の正と負の側面を踏まえたマイルールをつくる／プログラムでオリジナルロボットを動かす／生成AIの特性やリスクを踏まえた作品制作（P333）", "「情報の領域」の授業時数の試算：3・4年は各学年30コマ、5・6年は各学年35コマ（探究の領域とは別に設定）（P80）", "探究の形にかかわらず、論述・レポート・プレゼン・作品制作等の「外化」の機会を設けることを明確化（P327）"]}, "jisu": {"steps": [["いま", "#0b0b0c", "1年の総時数は増やさない約束", "文部科学大臣の諮問（相談）で、<b>年間の標準総授業時数を今より増やさない</b>ことが前提とされた。各教科の時数も、原則いまを超えないようにする。", "P80", null], ["問題", "#d7192d", "情報の学びに新しい時間が要る", "小学校総合に「情報の領域」、中学校に「情報・技術科」を新しく作る。この2つは、<b>時数を増やす例外</b>として扱われる。", "P80", "新教科・領域の創設は、今次改訂において特定の教科等に標準授業時数を増加させる例外である"], ["示された方向", "#0a8a52", "情報の領域は3・4年30、5・6年35", "学習活動を最小単位で積み上げて計算し、小学校総合「情報の領域」は<b>3・4年で各30コマ、5・6年で各35コマ</b>が必要とした。「探究の領域」とは別に時数を決める。", "P80", null], ["具体的には", "#1858d6", "ほかの教科を3〜4%ずつ「広く薄く」", "特定の教科だけを削らず、3年以上の各教科を同じ考え方で<b>3〜4%程度</b>減らす。いま<b>35コマ以下の教科は減らさない</b>（週1コマ程度は残すため）。", "P81", "一律で3-4%程度の時数を言わば「広く薄く」"], ["だから", "#d7192d", "総時数は今のまま", "新しい教科・領域を足しても、1年の総時数は<b>現行のまま</b>（4年以上は1015）。学力調査のスコア低下もあり、総時数をさらに減らすことには慎重とした。", "P81", "標準総授業時数は現行を維持することとすべきである"]], "vis": ["国語は3・4年245→236、5・6年175→169コマに（P82・P83の表）", "小学校4〜6年の合計は1015のまま（P82）", "小学校は令和10年度から情報の領域を先行実施できるよう経過措置を講じる方向（中身はこれから検討）（P81）"]}, "joho": {"steps": [["いま", "#0b0b0c", "小学校に情報の居場所がない", "いまの小学校では、情報活用能力（情報や情報機器を使いこなす力）を育てる教科の位置付けがなく、<b>時数も内容も決まっていない</b>。", "P74", "授業時数や指導内容の具体が示されていないため、地域や学校による指導の格差が大きい"], ["問題", "#d7192d", "偽情報やAI頼みのリスク", "SNSでの<b>偽・誤情報の拡散</b>やフィルターバブル（似た情報ばかり届く状態）、学ぶ過程を省きすぎる心配が出てきた。賢い使い手を育てる必要がある。", "P74", null], ["示された方向", "#0a8a52", "総合に「情報の領域」を足す", "小学校の総合を<b>「探究の領域」と「情報の領域」の2つ</b>で構成する。名前も「総合的な学習の時間」から「総合的な探究の時間」に変える。", "P332・P79", "総合を「探究の領域」「情報の領域」の２つの領域から構成することが適当である"], ["具体的には", "#1858d6", "ミニ探究ユニットと情報ブロック", "小学校は<b>体験を重視し「活用」が中心</b>。情報の力を使って課題を解く小さな単元（ミニ探究ユニット）と、基礎を学ぶ小さなまとまり（情報ブロック）を組み合わせる。", "P254・P333", null], ["だから", "#d7192d", "情報は探究を支える土台", "情報技術を学ぶこと自体が総合の目的ではない。「情報の領域」は<b>「探究の領域」や各教科の学びを支える土台</b>として位置付けられた。", "P332", "情報技術の学習自体が総合の目的であるとの誤解を受けないよう"]], "vis": ["ミニ探究ユニットの例：マイルールをつくる／オリジナルロボットを動かす／生成AIの特性やリスクを踏まえた作品制作（P255・P333）", "例えば1学期に「情報の領域」を集中的に配置する工夫を、国が参考例として示す（P255・P333）", "受け取る情報の例：3年で偽・誤情報を理解→4年でAIの出力を鵜呑みにしない→5・6年でSNSの特性やフィルターバブル（P255）"]}, "chosei": {"steps": [["いま", "#0b0b0c", "時数は国の標準どおりに確保", "年度初めに各教科の標準時数を確保して教育課程を作る。時数を組み替えたいときは、特例校として<b>国の審査・指定</b>が要る。", "P30", null], ["問題", "#d7192d", "工夫が「特別なこと」に", "手間がかかって使いにくく、子供の個性や地域に合わせた学びが組みにくい。学校の創意工夫が<b>「特別なこと」</b>になっていた。", "P30", "国の審査・指定を要するなど、時間や手間がかかり活用しにくいとの声もあり"], ["示された方向", "#0a8a52", "申請なしで学校の判断で", "<b>調整授業時数制度</b>を作る。各教科の内容をすべて扱うことを前提に、標準を下回って編成できる。国への申請は不要で、<b>学校の判断</b>で使える。", "P30", "「特別な選択肢」ではなく、「常に利用可能な選択肢」とする方向とすべきである"], ["具体的には", "#1858d6", "各教科最大15%、使い道は3つ", "標準を下回れるのは各教科<b>最大15%</b>（35コマ以下の教科は対象外）。生んだ時間は、他教科への上乗せ・新教科・裁量的な時間（学校が使い道を決める時間：子供の学びの「学習枠」や先生の「研究・研修等枠」）に充てられる。", "P31・P36", null], ["だから", "#d7192d", "子供と先生に「余白」", "一人一人に合わせた学びに加え、先生の研究・研修の時間も生まれる。<b>先生の力が上がり子供の学びにつながる</b>好循環をねらう。", "P30", null]], "vis": ["先行研究開発学校68校：標準を下回った時数は平均で小学校124コマ（14%相当）。多くは1コマ45分を40分に短縮するなどして生み出した（P36）", "上限：裁量的な時間は週2コマ程度（最大70）、うち研究・研修等枠は週1コマ程度（最大35）（P35〜P37）", "学習枠の例：マイ探究の課題の深掘り、下学年の未習得事項の学び直し、ソーシャルスキルの育成（P32）"]}, "koma": {"steps": [["いま", "#0b0b0c", "「35週以上」が週29コマに", "総則の「年間35週以上」という決まりが、<b>標準時数を35週で割って週29コマ</b>やらなければ、という思い込みにつながっていると指摘された。", "P55", "「標準授業時数を35週で割り、週当たり29コマの授業を行う必要がある」との硬直的な認識"], ["問題", "#d7192d", "予備を積んで時数が多すぎる", "「標準を絶対に下回れない」という意識から、予備の時数を多く上乗せしがち。いまも平均で<b>標準より週1コマ程度多い</b>。", "P55", null], ["示された方向", "#0a8a52", "「年間40週」を標準に", "実際は小学校の約99%が40週以上授業をしている。そこで<b>年間40週を標準</b>とし、週の時数が子供の負担にならないよう計画する示し方に改める。", "P38・P56", "年間40週を標準として、週当たりの授業時数が児童生徒の過重負担とならないよう配慮して計画する"], ["具体的には", "#1858d6", "2つの心配を取り除く", "①不測の事態で足りなくなる心配は、<b>裁量的な時間</b>を確保して途中で融通する。②教科書が終わらない心配は、<b>教科書の精選</b>で解消をねらう。", "P56", null], ["だから", "#d7192d", "週28コマ、さらに27＋研修1", "40週で平らにならせば<b>週28コマ</b>が実現しやすくなる。さらに<b>週27コマの授業＋研究・研修1コマ</b>という週時程も無理なくできる環境を整える。", "P35・P56", "週27コマの授業＋研究・研修１コマといった週時程が無理なく一般的に実施できる環境整備"]], "vis": ["週28コマ以下とする学校が増加：小学校31.1%、中学校10.4%（R7計画）（P55）", "年度当初は少なく、軌道に乗る年度中盤以降で増やすなど、週コマ数を時期で変える工夫（P56）", "小1は956コマ以上（週28以上）、小3は1,051コマ以上（週30以上）を「標準を大きく上回る」として見直しを促している（P55）"]}, "seisen": {"steps": [["いま", "#0b0b0c", "教科書を全部教える授業", "いまの教科書は必要な情報の大半を網羅している。そのため、<b>教科書「を」網羅的に教える</b>授業から抜け出せていない実態がある。", "P57", null], ["問題", "#d7192d", "時数がないと教科書が終わらない", "「教科書の内容は全部教えなければ」という意識があり、<b>時数を多めに取らないと終わらない</b>という心配が、時数の上乗せにつながっている。", "P56", "時数を確保しないと教科書が終わらないという学校現場の懸念がある"], ["示された方向", "#0a8a52", "学力を上げるための精選", "減らすこと自体が目的ではない。各教科の本質の理解に必要かを見直し、<b>深い学びの余白をつくる</b>ための「学力向上に資する精選」とした。", "P58", "端的に言えば、「学力向上に資する精選」でなければならない"], ["例", "#0b0b0c", "重なりをまとめ、選べるように", "算数は4年の「億・兆」を3年の「万」の学習へ<b>統合</b>。社会は3つ学んでいた「県内の特色ある地域」のうち2種類を<b>いずれか1つ</b>に。3年のタイピングは情報の領域へ。", "P59・P60", null], ["だから", "#d7192d", "15%減っても扱える教科書へ", "調整授業時数制度で最大15%下回っても、教科書を<b>おおむね適切に扱える</b>よう、教科書の分量や作り方を検定の審議会で検討する。", "P57", "教科書の内容をおおむね適切に取り扱った指導が可能となるような教科書編纂を促すための仕組み作り"]], "vis": ["算数：4年の「億・兆」を3年の「万」の学習へ統合。帯分数やa・haは概念理解を中心に（P60）", "社会：3つ学んでいた「県内の特色ある地域」のうち、2種類はいずれか1つを扱う形に（P59）", "体育：「幅跳び」「高跳び」を「跳の運動」としてまとめて示す（P62）"]}, "shien": {"steps": [["いま", "#0b0b0c", "特別支援教育を受ける子が急増", "通級・特別支援学級・特別支援学校の<b>どの場でも子供の数が増え続けている</b>。通常の学級でも、学習面・行動面で著しい困難を示す子の割合が増えている。", "P119", null], ["問題", "#d7192d", "「まず通常の学級で」が共有されていない", "通常の学級で学べる子は通常の学級で学ぶ、という前提が<b>十分に理解・共有されていない</b>。通常の学級での手立てを尽くさず通級に任せる傾向も一部にある。", "P120・122", "通常の学級で学ぶことが可能な子供は通常の学級で学ぶという前提が十分に理解・共有されていない"], ["示された方向", "#0a8a52", "重層的な指導・支援と合理的配慮", "まず通常の学級で全員が学びやすい授業、次に個別の工夫、その上で通級、特別支援学級と段階的に考える。<b>合理的配慮</b>（一人一人に合わせた調整）は本人・保護者との対話で決める旨を総則に位置付ける。", "P120・121", null], ["具体的には", "#1858d6", "不登校・特異な才能に「2階」", "通常の教育課程（1階）では対応が難しい子に、<b>特別の教育課程（2階）</b>をつくる。不登校の子は計画づくりに自分も関わり、先生は学びに伴走する。", "P371・376・391", "児童生徒が計画の作成過程にも関与、教師はその学びに伴走しながら必要な指導を行う"], ["だから", "#d7192d", "先行実施で事例をためる", "特に特異な才能の子への支援は<b>直ちに全ての学校に求めるものではない</b>とされる。令和10年度からの先行実施で取組を可能にし、事例をためていく方向。", "P391", "本制度による支援を直ちに全ての学校に求めることは現実的ではない"]], "vis": ["通級の特例：自立活動を行った上で、指導期間を一定期間に限るなどして各教科の指導を行う（P122）", "不登校の特別の教育課程で行う活動の例：①各教科等（下学年の学び直しを含む）②教科等に当たらない活動③オンラインで原籍級の授業に参加（P375）", "特異な才能：算数・数学や理科などの認知的な側面に着目し、相当する教科等の一部または全部を実施しないA・B・Cのパターン（P394）"]}, "hataraki": {"steps": [["いま", "#0b0b0c", "週29コマが当たり前", "「年間35週以上」の規定から<b>週29コマで組むもの</b>という認識が根強い。標準を下回らないよう、予備時数を多く上乗せする傾向も続いてきた。", "P54・55", null], ["問題", "#d7192d", "研修の時間も、書類の意味も見えにくい", "標準時数を確保してから組むので<b>研究・研修の時間</b>をとりにくい。評価でも、指導要領の文末を変えて規準を作るなど意義の見えにくい作業が多い。", "P54・71・72", "全ての単元について「指導と評価の計画」を作成することは現実的ではないとの声もあり"], ["示された方向", "#0a8a52", "週1コマ程度の研究・研修等枠", "調整授業時数制度で生んだ「裁量的な時間」に<b>研究・研修等枠</b>を設け、まず週1コマ（最大35コマ）程度を上限にする。週27コマ＋研修1コマをめざす。", "P33・35", "週27コマの授業＋研究・研修１コマといった週時程が無理なく一般的に実施できる環境"], ["具体的には", "#1858d6", "評価やキャリア・パスポートの書類を減らす", "各学校の「内容のまとまりごとの評価規準」は<b>作成不要</b>に。単元の目標をそのまま評価規準に。キャリア・パスポートは例示資料を廃止し、学校による引継ぎは求めない。", "P71・63・363", null], ["だから", "#d7192d", "先生の熱意だけに頼らない", "「余白」は単なる空き時間ではなく<b>子供の深い学びのための時間</b>。教職員定数の改善や支援スタッフの充実も含め、働き方改革と合わせて進める。", "P54・94", "教師の熱意と努力に過度に依存することのない、次期学習指導要領の円滑な実施"]], "vis": ["研究・研修等枠の類型：①教材研究・授業研究②学校が企画する研修③児童生徒理解の情報共有・協議④地域・企業・他校種との連携（P33）", "週時程のイメージ：週27コマの授業＋研究・研修1コマ（P35・56）", "評定への総括は学年末のみに行うことが可能と明確に示し、学期中は形成的評価を中心に（P72）"]}, "schedule": {"steps": [["今年度", "#0b0b0c", "本年度末に学習指導要領を改訂", "<b>本年度末に学習指導要領を改訂</b>した後、全国の先生一人一人まで届く周知を行う。サキドリ研究校は今年度中に追加募集する方向で検討。", "P92・37", null], ["令和9年度", "#1858d6", "サキドリ研究校を大幅に増やす", "現在全国332校のサキドリ研究校を<b>令和9年度に大幅に増やす方向で検討</b>。市町村ごとにモデルをつくり、知見をためていく。", "P37", null], ["令和10年度", "#0a8a52", "先行実施が始まる", "<b>現行の標準授業時数のまま</b>調整授業時数制度を使えるようにする方向で検討。新教科・領域も小学校は先行実施できるよう経過措置を講じる方向（中身はこれから検討）。", "P37・81", "全面実施を待たずして部分的な指導が可能となるよう、小学校は令和10年度から"], ["令和10年度末", "#1858d6", "評価の「見取る姿」が届く", "<b>思考・判断・表現</b>に◯を付けるときの着眼点「見取る姿」と運用方法を、<b>令和10年度末までに</b>学校・教育委員会へ周知し、準備期間を設ける。", "P67", "令和10年度末までに確実に学校や教育委員会に周知する"], ["令和12年度", "#d7192d", "小学校で全面実施", "<b>小学校は令和12年度、中学校は令和13年度</b>から全面実施（想定）。施行後も運用の実態を見て、調整授業時数制度は必要に応じて見直す。", "P37", "全面実施（小学校：令和12年度～、中学校：令和13年度～を想定）"]], "vis": ["新教科・領域の学習動画・教材等の整備に、令和7年度補正予算で着手している（P81）", "過去の例：現行学習指導要領では、全面実施前の2年間（平成30年度・令和元年度）に小学校3年生以降で外国語活動の時数を先行して追加（P81）", "生成AIの利活用ガイドラインを、学習指導要領の改訂を待たず令和8年度中に改定（P266）"]}, "ima": {"steps": [["いま", "#0b0b0c", "改訂前でも見直せることがある", "答申は、<b>改訂を待たずに可能な</b>授業時数・週当たりコマ数の見直しを、国として促していくとしている。", "P55", null], ["問題", "#d7192d", "「標準を下回ってはならない」の思い込み", "不測の事態で標準を下回っただけで法令違反ではないと示されているのに、<b>予備時数を多く上乗せ</b>する傾向が続いてきた。", "P55", "不測の事態により標準を下回ったことのみをもって法令に反するものではない"], ["具体的には", "#1858d6", "年間40週で週28コマ以下に", "多くの学校は実際に年間40週程度授業している。40週で平準化し<b>週28コマ以下</b>にする学校が増えている（小学校31.1%）。国は編成の具体例を令和7年度に示した。", "P55", null], ["例", "#0b0b0c", "研究校では45分を40分に", "国の指定を受けて先に試した学校（先行研究開発学校）の多くは、1コマ45分を40分にするなどして時間を生んだ。一般の学校で標準を下回れるのは<b>令和10年度の先行実施から</b>。", "P36", "現行の学習指導要領の下でも、デジタル学習基盤の活用による効率化"], ["だから", "#d7192d", "待たずに挑戦できる道を広げる", "全面実施を待たず<b>活用を望む学校が挑戦できるように</b>する。サキドリ研究校の今年度中の追加募集や、令和10年度からの先行実施が示されている。", "P37", "活用を望む学校が挑戦できるようにしていく必要が"]], "vis": ["道徳：現行でも「一つの内容項目を複数の時間で扱う指導を取り入れる」とされており、1教材を複数コマで扱う方向（P313）", "形成的評価の充実は、これまでと質的に異なる新たな取組を求めるものではない（P72）", "始業日を後ろ倒しにして多忙な時期に余白を生んだり、三連休をつくったりしている自治体がある（P55）"]}, "k_kokugo": {"steps": [["いま", "#0b0b0c", "3領域の学習がバラバラになりがち", "学習過程が領域ごとに細かく分かれ、話す・書く・読むが<b>別々の学習</b>と受け止められ、つなげて深めにくい実態があった。", "P138", "各領域の学習が個別のものと意識されてしまい、関連付けて学びを深めることが難しい実態があった"], ["問題", "#d7192d", "AIの要約を写して終わる子も", "検索結果の上に出るAI要約を写すだけの姿も見られる。<b>情報の信頼性を確かめ</b>、自分で考えて表現する指導が重要。", "P133", "その内容を単純にコピー＆ペーストして、十分な思考を働かせていない実態等も散見される"], ["示された方向", "#0a8a52", "「話や文章の機能」で領域をつなぐ", "「主張の構築と吟味」など<b>話や文章の機能</b>（社会の中での働き）を軸に、話す・聞く、書く、読むの指導事項を整理する。", "P138", null], ["具体的には", "#1858d6", "読む・書く・話すを1つの機能で関連", "「論説を読む」「意見文を書く」「提案のスピーチをする」を<b>同じ機能</b>で関連付けて配置でき、学んだことを繰り返し使える。", "P143", null]], "vis": ["「論説を読む」「意見文を書く」「提案のスピーチをする」を「主張の構築と吟味」で関連付けて配置する例（P143）", "「漢字の読みと書き」と「漢字の偏やつくり、由来や特質」を統合し、一括りの事項として示す例（P142）"]}, "k_shakai": {"steps": [["いま", "#0b0b0c", "問いで追究する授業は道半ば", "問題解決的な学習を進めてきたが、<b>学習上の課題（問い）</b>による追究や「主体的・対話的で深い学び」の授業改善は道半ばとされる。", "P148", null], ["問題", "#d7192d", "知識中心の授業と多すぎる教科書", "断片的な知識を身に付ける授業も残り、その背景に<b>教科書の分量の多さ</b>などを指摘する声もある。", "P148", "断片的な知識の習得中心の授業が行われている実態も見受けられ"], ["示された方向", "#0a8a52", "教科書「で」教える授業へ", "内容を増やさずに精選し、教科書も知識の網羅でなく<b>探究的な学びにつながる形</b>への見直しを促す。", "P151", "教科書「を」教えるから、教科書「で」教える学習への転換を促進する"], ["具体的には", "#1858d6", "小学校の内容をしぼって扱う", "3年は生産と販売を<b>どちらかに重点</b>を置き一体的に、4年の特色ある地域は2つのうちいずれか、6年の歴史は通史として網羅しない旨を明記。", "P157", null]], "vis": ["3年「地域に見られる生産や販売の仕事」：地域の実態にあわせてどちらかに重点を置きつつ一体的に扱う（P157）", "4年「県内の特色ある地域の様子」：「伝統的な技術を生かした地場産業が盛んな地域」と「地域の資源を保護・活用している地域」のいずれかを扱う方向（P157）", "6年「我が国の歴史上の主な事象」：「通史として網羅的に取り扱うものではない」旨を明記（P157）"]}, "k_sansu": {"steps": [["いま", "#0b0b0c", "学年が上がると「楽しい」が減る", "学年が進むにつれ算数・数学を楽しいと捉える子が<b>減る傾向</b>。今の学びが将来とどうつながるか見えづらい状況もある。", "P167", null], ["問題", "#d7192d", "つまずきが雪だるま式にふくらむ", "系統性がとても強い教科なので、一つの単元のつまずきが後の学習に響き、<b>苦手意識が固まっていく</b>構造がある。", "P170", "学習困難な事項が雪だるま式に増加していく傾向がある"], ["示された方向", "#0a8a52", "小中高で目標と「分野」をそろえる", "目標・見方・考え方と内容の「分野」「区分」を<b>小・中・高で統一</b>する。教科名の統一は引き続きの検討課題とした。", "P170", null], ["具体的には", "#1858d6", "割合・比・分数は配列から見直し", "課題の多い割合・比・分数は、学習内容や<b>配列の改善を検討</b>する。中学校以降の論証につながる、論理的に説明する活動も充実する。", "P175", "課題が見られる内容については、確実な習得・定着を図るため、学習内容やその配列の改善を検討する"]], "vis": ["4年の「億・兆」の単位を知る学習を、3年の「万」の学習（万、十万、百万、千万）へ統合（P60）", "アール・ヘクタールは複雑な換算練習より概念理解（1haは100m×100mの面積）を中心に。特に5年は過密との指摘から重点的に精選（P60）"]}, "k_rika": {"steps": [["いま", "#0b0b0c", "学年が上がると理科ばなれ", "学年が進むにつれ理科を楽しいと捉える子が減り、既習を基に<b>科学的に考えようとする子</b>の割合も低い。", "P185", null], ["問題", "#d7192d", "分野をまたぐ課題を学ぶ場がない", "エネルギーや環境など<b>分野をまたぐ社会課題</b>が増えているのに、小学校理科にはそれを扱う学習内容が決まっていない。", "P186", "科学的な社会課題が増えているにもかかわらず、分野横断的な学習内容が規定されていない"], ["示された方向", "#0a8a52", "小中高で目標と4分野をそろえる", "教科の目標を小・中・高で統一し、内容を<b>物理・化学・生物・地学</b>の4分野で整理。「科学的な探究」の過程も全体に位置付ける。", "P187", null], ["具体的には", "#1858d6", "小学校に「理科と日常生活」", "既習を基に<b>分野横断的な課題</b>を学ぶ内容「理科と日常生活」を小学校に新たに設定するのが適当とした。", "P191", "分野横断的な課題について学ぶ学習内容「理科と日常生活」を新たに設定することが適当である"]], "vis": ["「種子の中の養分」と「植物の発芽」を統合（P60）", "雲の動き・太陽の動きなど目視に時間がかかる観察はICTを併用して効率化。「電気の利用」ではプログラミングを必須としない（P60）"]}, "k_seikatsu": {"steps": [["いま", "#0b0b0c", "直接体験の機会が減っている", "仮想空間の活動が増えがちな中、生活科では体で対象と関わる<b>直接体験</b>が期待されているが、その機会が学校内外で減っている。", "P204", "現状では、学校内外でこうした直接体験の機会が減少している"], ["問題", "#d7192d", "活動が「深い学び」につながりにくい", "思いや願いを生かした活動は広がったが、<b>深い学びにつながるイメージ</b>がもちにくい。合科的な指導も入学当初に限られがち。", "P205", null], ["示された方向", "#0a8a52", "生活科の意義を4つで整理し直す", "<b>身体性</b>・対象と自分との関わり・他者と自分との関わり・自己認識の4つで本質的意義を整理し、教育課程を改善する。", "P206", "AIで代替できない「実感を伴う知」を育み、「深い学び」を実装する人間的な学び方を体得する教科"], ["具体的には", "#1858d6", "内容を組み合わせ2年間で見通す", "内容(1)〜(9)を固定的・均等に扱わず、複数の内容を組み合わせた単元や<b>2年間を見通した</b>活動などの工夫が考えられる。", "P211", null]], "vis": ["1年で植物の栽培のみ、2年で動物の飼育のみを実施することも可能と示す例（P63）", "スタートカリキュラムの対象時期は学校や児童の実態に応じて柔軟に設定可能と明確化し、様々な実施形態を例示（P210）"]}, "k_ongaku": {"steps": [["いま", "#0b0b0c", "学ぶ意義の実感が十分でない", "音楽や図工を学ぶ<b>意義</b>を、子どもが十分に実感できている状況には至っていないと考えられる。", "P216", null], ["問題", "#d7192d", "考えることと表すことが切れている", "音楽は思いや意図を言葉にするだけで<b>技能と一体になっていない</b>。図工は構想と工夫して表す段階の違いが分かりにくい。", "P216", "構想することと工夫して表すことは連続している場合が多く、両者の違いが分かりにくい"], ["示された方向", "#0a8a52", "思いをもつ→体で表すを一連に", "思いや考えをもつことと、諸感覚を働かせ<b>身体性を伴った技能</b>で表すことを一連の過程として重視。唯一の答えに導かない。", "P217", null], ["具体的には", "#1858d6", "小学校音楽は「歌唱・器楽」に統合", "小学校音楽は歌唱と器楽を<b>一つの区分</b>にまとめ、柔軟な指導をしやすくする。図工の「共同してつくりだす活動」も示し方を改める。", "P223", "「歌唱」及び「器楽」を「歌唱・器楽」の区分として統合し、内容をまとめて示す"]], "vis": ["小学校音楽の教科書構成の例：一つの教材を歌唱又は器楽、さらには合唱奏で扱えるようにする（P223）", "図工「共同してつくりだす活動」：活動自体を目的とせず、互いに関わる中で一人一人の豊かな発想につなげる方向で示す（P223）"]}, "k_katei": {"steps": [["いま", "#0b0b0c", "問題解決的な学習に成果も", "計画・実践・評価・改善の学習過程を重視し、生活の中から問題を見いだして<b>課題を設定する</b>ことに成果も見られる。", "P227", null], ["問題", "#d7192d", "課題を先生が決めてしまう", "小・中学校では<b>課題を先生主体で設定</b>していることなどがあり、問題を見つけ解決する力の育成を一層充実する必要がある。", "P227", "特に小・中学校の問題解決的な学習においては、教師主体の課題設定がされているなどの現状があり"], ["示された方向", "#0a8a52", "社会の変化と生活文化の両方を", "少子高齢化や電子マネーの普及などの変化に対応しつつ、<b>生活文化の継承と創造</b>も念頭に内容を整理し直す。", "P230", null], ["具体的には", "#1858d6", "調理は1項目に、縫い方は目的から", "小学校の調理の基礎は細かく分かれた項目を<b>一つに整理</b>。布の製作は個別の技能中心を改め、製作の目的を重視する。", "P230", "なみ縫いなど個別の技能の習得が学習の中心となる傾向を改めるため"]], "vis": ["布を用いた製作で「なぜその縫い方を用いるのか」など製作の目的・趣旨を重視（P230）", "小学校A(1)「自分の成長と家族・家庭生活」とA(3)を「自分の成長と家族や地域の人々との関わり」に整理。「住まいの主な働き」は高校へ移行（P230・P231）"]}, "k_taiiku": {"steps": [["いま", "#0b0b0c", "楽しみな子は多いが考える力に課題", "体育を楽しみにする子は多い一方、運動の目的や<b>課題の解決の仕方を工夫する</b>思考力・判断力に課題がある。", "P268", null], ["問題", "#d7192d", "示された運動を全部こなすのが負担", "学習指導要領の具体的な運動を<b>欠かさず実施すること</b>が、子どもと先生の双方の課題になり得る状況がある。", "P276", "具体的な運動等を欠かさず実施することが児童生徒・教師双方の課題となり得る"], ["示された方向", "#0a8a52", "小4までは「動き」を軸に示す", "小4までは運動のやり方を示すのを改め、どんな<b>「動き」</b>の習得をねらうかを軸に示す。2年間のまとまりで学ぶことを基本とする。", "P276", null], ["だから", "#d7192d", "「好き」「楽しい」を引き出す", "これらの改善は、子どもの「好き」「楽しい」を引き出し、<b>深い学びとの好循環</b>につなげる方向性といえる。", "P270", "児童生徒の「好き」や「楽しい」を豊かに引き出し"]], "vis": ["「幅跳び」と「高跳び」を「跳の運動」として整理し、「短い助走から踏み切って跳ぶ」動きの習得をねらうと示す（P62）", "水泳は「浮き沈みをしながら続けて長く浮くこと」を必ず学び、2つの泳ぎはいずれかのみの指導も可能と示す（P62）"]}, "k_gaikokugo": {"steps": [["いま", "#0b0b0c", "小学生の8割以上が意欲的", "3・4年の外国語活動から音声に慣れ親しんだ積み重ねに成果。全学年で<b>8割以上</b>の児童が英語を学ぶ意欲が高い。", "P280", null], ["問題", "#d7192d", "AIで翻訳できる時代の学ぶ意味", "高精度な翻訳が手軽になり、<b>外国語を学ぶ意義の再定義</b>が必要に。英語が「好き」な子の減少など動機の弱まりも指摘される。", "P281", "手軽に高精度の翻訳が可能になる中、AIの活用が当たり前となる社会を前提として"], ["示された方向", "#0a8a52", "学ぶ意義を2つの観点で整理", "「言葉、文化、コミュニケーションへの深い理解」と「思考が深まり<b>人間関係が豊かになる</b>」の観点で整理。AIの適切な活用も記述すべきとした。", "P282", null], ["具体的には", "#1858d6", "活動→教科、小→中を段差なく", "外国語活動から外国語科、小から中へと<b>話題や活動を段階的に</b>高め、学年段階の目安とともに示す。", "P285", null]], "vis": ["小学校外国語科で、日本語と英語の語順の違い等（文構造）への気付きを促す（P285）", "国が「基盤語彙リスト」を作り教科書での使用を推奨。小学校では「社会的な話題」につながる内容を日常的な「身近な事柄」等に（P62）"]}, "k_doutoku": {"steps": [["いま", "#0b0b0c", "「考え、議論する道徳」を実装へ", "教科化以降、量の確保や先生の意識に一定の成果。今回は骨格を維持し、「考え、議論する道徳」の<b>実装</b>の段階とする。", "P305", null], ["問題", "#d7192d", "心情理解と予定調和の授業", "登場人物の気持ちの読み取りに偏る授業や、<b>価値を表面的に確認して終わる</b>授業がまだ相当数見られる。", "P305", "登場人物の心情理解に偏った授業、道徳的価値を表面的に確認して終わるといった予定調和的な授業"], ["示された方向", "#0a8a52", "1つの教材を複数時間でじっくり", "1時間1教材では考え議論する時間が足りない。発達の段階を踏まえ<b>1教材を複数コマ</b>で扱い、じっくり学ぶ道徳を推進。", "P313", null], ["具体的には", "#1858d6", "読み物を減らし「深める教材」を", "読み物教材を精選し、「深める教材」の目安を高学年<b>8</b>・中学年<b>4</b>・低学年0（各学年、読み物教材と合わせて35教材）とするのが適当とした。", "P316", null]], "vis": ["複数コマは連続2コマでなく翌週の取扱いを想定。2コマ目に読み物教材でない「深める教材」を用いることも想定（P313）", "低学年［節度、節制］の「わがままをしない」は子供の主体性を抑制する趣旨でない旨を解説で明確化（P311）"]}, "k_tokkatsu": {"steps": [["いま", "#0b0b0c", "対話と合意がより大切な時代に", "社会の分断も指摘される中、考えの異なる人と当事者として<b>対話や合意</b>ができることが、これまで以上に重要になっている。", "P349", null], ["問題", "#d7192d", "行き過ぎた「同調圧力」", "学校で<b>意見表明や社会参画</b>の機会が十分に確保されていない状況もあり、過度な同調圧力から脱け出すことが課題。", "P349", "我が国の積年の課題である過度な「同調圧力」への偏りから脱却し"], ["示された方向", "#0a8a52", "民主主義の担い手を育てる土台に", "特別活動を「確かな<b>民主主義の担い手</b>を育み、共生社会を実現する基盤」と位置付ける。", "P349", null], ["具体的には", "#1858d6", "評価は個人内評価と「○」に", "三つの柱に分けた目標準拠の評価は行わず個人内評価に。過度な<b>評価材料集め</b>を抑え、成長が特に顕著なときに「○」を付ける。", "P365", "成長が特に顕著に見られる場合に、「○」を付記する形で評価を行うことが適当"]], "vis": ["合意形成の典型的なプロセス「課題の設定→発散（意見表明・受容）→収束（吟味・創造）→実践・振り返り」を解説等で示す（P364）", "クラブ活動は学年の縛り（主として4年生以上）や活動をより柔軟に設定でき、特定の期間に集中させることも可能と明確化（P360）"]}};
 for(const k in STORY_X){if(!STORY[k])STORY[k]={steps:STORY_X[k].steps}}
 
 const DETAIL={"k_kokugo": {"grades": [["全学年", "「思考・判断・表現」の事項を「主張の構築と吟味」など「話や文章の機能」を軸にまとめ直す", "P138", "ほうこう"], ["全学年", "学習過程を細かく分けず、話す・書く＝考えの形成／表現・推敲などに再整理する", "P138", "ほうこう"], ["全学年", "「意見を述べる文章」と「主張を明確にする」などの要素を一括りの事項で示す", "P142", "れい"], ["全学年", "「漢字の読みと書き」と「偏やつくり、由来や特質」を一つの事項にまとめる", "P142", "れい"], ["全学年", "語彙は「文脈の中で使い語感を磨く」学習と「意味や関係を理解し豊かにする」学習を充実", "P140", "ほうこう"], ["3年", "ローマ字は今どおり3年の国語。ローマ字入力のタイピングは総合の「情報の領域」が中心に", "P144", "ほうこう"], ["全学年", "とりわけ小学校では、手書きによる書写の丁寧な指導を進める", "P145", "ほうこう"], ["全学年", "学年区分は示しつつ、学年をこえた前倒し・後ろ倒しを認め、学び直しの時間をつくりやすく", "P146", "ほうこう"]], "scene": {"t": "5年「論説を読む」と「意見文を書く」", "before": ["読む単元で論説を読み取り、単元が終わる", "数か月後、書く単元で別の題材から情報集めをやり直す", "「構成」「表現」「共有」と手順ごとに区切って指導する"], "after": ["論説を読み、主張と根拠のつながりをつかむ", "同じ「主張の構築と吟味」の機能でつなぎ、読んだ文章の話題で意見文を書く", "読む単元で学んだ「主張と根拠」の知識を思い出して書く時に使う", "提案のスピーチでも同じ力をくり返し使う"], "base": "P135・P143・P59"}, "hyoka": [["「思考・判断・表現」は途中で形成的評価（途中で見て直させる評価）をし、単元の成果で要素が総合的に発揮されているかを総括的に評価することなどが考えられる", "P146"], ["「知識・技能」の運用しながら深める事項は、考える・表す中で使えているかを形成的に見て、複数単元の後に総括的評価（まとめの評価）をすることなどが考えられる", "P146"], ["書写の評価対象の「文字を整えて書く力」と、表現の手段としての筆記を区別し、何を評価するかを明確にする", "P145"]], "kyokasho": [["力の育成を主に担う「基幹教材」と、学校の状況に応じて使う「関連教材」を明確にすることが考えられる", "P143"], ["「話や文章の機能」を軸に、関連する教材を統合的に扱い精選・再構成することが考えられる", "P143"], ["小中高で似た学習活動（スピーチ・手紙など）は、各段階で何を活用・発展させるかを明確に示すことが望ましい", "P143"]], "ima": [["読む単元で扱った文章の話題を、次の話す・聞く単元の題材に使い、情報集めの時間を減らす", "P59"], ["「論説を読む」「意見文を書く」「提案のスピーチ」を「主張と根拠」でつないで年間の単元を並べる", "P135"], ["要約・初めの考えを書く・構成を考える場面では、生成AIを不用意に使わせない", "P144"]], "quote": ["話や文章の種類ごとに理解したり表現したりする学習を個別に完結させるのではなく", "P135"]}, "k_shakai": {"grades": [["3年", "「生産」と「販売」の仕事を、地域の実態に合わせどちらかに重点を置き一体的に扱う", "P157", "れい"], ["4年", "県内の特色ある地域は、地場産業の地域と資源を保護・活用する地域の「いずれか」を扱う", "P157", "れい"], ["5年", "「産業と情報」は、情報の特性は情報の領域が扱い、社会科は産業の役割に重点を置く", "P157", "れい"], ["6年", "歴史は「通史として網羅的に取り扱うものではない」と明記し、項目の示し方を見直す", "P157", "れい"], ["6年", "歴史の教科書が通史的な構成にならないよう促す", "P159", "ほうこう"], ["全学年", "調べまとめる技能に、情報の信ぴょう性を確かめる「情報の妥当性の確認」を位置付ける", "P163", "ほうこう"], ["全学年", "知識は、単元で到達する「社会的事象に関する概念」の理解を充実する方向で見直す", "P152", "ほうこう"], ["全学年", "身近な地域から国際社会へ広げる考え方は続け、グローバル化など地域の変化を含めた内容に", "P155", "ほうこう"]], "scene": {"t": "4年「県内の特色ある地域の様子」", "before": ["3つの地域を同じ手順で順に調べる", "それぞれをまとめるだけで時間が尽きる", "比べたり、自分の考えをもったりする時間が残らない"], "after": ["地場産業の地域と資源を保護・活用する地域は、どちらか一方を扱う（例として示された方向）", "学習上の課題（問い）を立て、その問いで単元をつらぬいて追究する", "集めた資料の発信者や意図を確かめ、確かな情報に基づいてまとめる", "まとめたことを根拠に、自分の考えを話し合う"], "base": "P157・P151・P163"}, "hyoka": [["学びに向かう力の3要素は思考・判断・表現の過程で一体的に見取り、「継続的な発揮」を見取れたら「思考・判断・表現」の評価に「○」を付け足しする", "P165"], ["AIに頼り自分で考えていない成果物は通用しない評価の工夫が課題。例：口頭試問、端末のテストモードで根拠をもって記述", "P163"]], "kyokasho": [["知識を網羅的に載せず、必要なものに厳選し問いを充実する。教科書「を」教えるから「で」教える学習へ", "P151"], ["小学校の歴史は、教科書が通史的な構成にならないよう促す", "P159"], ["「教科書等における用語等の精選方針（仮称）」に基づき用語を精選する", "P158"]], "ima": [["単元の初めに学習上の課題（問い）を立て、問いを追究する形で進める", "P151"], ["子どもが集めた資料やネットの情報について、発信者・意図・信ぴょう性を確かめる時間を入れる", "P151"], ["6年の歴史は、今の項目はすべて扱ったうえで、細かい事項に深入りしない", "P159"]], "quote": ["教科書「を」教えるから、教科書「で」教える学習への転換を促進する", "P151"]}, "k_sansu": {"grades": [["3年", "4年の「億・兆」を知る学習を、3年の「万」の学習（万〜千万）へ統合", "P60", "けんとう"], ["4年", "アール・ヘクタールは複雑な換算練習より、1haは100m×100mなど概念の理解を中心に", "P60", "けんとう"], ["4年", "帯分数は概念の理解を中心とした学習に", "P60", "けんとう"], ["5年", "内容が過密との指摘から、他学年への振り分け・統合も含め重点的に精選を図る", "P60", "けんとう"], ["6年", "「起こり得る場合」は中学校数学の「確率」でまとめて学ぶ", "P60", "けんとう"], ["6年", "中学のヒストグラムの学習の一部を、小学校「データの考察」の柱状グラフの学習へ移す", "P60", "けんとう"], ["全学年", "割合・比・分数など課題のある内容は、学習内容や配列の改善を検討する", "P175", "けんとう"], ["全学年", "「領域」を小中高共通の6つの「分野」（数と式・図形・変化と関係など）で整理する", "P174", "ほうこう"], ["5年", "正多角形の基本的な性質の学習で、プログラミングを必須としない", "P60", "けんとう"]], "scene": {"t": "5年「割合」", "before": ["図に当てはめて式を出すことはできても、なぜその式になるか説明できないまま終わる", "全員が同じ問題を同じ量だけ解く", "単元末テストだけで習得を確かめて終わる"], "after": ["単元に入る前に、必要な既習事項の習得状況を確かめる", "「もとにする量の何倍か」の意味を、図や言葉で理由をつけて説明し合う", "理解に応じて問題を変え、間をあけて思い出す練習をする", "買い物の割引など、生活の事象とつなげて使う"], "base": "P168・P175・P178"}, "hyoka": [["「内容のまとまりごとの評価規準例」は国が示し学校の作成は不要に。そのまとまりは「区分」ごと・学年ごとの「内容」とする方向で検討", "P183"], ["学校が作る単元の目標が、そのまま単元の評価規準になるようにする", "P183"]], "kyokasho": [["必ず扱う内容か、必要に応じて扱う内容かが分かるよう、教師用指導書での工夫を要請することも検討すべき", "P177"], ["学校種を超える発展的内容やコラム等には時数を配当しないこと等を教科書会社に要請", "P60"], ["帰納的（事実から決まりを見つける）に考察する指導と、教師が原理から演繹的（決まりから考える）に導く指導の両方が取られるよう、教科書上の工夫を要請", "P60"]], "ima": [["単元に入る前に、その単元に必要な既習事項の習得状況を確かめる", "P178"], ["分散学習（間をあけてくり返す学習）・検索練習（思い出す練習）など、間をあけて思い出す練習を取り入れる", "P178"], ["「みはじ」「くもわ」は暗記で終わらせず、意味の理解を伴うようにする", "P168"]], "quote": ["問題の解き方を教えるだけの授業ではなく、数学の諸概念を用いて何ができるかを児童生徒につかませる授業", "P174"]}, "k_rika": {"grades": [["小学校", "分野横断の課題を学ぶ学習内容「理科と日常生活」を小学校に新たに設ける", "P191", "ほうこう"], ["小学校", "4領域（エネルギー・粒子・生命・地球）を、物理・化学・生物・地学の4「分野」で整理", "P190", "ほうこう"], ["小学校", "「科学的な探究」の過程を教育課程全体に位置付け、解説等で具体的に示す", "P187", "ほうこう"], ["5年", "「種子の中の養分」と「植物の発芽」を統合", "P60", "けんとう"], ["6年", "「電気の利用」でプログラミングを必須としない", "P60", "けんとう"], ["高学年", "中学「水溶液」と重なる内容は、小学校で粒子のモデル（絵や図等）と関連付けて扱う", "P60", "けんとう"], ["高学年", "顕微鏡などの扱い方を単独で指導・評価する技能とすることを見直す", "P60", "けんとう"], ["小学校", "雲の動き・太陽の動きなど時間のかかる目視の観察は、ICTを併用して効率化", "P60", "けんとう"]], "scene": {"t": "5年「植物の発芽と成長」", "before": ["発芽の条件を調べる実験をする", "別の時間に、種子の養分をヨウ素液で調べる", "器具の使い方を手順として覚える"], "after": ["発芽と種子の中の養分を一続きの問いで追究する（統合は検討中の例）", "予想を立て、条件をそろえて実験する", "結果から特徴を見いだして表現する", "端末の記録を見返して考察を深める"], "base": "P60・P190・P195"}, "hyoka": [["課題や仮説の設定を含め、科学的な探究の過程での行動の表出を多角的に見取る。新たな観点別評価の導入で充実が期待される", "P197"], ["顕微鏡などの扱い方を単独で指導・評価する技能とすることを見直す（具体例）", "P60"]], "kyokasho": [["必ず扱う内容か、必要に応じて扱う内容かが分かるよう、教師用指導書での工夫を要請することも考えられる", "P193"], ["解説で学習内容の扱いの程度を明示し、教科書の精選にもつなげる", "P60"]], "ima": [["雲や太陽の動きなど時間のかかる観察は、ICTを併用して観察・考察の時間を確保する", "P60"], ["帰納的（事実から決まりを見つける）に考えさせる指導と、教師が原理・法則から導く指導を、子どもの実態に応じて使い分ける", "P195"], ["実験の結果から「特徴を見いだして表現する」場面を授業に入れる", "P190"]], "quote": ["自然事象から再現可能な原理を見いだすという自然科学の本質的な思考方法を日々の授業の中で児童生徒が実践する", "P190"]}, "k_seikatsu": {"grades": [["1・2年", "目標の「具体的な活動や体験」が「身体性を伴う体験と多様な表現活動」に改まる", "P207", "ほうこう"], ["1年", "スタートカリキュラムの時期は、学校や児童の実態に応じて柔軟に決めてよいと明確化", "P210", "ほうこう"], ["1・2年", "合科的・関連的な指導（教科をまたいで組み合わせる指導）を入学当初だけでなく、1年間を見通して計画するよう促す", "P210", "ほうこう"], ["1・2年", "解説に、複数の内容を組み合わせた単元の構成例が示される", "P63", "ほうこう"], ["1・2年", "1・2年の両方でしている内容は、どちらかの学年に重点を置いてよいと示す", "P63", "ほうこう"], ["1・2年", "例：1年で植物の栽培だけ、2年で動物の飼育だけ、という実施も可能", "P63", "れい"], ["1・2年", "学校での飼育が基本。借りて飼う・近くの施設で続けてふれあうのも同等の扱いと明確化", "P212", "ほうこう"], ["1・2年", "ICTは直接体験の代わりではなく、体験・認識・表現の質を高める補助と位置付ける", "P213", "ほうこう"]], "scene": {"t": "2年「生きものとなかよし」", "before": ["生きものを見て観察カードを書いて終わる", "栽培も飼育も1年・2年の両方で行う", "観察カードを書いて終わり、前と比べる場面がない"], "after": ["見る・聞く・触れる・嗅ぐで、生きものと何度も関わる", "気付きを言葉や絵・動作で表し、友達と伝え合う", "撮った写真や動画で前と比べ、変化や成長を言葉にする", "学校で飼えないときは、近くの施設で続けてふれあう"], "base": "P206・P212・P213・P63"}, "hyoka": [["内容は資質・能力を一文で示したまま、評価は他教科と同じく観点別評価を行う", "P214"], ["「学びに向かう力」は個人内評価（その子の伸びを見る評価）。「見取る姿」の継続的な発揮が見られたら「思考・判断・表現」に「○」を付す", "P214"], ["単元ごとは形成的評価（途中で見て直させる評価）が中心。学期末・年度末などに総括的な評価を行うよう促す", "P214"]], "kyokasho": [], "ima": [["体験の時間と場を十分にとり、試す・比べる・工夫する活動を位置付ける", "P212"], ["体験と表現（言葉・絵・動作）を行き来させて、気付きの質を高める", "P212"], ["外部の人や施設とは単発にせず、同じ相手と再訪・再交流する計画にする", "P213"]], "quote": ["現行の「具体的な活動や体験」を「身体性を伴う体験と多様な表現活動」と改める", "P207"]}, "k_ongaku": {"grades": [["音楽 全学年", "「歌唱」と「器楽」を「歌唱・器楽」の区分にまとめ、内容をまとめて示す", "P223", "ほうこう"], ["音楽 全学年", "思いや意図をもち、技能を生かして工夫して表すまでを「思考・判断・表現」として一体で示す", "P218", "ほうこう"], ["音楽 全学年", "知識と技能の関係をはっきりさせ、統合して一文で示す", "P220", "ほうこう"], ["音楽 3〜6年", "ハ長調・イ短調など具体性の高い記述を「内容の取扱い」へ移すことを検討", "P220", "けんとう"], ["図工 全学年", "発想や構想をし、工夫して表すまでのつながりを「思考・判断・表現」として示す", "P218", "ほうこう"], ["図工 全学年", "内容を「自分と材料や場所」「自分と表したいこと」などで区分して整理", "P219", "れい"], ["図工 全学年", "「共同してつくりだす活動」を目的とせず、一人一人の豊かな発想につなげる方向で示す", "P223", "ほうこう"], ["図工 全学年", "作品から特徴を見付けたり情報を読み取ったりする「鑑賞の技能」を示す", "P220", "ほうこう"]], "scene": {"t": "音楽 4年「一つの曲を歌と楽器で」", "before": ["歌唱の時間と器楽の時間に分けて同じ曲を扱う", "「こう表したい」を言葉で書いて終わり、技能と結び付かない", "できあがった演奏だけで評価する"], "after": ["一つの曲を、歌でも楽器でも合唱奏でも扱う", "「こう表したい」をもち、身体の使い方を試しながら工夫する", "演奏を記録し、聴き比べて試行錯誤する", "工夫している途中の姿を見取り、次の工夫につなげる"], "base": "P216・P219・P223・P225"}, "hyoka": [["題材ごとに全観点を記録に残す前提に立たず、複数の題材や区分でまとめて総括的評価（まとめの評価）を行うことも可能", "P225"], ["「思考・判断・表現」は、思いや意図をもって演奏したり工夫して作品に表したりする過程の姿で捉える", "P225"], ["他者との比較ではなく、一人一人のよさや成長を肯定的に評価することを重視", "P225"]], "kyokasho": [["教科書の教材から、教師が選んだり参考にしたりしやすい読み取りやすい構成が期待される", "P223"], ["音楽（小学校の例）：一つの教材を歌唱又は器楽、さらには合唱奏でも扱える構成", "P223"], ["図工：造形的な特徴などを手掛かりに鑑賞し、表現と鑑賞を行き来しやすい構成の工夫", "P223"]], "ima": [["完成した作品や演奏だけでなく、発想や構想・工夫している過程を見取る", "P216"], ["表現する過程を生成AIに任せず、端末は鑑賞の比較や試行錯誤の記録に使う", "P225"], ["一つの教材を歌唱と器楽の両方で扱い、ねらいを絞った題材を組む", "P223"]], "quote": ["唯一の答えに導くのではなく、児童生徒一人一人のありようが尊重されるようにする", "P217"]}, "k_katei": {"grades": [["5・6年", "「調理の基礎」の細かく分かれた項目（分量・手順、洗い方・切り方など）を一つにまとめる", "P230", "れい"], ["5・6年", "布を用いた製作は、なみ縫いなど技能の習得中心から「なぜその縫い方か」と目的重視へ", "P230", "れい"], ["5・6年", "「自分の成長と家族・家庭生活」と「家族や地域の人々との関わり」を一つに統合", "P230", "れい"], ["5・6年", "「快適な住まい方」の「住まいの主な働き」は高等学校へ移す", "P231", "れい"], ["5・6年", "領域を5つに再編し、生活を構成する領域は「食」「衣」「住」の順に並べる", "P234", "ほうこう"], ["5・6年", "キャッシュレス化への対応など、消費者教育・金融経済教育を発達段階をふまえて扱う", "P235", "ほうこう"], ["5・6年", "1人1台端末を、問題解決的な学習に必要な学習基盤と位置付ける", "P237", "ほうこう"]], "scene": {"t": "6年「生活を豊かにするための布を用いた製作」", "before": ["なみ縫いなど縫い方の練習が学習の中心", "教師が決めた課題で作り始める", "製作そのものが目的になる"], "after": ["生活の中から困りごとを見付け、作る物の目的を決める", "「なぜその縫い方を使うのか」を考えて縫い方を選ぶ", "製作の様子を動画や画像で記録し、前後を比べる", "使ってみて「さらによくしたい」工夫を考える"], "base": "P227・P230・P233・P234・P237"}, "hyoka": [["「学びに向かう力の３要素」（初発の思考や行動・好奇心、学びの主体的な調整のプロセス、対話や協働）を、思考・判断・表現の過程で個人内評価（その子の伸びを見る評価）として一体的に見取る", "P237"], ["「見取る姿」に示す行動の「継続的な発揮」が見られたら「思考・判断・表現」に「○」を付け足しする（見取る姿の具体は今後検討）", "P237"]], "kyokasho": [["解説で「必ず扱う・選択的に扱う」など扱いの程度を明示し、教科書の精選にもつなげる", "P61"]], "ima": [["課題を教師が決めるのでなく、子供が生活の中から問題を見いだして課題を設定する", "P227"], ["縫い方を教える前に「なぜその縫い方を用いるのか」を考えさせる", "P230"], ["調理や製作の様子を撮影し、実践の前後を比べて振り返る", "P237"]], "quote": ["なみ縫いなど個別の技能の習得が学習の中心となる傾向を改める", "P230"]}, "k_taiiku": {"grades": [["1〜4年", "「各種の運動の基礎を培う時期」として、「遊び」の要素を取り入れた学習に再整理", "P274", "ほうこう"], ["1〜4年", "具体的な運動のやり方を示すのをやめ、身に付けたい「動き」を軸に示す", "P276", "ほうこう"], ["5・6年", "ルール等を簡易にした「運動」を通した学びが基本。技能の水準を下げる趣旨ではない", "P274", "ほうこう"], ["5・6年", "運動や種目の示し方を柔軟にする方向で検討", "P276", "けんとう"], ["全学年", "運動は2年間のまとまりで計画的に学ぶのが基本。毎年すべてこなす状況を解消", "P276", "ほうこう"], ["全学年", "公正・協力・責任などの態度を「運動との関わり方」として「知識・技能」中心に再整理", "P273", "ほうこう"], ["小学校", "幅跳び・高跳びを「跳の運動」にまとめ、「短い助走から踏み切って跳ぶ」動きを示す", "P62", "れい"], ["小学校", "水泳は「続けて長く浮く」を必ず学び、2つの泳ぎはどちらかだけの指導も可能", "P62", "れい"]], "scene": {"t": "3年「幅跳び・高跳び」", "before": ["幅跳びと高跳びを両方、毎年同じ時期にこなす", "決められたやり方をそろって練習する", "跳んだ記録や技能の高さで評価が決まりがち"], "after": ["「短い助走から踏み切って跳ぶ」動きをねらいにする", "遊びの要素を取り入れ、夢中になって跳び方を試す", "皆で楽しめるルールや場を工夫する", "跳ぶ様子を撮って見比べ、動きを確かめる"], "base": "P62・P274・P276・P277・P278"}, "hyoka": [["技能の優劣だけでなく、課題を見付けて解決に取り組む中の知識・技能、思考・判断・表現、学びに向かう力をバランスよく評価", "P278"], ["「運動との関わり方」は態度主義的な評価にならないよう、指導と評価のイメージを更に検討", "P278"], ["保健は知識の暗記でなく、「概念」と「それに関わる原則」に照らした評価を充実", "P278"]], "kyokasho": [["教科書等で繰り返し丁寧に示されている内容（例：健康には運動・食事・休養及び睡眠が関係）は、適切な取扱いとなるよう改善を促す", "P276"]], "ima": [["今の決まりで毎年扱う運動（体つくり運動など）は毎年扱ったうえで、時期や重点を2年間で見直す", "P276"], ["低・中学年で「遊び」の要素を取り入れ、夢中で試行錯誤しながら体を動かす機会を確保する", "P274"], ["皆で楽しめるルールを工夫する活動を取り入れる", "P277"]], "quote": ["小４までの段階は、具体的な運動のやり方等を示すことを改め", "P276"]}, "k_gaikokugo": {"grades": [["3・4年→5・6年", "外国語活動（音声で慣れ親しむ）から外国語科（読む・書く）へ円滑につなぐ指導を具体的に示す", "P285", "ほうこう"], ["5・6年", "日本語と英語の語順の違いなど（文構造）への気付きを促す", "P285", "れい"], ["全学年", "話題・活動・指導事項を段階的に高め、学年段階の目安とともに示す", "P285", "ほうこう"], ["全学年", "学年ごとの目標の一律の作成義務をなくし、目標は三つの柱で示す", "P284", "ほうこう"], ["5・6年", "「社会的な話題」につながる内容は、日常的な「身近な事柄」等を扱う", "P62", "れい"], ["全学年", "国が基盤語彙リスト（基本の単語の一覧）を作り、教科書でその語を使うことを推奨する", "P287", "ほうこう"], ["全学年", "発達の段階に応じたAIの適切な活用を学習指導要領等に書く", "P286", "ほうこう"], ["全学年", "「練習」の語は使わず「コミュニケーション活動」と「それを支える活動」で示す", "P288", "ほうこう"]], "scene": {"t": "6年「自分の住む町を紹介しよう」（例）", "before": ["教科書の表現を順に覚えて言う", "自分のことや日本のことを伝えて終わる", "家庭学習の英作文をAI翻訳で済ませる子も"], "after": ["住んでいる地域のことを、自分の意見も入れて伝え合う", "日本語と英語の語順の違いに気付く場面を入れる", "先生がAIで興味に合う例文を出して示し、子どもがうのみにせず吟味する", "最後は人と人とのやり取りで伝え合う"], "base": "P285・P286"}, "hyoka": [["目標の要素を「内容」に移し、「内容」を基に評価規準を作れるので観点別評価がしやすくなる", "P284"], ["国が評価規準例を示す際の「内容のまとまり」を5つの領域とする方向で検討", "P289"]], "kyokasho": [["国の基盤語彙リストの語を教科書で使うよう推奨。新出語彙リストは電子データで提供されるべき", "P287"], ["小・中の教科書は難易度が過度に高まらないようにしつつ、多様な話題を扱えるよう配慮", "P287"], ["国が動画・資料を作る。小学校向けは学級担任・専科教員それぞれのニーズに十分配慮", "P289"]], "ima": [["自分のことや自分の意見、住んでいる地域のことを伝え合う機会を増やす", "P282"], ["AIの例文はうのみにさせず吟味させる。AI翻訳を出せば済む家庭学習の出し方をしない", "P286"], ["日本語と英語の語順の違いに気付かせる場面を授業に入れる", "P285"]], "quote": ["人間同士のコミュニケーションを図る資質・能力が最終的な目標であり、AIを活用した会話練習等はそのための手段である", "P286"]}, "k_doutoku": {"grades": [["3〜6年が中心（1・2年は慎重に）", "1つの教材を複数時間（翌週など）で扱い「じっくりと学ぶ」道徳を進める", "P313", "ほうこう"], ["5・6年", "教科書の「深める教材」は8が目安。読み物教材と合わせて35教材", "P316", "ほうこう"], ["3・4年", "教科書の「深める教材」は4が目安。読み物教材と合わせて35教材", "P316", "ほうこう"], ["1・2年", "「深める教材」は0が目安。複数時間の運用には慎重であるべきとの意見も", "P316", "ほうこう"], ["全学年", "問題解決的な学習の「問題」を「価値の実現」「価値の対立」をめぐる葛藤の2つで例示", "P315", "ほうこう"], ["全学年", "学年の内容項目を全て取り上げる今の扱いは維持する", "P313", "ほうこう"], ["1・2年", "「わがままをしない」は子供の主体性を抑える趣旨ではないと解説で明確化", "P311", "ほうこう"], ["全学年", "教師が交代で学年・学級を回る「チームで行う道徳授業」が可能と明確化", "P319", "ほうこう"]], "scene": {"t": "5年「友情、信頼」と「公正、公平、社会正義」の葛藤（2時間扱いの例）", "before": ["1時間で読み物教材を1つ扱う", "登場人物の心情の整理で時間がかかる", "1コマでは教材を読むだけで時間が終わり、議論まで届かない"], "after": ["1時間目：教材で友情と公正がぶつかる場面を考え、議論する", "翌週の2時間目：「深める教材」で自分の問題として考える", "役割演技などで、どう行動するかを体験的に考える", "デジタルワークシートで考えの変化を見比べて振り返る"], "base": "P313〜P317・P320"}, "hyoka": [["数値でなく記述式、大くくりのまとまり、個人内評価（その子の伸びを見る評価）という今の評価の考え方を維持", "P312"], ["「深い学び」の2つの視点「多面化・多角化」「自我関与」のイメージを示す", "P312"]], "kyokasho": [["読み物教材を精選し「深める教材」を入れる。目安は高学年8・中学年4・低学年0", "P316"], ["教材間のつながりを重視し、多様な「深める教材」の開発を促す", "P316"], ["AIの道徳的課題を教材で扱うことが考えられると解説で示す", "P318"]], "ima": [["年間で内容項目をすべて扱えるか確かめたうえで、1〜2教材から、翌週に続きを考える時間をとってみる", "P313"], ["先生がAIで異なる立場の意見を出して示すなら、自分で考えた後に補助的に使い、答えを正解扱いしない", "P320"], ["端末で意見を見える化するとき、言いたくないことまで言わされない配慮をする", "P320"]], "quote": ["１教材を複数コマで取り扱うことで、「じっくりと学ぶ」道徳科の学びを一層推進していくべきである", "P313"]}, "k_tokkatsu": {"grades": [["全学年", "評価は目標準拠をやめ個人内評価（その子の伸びを見る評価）に。成長が特に顕著なとき「○」", "P365", "ほうこう"], ["全学年", "学級活動(1)をア学級内の課題・イ学級内の組織や役割・ウ学級を越えた課題に整理", "P358", "ほうこう"], ["全学年", "学級活動(2)で自殺予防等を扱うことを「内容の取扱い」で明示", "P354", "ほうこう"], ["全学年", "児童会活動の内容に、学校運営への意見表明に関わる記載を設ける", "P359", "ほうこう"], ["4〜6年", "クラブ活動の学年の縛り（主に4年以上）や活動をより柔軟に設定できるように", "P360", "ほうこう"], ["全学年", "「文化的行事」を「文化・学習発表的行事」にし「好きや得意」の発表の場に", "P361", "ほうこう"], ["全学年", "キャリア・パスポートの例示資料を廃止。記録は個人管理が基本で、学校が引き継ぐことは求めない", "P363", "ほうこう"], ["全学年", "合意形成の流れ「課題の設定→発散→収束→実践・振り返り」を解説等で示す", "P364", "ほうこう"]], "scene": {"t": "6年 学級活動(1)「学級のきまりを見直そう」（例）", "before": ["先生が決めたきまりを確かめる", "時間内に多数決で決めて終わる", "評価のために毎時間の記録を集める"], "after": ["課題の設定：学級の困りごとから議題を出す", "発散：デジタル付箋で少数意見も見える化する", "収束：対立や葛藤と向き合い、納得解をつくる", "実践・振り返り：決めたことを試し、見直す"], "base": "P349・P364・P366"}, "hyoka": [["三つの柱に分けた目標準拠評価はせず、「学びに向かう力」を一体的に個人内評価", "P365"], ["総括は成長が特に顕著なときに「○」を付ける形。過度な評価材料集めを抑える", "P63"], ["形成的評価（適時の声掛け）と、子供の自己評価・相互評価を一層重視", "P365"]], "kyokasho": [["教科書はない。キャリア・パスポートの国の例示資料を廃止し、簡素な取り組み例は指導資料などで示すことを検討", "P363"], ["合意形成・意思決定のプロセスと参考になる知見を解説等で示す", "P364"], ["特定の事例が「正解」と誤解されないよう、多様な取組事例を発信", "P368"]], "ima": [["学級会で多数決に急がず、少数意見も出し合って納得解をつくる（今の指導要領でも実施可能）", "P368"], ["フォームやデジタル付箋で、普段は見えにくい意見や少数意見を見える化する", "P366"], ["きまりなど学校生活の課題について、子供が提案し先生と話し合う場をつくる", "P359"]], "quote": ["安易な多数決や予定調和に流されることなく、「対話と合意」を通じて納得解や暫定解を形成し", "P349"]}};
@@ -1501,7 +1845,7 @@ function visChosei(){
 
 // 7) いつから（年表）
 function visSchedule(){
-  const Y=[['令和8年度','今年度','年度末に改訂（告示）','P92・37','#5b6b82'],['令和9年度','','先に試す学校（サキドリ研究校）を大きく増やす','P37','#7a5a12'],['令和10年度','','先行実施（時数の組み替え・情報の領域など）。年度末までに「◯」の見取る姿が示される','P37・67','#2d6fb8'],['令和11年度','','',''],['令和12年度','','小学校で全面実施（中学校は令和13年度）','P37','#c2452d']];
+  const Y=[['令和8年度','今年度','年度末に改訂（告示）','P92・37','#0b0b0c'],['令和9年度','','先に試す学校（サキドリ研究校）を大きく増やす','P37','#0b0b0c'],['令和10年度','','先行実施（時数の組み替え・情報の領域など）。年度末までに「◯」の見取る姿が示される','P37・67','#1858d6'],['令和11年度','','',''],['令和12年度','','小学校で全面実施（中学校は令和13年度）','P37','#d7192d']];
   return `<div class="vis sc"><div class="vh"><span class="vt">年表のイメージ ― いまの1年生が5年生になる年に全面実施</span><button class="btn w sm" data-replay="sc">もう一度</button></div>
   <div class="scl">${Y.map(([y,n,t,p,c],i)=>`<div class="sy" style="--c:${c||'#bbb'};--d:${i*.45}s"><div class="sdot"></div><b>${y}</b>${n?`<em>${n}</em>`:''}<span>${t}${p?`<span class="pg">${p}</span>`:''}</span><small>いまの1年生→${i+1}年生</small></div>`).join('')}</div>
   <p class="vnote">「今年度採用の先生は5年目に全面実施」。中学校は令和13年度。</p></div>`;
@@ -1539,7 +1883,7 @@ function visJisu(){
   const rows=SUBJ.map((s,i)=>[s,o[i],n[i]]).filter(r=>r[1]||r[2]);
   return `<div class="vis js"><div class="vh"><span class="vt">5年の時数のイメージ ― 少しずつ減らして「情報」をつくる</span><button class="btn w sm" data-replay="js">もう一度</button></div>
   <div class="jsb">${rows.map(([s,a,b],i)=>{const d=b-a;return `<div class="jr"><span class="jn">${s==='総合（探究の領域）'?'総合（いま：総合的な学習の時間）':s}</span><div class="jt"><i class="jo" style="width:${a/mx*100}%"></i><i class="jw ${d>0?'up':''}" style="width:${b/mx*100}%;--d:${i*.06}s"></i></div><span class="jv">${a}→<b>${b}</b>${d?`<em class="${d>0?'up':'dn'}">${d>0?'＋':'−'}${Math.abs(d)}</em>`:''}</span></div>`}).join('')}</div>
-  <div class="mtleg"><span><i style="background:#ddd6c6;border-radius:3px"></i> いま</span><span><i style="background:#9bb4d3;border-radius:3px"></i> これから</span><span><i style="background:#3f9a6b;border-radius:3px"></i> 新しくできる</span></div>
+  <div class="mtleg"><span><i style="background:#dedede;border-radius:3px"></i> いま</span><span><i style="background:#9bb4d3;border-radius:3px"></i> これから</span><span><i style="background:#0a8a52;border-radius:3px"></i> 新しくできる</span></div>
   <p class="vnote">数字は答申（案）の表から<span class="pg">P80〜82</span>。1年間の合計は変わらない。くわしくは「わたしの場合」で学年を選べます。</p></div>`;
 }
 // 11) 支援の1階・2階
@@ -1587,7 +1931,7 @@ function bindOne(v){
 const RP=k=>`<button class="btn w sm" data-replay="${k}">もう一度</button>`;
 function vHead(t,k){return `<div class="vh"><span class="vt">${t}</span>${RP(k)}</div>`}
 function visKokugo(){
-  const c=[['読む','論説を読む','#2d6fb8'],['書く','意見文を書く','#1f7a4d'],['話す・聞く','提案のスピーチをする','#c2452d']];
+  const c=[['読む','論説を読む','#1858d6'],['書く','意見文を書く','#0a8a52'],['話す・聞く','提案のスピーチをする','#d7192d']];
   return `<div class="vis vk">${vHead('教科書と授業のイメージ ― 読む・書く・話すを、同じ「働き」でつなぐ','vk')}
   <div class="hub"><div class="hc"><small>話や文章の機能</small><b>主張の構築と吟味</b></div>
    ${c.map(([a,b,col],i)=>`<div class="hs h${i}" style="--c:${col}"><em>${a}</em><b>${b}</b></div>`).join('')}
@@ -1604,7 +1948,7 @@ function visSansu(){
    <div class="ha"><div class="hasq"><span>100m</span><i></i></div><p><b>1ha</b>＝100m×100m の面積<br>複雑な計算練習より、意味の理解を中心に</p></div></div>
   <ul class="vpts"><li>4年の「億・兆」の単位を知る学習を、3年の「万」の学習へまとめる例。<b>検討中</b>（諸外国のカリキュラムなども勘案して検討）<span class="pg">P60</span></li><li>アール・ヘクタールは複雑な計算練習より<b>概念の理解</b>（1haは100m×100mの面積など）を中心に<span class="pg">P60</span></li><li>つまずきの多い割合・比・分数は、内容や並びの改善を検討<span class="pg">P175</span></li></ul>${VNOTE}</div>`}
 function visRika(){
-  const q=[['物理','#2d6fb8'],['化学','#c2452d'],['生物','#1f7a4d'],['地学','#7a5a12']];
+  const q=[['物理','#1858d6'],['化学','#d7192d'],['生物','#0a8a52'],['地学','#0b0b0c']];
   return `<div class="vis vr">${vHead('授業のイメージ ― 4分野で整理し、日常生活でつなぐ','vr')}
   <div class="vrg">${q.map(([n,c],i)=>`<div class="vrq q${i}" style="--c:${c}">${n}</div>`).join('')}<div class="vrc"><b>理科と日常生活</b><small>分野をまたぐ課題（エネルギー・環境など）</small></div></div>
   <ul class="vpts"><li>内容を物理・化学・生物・地学の<b>4分野</b>で整理<span class="pg">P187</span></li><li>小学校に、分野をまたぐ「理科と日常生活」を新しく設けるのが適当とした<span class="pg">P191</span></li><li>検討中の例：「種子の中の養分」と「植物の発芽」を1つにまとめる。時間のかかる雲や太陽の動きの観察は、ICTを併せて使い効率化<span class="pg">P60</span></li></ul>${VNOTE}</div>`}
@@ -1656,8 +2000,9 @@ Object.assign(VIS,{k_kokugo:[visKokugo],k_shakai:[visShakai],k_sansu:[visSansu],
 const POS={schedule:[110,80,'いつから'],ima:[330,80,'今日から'],sogo:[620,80,'総合的な探究'],ai:[870,80,'AI・端末'],hyoka:[220,250,'評価'],tangen:[480,250,'単元づくり'],joho:[760,250,'情報の領域'],maru:[90,420,'◯の付け方'],hyokasyorui:[330,420,'評価の書類'],seisen:[560,420,'内容を減らす'],jisu:[800,420,'授業時数'],shien:[110,590,'一人一人に'],hataraki:[360,590,'働き方'],koma:[620,590,'週のコマ数'],chosei:[870,590,'時数の組み替え']};
 for(const id in POS){T[id].x=POS[id][0];T[id].y=POS[id][1];T[id].sh=POS[id][2];}
 const ALL=Object.assign({},T,K);
-const KCOL='#4b5361';
-const col=id=>T[id]?T[id].c:KCOL;
+const KCOL='#0b0b0c';
+const KC={k_kokugo:'#d7192d',k_shakai:'#1858d6',k_sansu:'#0a8a52',k_rika:'#6b3fd4',k_seikatsu:'#e05a00',k_ongaku:'#c2187a',k_katei:'#5a4bd1',k_taiiku:'#0b7f8a',k_gaikokugo:'#0b0b0c',k_doutoku:'#8b1e4f',k_tokkatsu:'#b54a00'};
+const col=id=>T[id]?T[id].c:(KC[id]||KCOL);
 const ttl=id=>ALL[id]?ALL[id].title:id;
 const app=document.getElementById('app');
 const VKEY='shidoyoryo_map_visited_v1';
@@ -1711,7 +2056,7 @@ function viewHome(){
     svg+=`<g class="node" tabindex="0" data-go="${id}" data-id="${id}" role="link" aria-label="${esc(t.title)}"><circle class="c" cx="${t.x}" cy="${t.y}" r="44" fill="${t.c}"/><text class="g" x="${t.x}" y="${t.y}">${t.g}</text><text class="l" x="${t.x}" y="${t.y+66}">${esc(t.sh)}</text>${visited.has(id)?`<circle class="done" cx="${t.x+34}" cy="${t.y-34}" r="11"/>`:''}</g>`}
   svg+='</svg>';
   let st='';
-  for(const id in K){const k=K[id];st+=`<button class="st${visited.has(id)?' v':''}" data-go="${id}"><span class="ic" style="background:${KCOL}">${k.g}</span><span class="tx">${k.title}<small>${k.tag}</small></span></button>`}
+  for(const id in K){const k=K[id];st+=`<button class="st${visited.has(id)?' v':''}" data-go="${id}"><span class="ic" style="background:${col(id)}">${k.g}</span><span class="tx">${k.title}<small>${k.tag}</small></span></button>`}
   app.innerHTML=`<div class="view">
   <h1 class="toph">次の学習指導要領で、授業はこう変わる</h1>
   <section class="key"><h2 class="kh"><span>まずはここだけ</span>いちばん押さえておきたい5つ</h2>
@@ -1724,7 +2069,7 @@ function viewHome(){
   <p class="maphint">丸を押すとその話が開きます。パソコンでは、マウスを重ねるとつながっている線が太くなります。</p>
   <h2>話の一覧</h2>
   <div class="stations">${Object.keys(T).map(id=>`<button class="st${visited.has(id)?' v':''}" data-go="${id}"><span class="ic" style="background:${T[id].c}">${T[id].g}</span><span class="tx">${T[id].title}</span></button>`).join('')}</div>
-  <h2>教科の駅 ― 教科ごとの「これまで → これから」</h2>
+  <h2>教科 ― 教科ごとの「これまで → これから」</h2>
   <p class="sub"><button class="btn" data-go="subj">教科ごとの変化を一覧で見比べる</button></p>
   <div class="stations">${st}</div></div>`;
   app.querySelectorAll('.node').forEach(n=>{
@@ -1748,7 +2093,7 @@ function sceneHTML(ex){
 function linksHTML(ls){
   return `<div class="links"><h2>この話とつながる話</h2><div class="lk">`+ls.map(([to,w])=>{
     if(to==='me')return `<button data-go="me"><span class="ic" style="background:var(--blue)">私</span><span><span class="w">${w}</span><span class="t">わたしの場合</span></span></button>`;
-    return `<button data-go="${to}"><span class="ic" style="background:${col(to)}">${ALL[to].g}</span><span><span class="w">${w}</span><span class="t">${ttl(to)}</span></span></button>`}).join('')+'</div></div>';
+    return `<button data-go="${to}"><span class="ic" style="background:${col(to)}">${ALL[to].g}</span><span>${w&&w!==ttl(to)?`<span class="w">${w}</span>`:'<span class="w"></span>'}<span class="t">${ttl(to)}</span></span></button>`}).join('')+'</div></div>';
 }
 function backlinks(id){
   const r=[];for(const k in ALL){if(k===id)continue;for(const [to] of ALL[k].links||[]){if(to===id&&!(ALL[id].links||[]).some(l=>l[0]===k))r.push([k,'ここからもつながっている'])}}
@@ -1769,8 +2114,8 @@ function viewTopic(id){
   if(isK)extra.push(`<button class="btn g" data-meg="${t.grades.includes(meG)?meG:t.grades[0]}">学年ごとの時数を見る</button>`);
   const more=backlinks(id).slice(0,4);
   app.innerHTML=`<div class="view">
-   <div class="crumb"><a data-go="home">1面</a> ／ ${isK?'教科の駅 ／ ':''}${esc(t.title)}</div>
-   <header class="ahd" style="--c:${c}"><div class="vtag">${isK?'教科面':'特集'}</div>${t.tag?`<div class="akick"><span class="kb">${isK?'時数':'ここが要点'}</span><span>${t.tag}</span></div>`:''}<h1>${t.title}</h1><div class="lead">${t.one}</div><span class="stamp${visited.has(id)?'':' new'}">開いた</span></header>
+   <div class="crumb"><a data-go="home">トップ</a> ／ ${isK?'教科 ／ ':''}${esc(t.title)}</div>
+   <header class="ahd" style="--c:${c}"><div class="vtag">${isK?'教科面':'特集'}</div>${t.tag?`<div class="akick"><span class="kb">${isK?'時数':'ここが要点'}</span><span>${t.tag}</span></div>`:''}<h1>${t.title}</h1><div class="lead">${t.one}</div><span class="stamp${visited.has(id)?'':' new'}">開いた</span><div class="ahero" aria-hidden="true"><i>${t.g||(isK?t.title.slice(0,1):'')}</i><small>${isK?'教科':'特集'}</small></div></header>
    ${storyHTML(id)}
    ${visHTML(id)}
    ${detailHTML(id)}
@@ -1792,7 +2137,7 @@ function viewTopic(id){
 }
 
 // ===== 教科の「具体的にはこうなる」 =====
-const CERT={'ほうこう':['示された方向','#1f7a4d'],'れい':['例','#b08a2e'],'けんとう':['検討中','#7d8590']};
+const CERT={'ほうこう':['示された方向','#0a8a52'],'れい':['例','#0b0b0c'],'けんとう':['検討中','#7d8590']};
 let dtG={};
 function detailHTML(id){
   const D=(typeof DETAIL!=='undefined')&&DETAIL[id];if(!D)return'';
@@ -1826,15 +2171,15 @@ function detailBind(root){
 let sjG=0;
 function viewSubj(){
   const ids=Object.keys(SUBJ_PTS).filter(id=>!sjG||K[id].grades.includes(sjG));
-  app.innerHTML=`<div class="view"><div class="crumb"><a data-go="home">1面</a> ／ 教科ごとの変化</div>
+  app.innerHTML=`<div class="view"><div class="crumb"><a data-go="home">トップ</a> ／ 教科ごとの変化</div>
   <h1>教科ごとに、ここが変わる</h1>
   <p class="sub">各教科の「いちばん大きな変化」と「これまで → これから」を3つずつ。カードを押すと、その教科の答申の流れと絵が開きます。</p>
   <h2>どの教科にも共通すること</h2>
   <div class="sjc">${SUBJ_COMMON.map(([l,t,p,go],i)=>`<button class="sjcc" data-go="${go}" style="--d:${i*.08}s"><span class="sjl">${l}</span><span>${t}<span class="pg">${p}</span></span></button>`).join('')}</div>
   <h2>教科ごと</h2>
   <div class="sjg"><span>学年でしぼる：</span>${[0,1,2,3,4,5,6].map(g=>`<button class="${g===sjG?'on':''}" data-sjg="${g}">${g?g+'年':'全部'}</button>`).join('')}</div>
-  <div class="sjw">${ids.map((id,i)=>{const k=K[id];const [hd,ps]=SUBJ_PTS[id];return `<div class="sjk" style="--c:${KCOL};--d:${i*.06}s">
-   <div class="sjh"><span class="ic" style="background:${KCOL}">${k.g}</span><div><b>${k.title}</b><small>${k.tag}</small></div></div>
+  <div class="sjw">${ids.map((id,i)=>{const k=K[id];const [hd,ps]=SUBJ_PTS[id];return `<div class="sjk" style="--c:${col(id)};--d:${i*.06}s">
+   <div class="sjh"><span class="ic" style="background:${col(id)}">${k.g}</span><div><b>${k.title}</b><small>${k.tag}</small></div></div>
    <p class="sjhd">${hd}</p>
    <ol class="sjp">${ps.map(([b,n,p])=>`<li><span class="sjb">${b}</span><span class="sja">→</span><span class="sjn">${n}<span class="pg">${p}</span></span></li>`).join('')}</ol>
    <button class="btn sm" data-go="${id}">${k.title}の流れと絵を見る</button></div>`}).join('')}</div>
@@ -1855,7 +2200,7 @@ function viewMe(){
   const card=id=>`<button class="st${visited.has(id)?' v':''}" data-go="${id}"><span class="ic" style="background:${col(id)}">${ALL[id].g}</span><span class="tx">${ALL[id].title}</span></button>`;
   const note={1:'1・2年は時数が1コマも変わらない。情報の領域もない。文字入力・撮影・録音・IDとパスワードの管理などは各教科の中で。<span class="pg">P255</span>',2:'1・2年は時数が1コマも変わらない。生活科は1年で栽培だけ・2年で飼育だけもできるようになる。<span class="pg">P211</span>',3:'情報の領域が30コマ。国語は−9。億・兆は3年の「万」の学習にまとまる。社会の生産と販売はどちらかに重点。',4:'情報の領域が30コマ。小数で分数との関係（0.2と5分の1）に触れる。社会の特色ある地域は整理される。',5:'情報の領域が35コマ。算数5年は過密なので、他学年への振り分けも含めて減らす方向。',6:'情報の領域が35コマ。歴史は通史として網羅しない。節目の探究（卒業研究など）を置くのが望ましい。<span class="pg">P329</span>'}[meG];
   app.innerHTML=`<div class="view">
-   <div class="crumb"><a data-go="home">1面</a> ／ わたしの場合</div>
+   <div class="crumb"><a data-go="home">トップ</a> ／ わたしの場合</div>
    <h1>わたしの学年では、どう変わる？</h1>
    <p class="sub">学年を選ぶと、その学年の授業時数の変化と、読んでおきたい話が出ます。表の行を押すと、その教科の画面へ。</p>
    <div class="pick">${[1,2,3,4,5,6].map(g=>`<button data-g="${g}" class="${g===meG?'on':''}">${g}年</button>`).join('')}</div>
@@ -1884,7 +2229,7 @@ function viewWeek(){
     if(s!=='—'&&s!=='研修')cnt++;
     g+=`<button class="${cls}${changed?' chg':''}" data-cell="${s}" data-pos="${i}-${j}">${s==='—'?'下校':s==='研修'?'先生の研修<br>（子供は下校）':s}</button>`})});
   app.innerHTML=`<div class="view">
-   <div class="crumb"><a data-go="home">1面</a> ／ 1週間で見る</div>
+   <div class="crumb"><a data-go="home">トップ</a> ／ 1週間で見る</div>
    <h1>5年担任の1週間で見ると</h1>
    <p class="sub">いまの週29コマと、めざす「27コマ＋研修1コマ」を切りかえて見てください。<b>週の形を見るための例</b>で、教科ごとの時数は標準に合わせていません（1年間の時数は「わたしの場合」で）。</p>
    <div class="sw"><button class="o ${wkMode==='o'?'on':''}" data-w="o">いま（週29）</button><button class="n ${wkMode==='n'?'on':''}" data-w="n">これから（週27＋研修1）</button></div>
@@ -1928,22 +2273,22 @@ function openCell(name){
 let yMode='y';
 const YR={
  y:[ // 評定を学年末にまとめる学校
-  ['各単元のはじめ（4月〜）','単元を始める前に','#5b6b82',['単元の目標を決める。<b>それがそのまま評価規準</b>（つくるのは知識・技能と思考・判断・表現だけ）<span class="pg">P71</span>','力が付いたかを見る<b>評価課題</b>を先に考える。テストだけでなく、論述・レポート・発表・作品も<span class="pg">P65・73</span>']],
-  ['単元の途中','見て、声をかけて、直させる','#1f7a4d',['いちばん大事なのはここ。<b>目標と今の差</b>を見取り、その場で助言して学び直させる（形成的評価）<span class="pg">P72</span>','毎時間いくつもの観点で記録を残すことは<b>求めない方向</b><span class="pg">P65</span>','「◯」の姿は、記録集めではなく<b>ふだんの授業の中で</b>気づいておく<span class="pg">P68</span>']],
-  ['単元の終わり','記録に残すのは選んだ場面だけ','#2d6fb8',['総括的評価（記録に残す評価）は、単元を見通して<b>場面をしぼる</b><span class="pg">P65・72</span>','音楽・図工などは、いくつかの題材をまとめて評価してもよい<span class="pg">P225</span>']],
-  ['1・2学期末','評定は確定しない','#8a4fa8',['評定を学年末だけにする場合、<b>学期中は形成的評価が中心</b><span class="pg">P72</span>','<b>通知表の形は、答申には書かれていない</b>。学校・教育委員会で決めること']],
-  ['3月（学年末）','1年分をまとめる','#c2452d',['知識・技能、思考・判断・表現をA・B・Cで。<b>思考・判断・表現に「◯」</b>を付け足す子もいる<span class="pg">P68</span>','評定は<b>学年末に1回</b>まとめる（今の小学校は3〜6年が3段階、1・2年は評定なし）<span class="pg">P72</span>','子供のよさ・成長は<b>総合所見欄に文章で</b>（個人内評価）。ためておいた作品や振り返り（ポートフォリオ）が手がかりに<span class="pg">P65</span>']]
+  ['各単元のはじめ（4月〜）','単元を始める前に','#0b0b0c',['単元の目標を決める。<b>それがそのまま評価規準</b>（つくるのは知識・技能と思考・判断・表現だけ）<span class="pg">P71</span>','力が付いたかを見る<b>評価課題</b>を先に考える。テストだけでなく、論述・レポート・発表・作品も<span class="pg">P65・73</span>']],
+  ['単元の途中','見て、声をかけて、直させる','#0a8a52',['いちばん大事なのはここ。<b>目標と今の差</b>を見取り、その場で助言して学び直させる（形成的評価）<span class="pg">P72</span>','毎時間いくつもの観点で記録を残すことは<b>求めない方向</b><span class="pg">P65</span>','「◯」の姿は、記録集めではなく<b>ふだんの授業の中で</b>気づいておく<span class="pg">P68</span>']],
+  ['単元の終わり','記録に残すのは選んだ場面だけ','#1858d6',['総括的評価（記録に残す評価）は、単元を見通して<b>場面をしぼる</b><span class="pg">P65・72</span>','音楽・図工などは、いくつかの題材をまとめて評価してもよい<span class="pg">P225</span>']],
+  ['1・2学期末','評定は確定しない','#6b3fd4',['評定を学年末だけにする場合、<b>学期中は形成的評価が中心</b><span class="pg">P72</span>','<b>通知表の形は、答申には書かれていない</b>。学校・教育委員会で決めること']],
+  ['3月（学年末）','1年分をまとめる','#d7192d',['知識・技能、思考・判断・表現をA・B・Cで。<b>思考・判断・表現に「◯」</b>を付け足す子もいる<span class="pg">P68</span>','評定は<b>学年末に1回</b>まとめる（今の小学校は3〜6年が3段階、1・2年は評定なし）<span class="pg">P72</span>','子供のよさ・成長は<b>総合所見欄に文章で</b>（個人内評価）。ためておいた作品や振り返り（ポートフォリオ）が手がかりに<span class="pg">P65</span>']]
  ],
  t:[ // 今までどおり学期ごと
-  ['毎学期','単元ごとに記録','#5b6b82',['単元の目標と評価規準を<b>別々に</b>つくる','<b>毎時間</b>いくつもの観点で記録を残しがち<span class="pg">P65</span>']],
-  ['学期末','評定を確定','#8a4fa8',['学期ごとに評定を確定し、<b>あとから変えない</b>学校が多い<span class="pg">P64</span>','通知表づくりの負担が大きい。うまく学べなかった教科を<b>学び直す動機</b>が弱い<span class="pg">P64</span>']],
-  ['学年末','まとめる','#c2452d',['主体的に学習に取り組む態度も<b>ABC</b>で、評定に入る','「粘り強さ」がノートの提出回数など<b>形だけの評価</b>になりがち<span class="pg">P64</span>']]
+  ['毎学期','単元ごとに記録','#0b0b0c',['単元の目標と評価規準を<b>別々に</b>つくる','<b>毎時間</b>いくつもの観点で記録を残しがち<span class="pg">P65</span>']],
+  ['学期末','評定を確定','#6b3fd4',['学期ごとに評定を確定し、<b>あとから変えない</b>学校が多い<span class="pg">P64</span>','通知表づくりの負担が大きい。うまく学べなかった教科を<b>学び直す動機</b>が弱い<span class="pg">P64</span>']],
+  ['学年末','まとめる','#d7192d',['主体的に学習に取り組む態度も<b>ABC</b>で、評定に入る','「粘り強さ」がノートの提出回数など<b>形だけの評価</b>になりがち<span class="pg">P64</span>']]
  ]
 };
 function viewYear(){
   const Y=YR[yMode];
   app.innerHTML=`<div class="view">
-  <div class="crumb"><a data-go="home">1面</a> ／ 評価の1年間</div>
+  <div class="crumb"><a data-go="home">トップ</a> ／ 評価の1年間</div>
   <h1>評価の1年間 ― 先生は何をすればいい？</h1>
   <div class="yconc"><div class="yc"><b>1</b><span>毎時間の記録は<br>しなくてよい方向</span></div><div class="yc"><b>2</b><span>単元の途中は<br>見て・声をかけて・直させる</span></div><div class="yc"><b>3</b><span>評定は<br>学年末だけにもできる</span></div></div>
   <p class="when">「これから」は<b>令和12年度の全面実施から</b>（それまでは今の制度）。「◯」の見取る姿は令和10年度末までに国が示す<span class="pg">P67</span>。<b>今年度は、今の「主体的に学習に取り組む態度」の評価を続ける。</b></p>
@@ -1989,7 +2334,7 @@ function viewYear(){
    <li><b>1時間目（前に）</b>単元のゴールの課題を決める：「お店のチラシの『○%引き』を比べて、どれが得か説明する」</li>
    <li><b>2〜6時間目</b>記録はつけない。ノートや発言を見て、つまずいた子にその場で声をかける。全体のまちがいは次の時間に取り上げる</li>
    <li><b>途中</b>「自分から問いを出す」「やり方を変える」姿に気づいたらメモ程度に（◯は長い期間で判断）</li>
-   <li><b>7時間目</b>ゴールの課題で説明を書かせ、<b>ここで記録</b>（思考・判断・表現）。知識・技能は小テストで</li>
+   <li><b>7時間目</b><b class="rec">ここで記録</b>ゴールの課題で説明を書かせ、思考・判断・表現を記録する。知識・技能は小テストで</li>
   </ol><p class="nt">答申（案）の考え方をもとに、この資料で作った例です。</p></div>
 
   <h2>先生たちの「これってどうなる？」</h2>
@@ -2020,13 +2365,13 @@ function viewMaru(){
   const dots=MARU.map((_,i)=>`<i class="${mres[i]===true?'c':mres[i]===false?'x':''}${i===mi&&mi<MARU.length?' now':''}"></i>`).join('');
   if(mi>=MARU.length){
     const ok=mres.filter(x=>x).length;
-    app.innerHTML=`<div class="view mgame"><div class="crumb"><a data-go="home">1面</a> ／ ◯を付けてみよう</div><h1>◯を付けてみよう ― 結果</h1><div class="dots">${dots}</div>
+    app.innerHTML=`<div class="view mgame"><div class="crumb"><a data-go="home">トップ</a> ／ ◯を付けてみよう</div><h1>◯を付けてみよう ― 結果</h1><div class="dots">${dots}</div>
      <div class="mq"><div class="score">${MARU.length}問中 ${ok}問 一致</div><p>ポイントは3つ。<b>①長い期間を通して見る　②提出や点数ではなく学びの過程の姿を見る　③表れ方は子供によって違う</b>。</p></div>
      <div class="starts"><button class="btn w" id="again">もう一度</button><button class="btn r" data-go="maru">◯の話を読む</button><button class="btn" data-go="hyoka">評価の全体像へ</button></div></div>`;
     document.getElementById('again').onclick=()=>{mi=0;mres=[];viewMaru()};return;
   }
   const m=MARU[mi];
-  app.innerHTML=`<div class="view mgame"><div class="crumb"><a data-go="home">1面</a> ／ ◯を付けてみよう</div>
+  app.innerHTML=`<div class="view mgame"><div class="crumb"><a data-go="home">トップ</a> ／ ◯を付けてみよう</div>
    <h1>◯を付けてみよう</h1>${MARU_WHAT}<p class="sub">では、子供の様子を読んで、「◯」を付け足すか選んでみましょう。</p>
    <div class="dots">${dots}</div>
    <div class="mq"><div class="no"><span class="lbl">子供の様子</span>${mi+1} / ${MARU.length}</div>${m.s}</div>
@@ -2051,7 +2396,7 @@ function viewChain(){
     h+=`<div class="ck" style="border-left:8px solid ${col(l)}">${a}<br><a class="go" data-go="${l}">→ 「${ttl(l)}」をくわしく</a>${i<ci?`<span class="q">${q}</span>`:''}</div>`;
     if(i<ci)h+='<div class="arrow">▼</div>';}
   const done=ci>=CHAIN.length-1;
-  app.innerHTML=`<div class="view chainw"><div class="crumb"><a data-go="home">1面</a> ／ もし〜なら？</div>
+  app.innerHTML=`<div class="view chainw"><div class="crumb"><a data-go="home">トップ</a> ／ もし〜なら？</div>
    <h1>もし〜なら？ ― 問いをたどって全体を一周</h1>
    <p class="sub">1つの変化から「では、これは？」とたどると、改訂の全体がつながって見えます。</p>
    ${h}
@@ -2072,7 +2417,7 @@ function viewQuiz(){
   let body='';
   QUIZ_G.forEach((g,gi)=>{const qs=QUIZ.map((q,i)=>[q,i]).filter(([q])=>q.g===gi);
     body+=`<section class="qsec"><h2 class="qg" style="--c:${g[2]}"><span>${g[0]}</span>${g[1]}<small>${qs.length}問</small></h2><div class="qzs">${qs.map(([q,i])=>card(q,i)).join('')}</div></section>`});
-  app.innerHTML=`<div class="view"><div class="crumb"><a data-go="home">1面</a> ／ 確かめクイズ</div><h1>確かめクイズ（${QUIZ.length}問）</h1>
+  app.innerHTML=`<div class="view"><div class="crumb"><a data-go="home">トップ</a> ／ 確かめクイズ</div><h1>確かめクイズ（${QUIZ.length}問）</h1>
    <p class="sub">大事なポイントを4つのまとまりで確かめます。答えると説明が出ます。くわしく読んでも、<b>「クイズにもどる」</b>ですぐ戻れます。</p>
    <div class="qbar"><span>答えた ${n} / ${QUIZ.length}</span><span>正解 ${ok}</span><i style="width:${n/QUIZ.length*100}%"></i></div>
    ${body}
@@ -2122,7 +2467,7 @@ function plain(s){return String(s||'').replace(/<[^>]+>/g,'')}
 function firstSent(s,n){s=plain(s);const i=s.indexOf('。');if(i>0&&i<n)return s.slice(0,i+1);return s.length>n?s.slice(0,n)+'…':s}
 function tcy(s){return String(s).replace(/\d{1,2}/g,m=>'<span class="tcy">'+m+'</span>')}
 function pageName(k){return ALL[k]?ttl(k):navName(k)}
-function hashiraHTML(k){return `<div class="hashira"><span class="hn">第${pno(k)}面</span><b>${pageName(k)}</b><span class="hd">変化新報</span><span class="hr">2026年（令和8年）12月12日</span></div>`}
+function hashiraHTML(k){return `<div class="hashira"><span class="hn">${K[k]?'教科':(T[k]?'特集':'ガイド')}</span><b>${pageName(k)}</b><span class="hd">CURRICULUM NEXT</span><span class="hr">2026年（令和8年）12月12日</span></div>`}
 
 // ===== 1面 =====
 function viewHome(){
@@ -2133,7 +2478,7 @@ function viewHome(){
     svg+=`<g class="node" tabindex="0" data-go="${id}" data-id="${id}" role="link" aria-label="${esc(t.title)}"><circle class="c" cx="${t.x}" cy="${t.y}" r="44" fill="${t.c}"/><text class="g" x="${t.x}" y="${t.y}">${t.g}</text><text class="l" x="${t.x}" y="${t.y+66}">${esc(t.sh)}</text>${visited.has(id)?`<circle class="done" cx="${t.x+34}" cy="${t.y-34}" r="11"/>`:''}</g>`}
   svg+='</svg>';
   const tk=['評価：「態度」のABCはやめ、思考・判断・表現に「◯」を付け足す方向（P65〜66）','時数：3年生以上に「情報の領域」。ほかの教科の時数を3〜4%程度減らす（P81・82）','内容：「全部教える」から「大事な所を深く」へ','時間：35コマを超える教科は、最大15%まで減らして学校の裁量の時間に回せる（P58）','いつから：小学校の全面実施は令和12年度からを想定（P37）'].map(s=>`<span>${s}</span>`).join('');
-  const idx=NAVP.slice(1).map(g=>`<li><button data-go="${g}"><i>${pno(g)}面</i><span>${navName(g)}</span><small>${navSmall(g)}</small></button></li>`).join('');
+  const idx=NAVP.slice(1).map(g=>`<li><button data-go="${g}"><i>${String(pno(g)).padStart(2,"0")}</i><span>${navName(g)}</span><small>${navSmall(g)}</small></button></li>`).join('');
   const ms=id=>visited.has(id)?'<span class="ms">済</span>':'';
   app.innerHTML=`<div class="view fp">
   <div class="ticker" aria-label="見出し"><b>要点</b><div class="tw"><div class="tk">${tk}${tk}</div></div></div>
@@ -2145,29 +2490,29 @@ function viewHome(){
     <p class="lead1">次の学習指導要領の考え方をまとめた中央教育審議会の答申（案）が、令和8年12月11日の教育課程部会に示された。「態度」のABCはやめて思考・判断・表現に「◯」を付け足す方向の評価、3年生以上の「情報の領域」、学校が時数の一部を組み替えられるしくみなど、授業の形が大きく変わる。</p>
     <div class="cols">
      <p>答申（案）は、次の学習指導要領をつくるもとになる考え方だ。細かい数字や名前は、このあとの告示や国の通知で変わることがある。</p>
-     <p>評価、単元づくり、時数、働き方などの変化は、1つずつ別々ではなく、互いにつながっている。この新聞では、答申（案）の本文を${TOTAL}本の記事にまとめ、根拠のページ（P◯）を付けた。</p>
-     <p>見出しを押すと、その記事に入っていける。上の「面」の帯で、ほかの面へめくれる。題字の横の「開いた記事」で、どこまで読み進めたかが分かる。</p>
+     <p>評価、単元づくり、時数、働き方などの変化は、1つずつ別々ではなく、互いにつながっている。この特集では、答申（案）の本文を${TOTAL}本の記事にまとめ、根拠のページ（P◯）を付けた。</p>
+     <p>見出しを押すと、その記事に入っていける。上の黒い帯で、ほかのページへ移れる。右上の「開いた記事」で、どこまで読み進めたかが分かる。</p>
     </div>
     <div class="nums"><div class="nh">数字で見る</div>
      <button data-go="schedule"><b>令和<em>12</em>年度</b><span>小学校の全面実施を想定（P37）。新しい教科・領域と時数の組み替えは、令和10年度から一部先に始められる</span></button>
      <button data-go="chosei"><b>最大<em>15</em>%</b><span>35コマを超える教科は、最大15%まで減らして学校の裁量の時間に回せる。使うかは学校が決める（P58）</span></button>
-     <button data-go="jisu"><b><em>3〜4</em>%程度</b><span>3年生以上は、ほかの教科を少しずつ減らして「情報の領域」へ（P81・82）</span></button>
+     <button data-go="jisu"><b>ほかの教科<em>3〜4</em>%</b><span>正しくは「3〜4%程度」。3年生以上は、ほかの教科を少しずつ減らして「情報の領域」へ（P81・82）</span></button>
     </div>
    </div>
-   <aside class="idxbox"><h3>きょうの紙面</h3><ol>${idx}</ol>
+   <aside class="idxbox"><h3>読み方ガイド</h3><ol>${idx}</ol>
     <div class="first"><b>はじめての人は</b><button class="btn" data-go="chain">「もし〜なら？」から読む</button><button class="btn g" data-go="me">自分の学年で見る</button></div></aside>
   </section>
-  <section class="keyrow">${KEY.map((k,i)=>`<button class="art" data-go="${k[4]}" style="--c:${k[1]};--d:${.25+i*.09}s"><b class="avh">${tcy(k[2])}</b><span class="ak">第${pno(k[4])}面　${ttl(k[4])}</span><span class="ab">${k[3]}</span><span class="aj">記事に入る ▶</span></button>`).join('')}</section>
+  <section class="keyrow">${KEY.map((k,i)=>`<button class="art" data-go="${k[4]}" style="--c:${k[1]};--d:${.25+i*.09}s"><span class="aim" aria-hidden="true"><i>${(ALL[k[4]]&&ALL[k[4]].g)||""}</i><small>${(ALL[k[4]]&&ALL[k[4]].sh)||""}</small></span><b class="avh">${tcy(k[2])}</b><span class="ak">${ttl(k[4])}</span><span class="ab">${k[3]}</span><span class="aj">記事に入る ▶</span></button>`).join('')}</section>
   <section class="zk"><div><div class="mapbox">${svg}</div><p class="zcap"><b>図解</b>変化の地図。丸を押すとその記事が開く。線は関係のある記事。読んだ記事には緑の印。</p></div>
    <aside><div class="ztitle"><small>図解の読み方</small>15の変化は、線でつながっている</div>
     <p class="sub">変化は1つずつ別々ではありません。丸を押すと、その記事に入れます。パソコンでは、マウスを重ねると、つながっている線が太くなります。</p>
-    <div class="starts"><button class="btn r" data-go="year">評価の1年間（${pno('year')}面）</button><button class="btn r" data-go="maruGame">◯を付けてみる（${pno('maruGame')}面）</button><button class="btn" data-go="week">1週間で見る（${pno('week')}面）</button></div></aside></section>
+    <div class="starts"><button class="btn r" data-go="year">評価の1年間</button><button class="btn r" data-go="maruGame">◯を付けてみる</button><button class="btn" data-go="week">1週間で見る</button></div></aside></section>
   <h2 class="band">記事索引 ― 15の変化</h2>
-  <ul class="ix">${Object.keys(T).map(id=>`<li><button class="ixi" data-go="${id}"><span class="ip">${pno(id)}<small>面</small></span><span class="it">${T[id].title}</span><span class="il">${firstSent(T[id].one,46)}</span>${ms(id)}</button></li>`).join('')}</ul>
-  <h2 class="band">教科面 ― 11教科の「これまで → これから」</h2>
-  <div class="kx">${Object.keys(K).map(id=>`<button class="kxi" data-go="${id}"><span class="ip">第${pno(id)}面</span><b>${K[id].title}</b><small>${K[id].tag||''}</small>${ms(id)}</button>`).join('')}</div>
-  <p class="sub" style="margin-top:16px"><button class="btn" data-go="subj">11教科を1枚で見比べる（${pno('subj')}面）</button></p>
-  <section class="colm"><h3>この新聞について</h3><p>もとにした資料は、中央教育審議会の「答申（案）」（令和8年12月11日 第138回教育課程部会）です。記事の「P◯」は答申（案）本文のページです。黄色の「授業のイメージ」は、答申（案）の考え方をもとにこの資料で作った例です。告示・解説・国の通知で変わることがあります。くわしい根拠は、徹底分析版で確かめられます。</p></section>
+  <ul class="ix">${Object.keys(T).map((id,i)=>`<li><button class="ixi" data-go="${id}"><span class="ip"><small>No.</small>${i+1}</span><span class="it">${T[id].title}</span><span class="il">${firstSent(T[id].one,46)}</span>${ms(id)}</button></li>`).join('')}</ul>
+  <h2 class="band">教科 ― 11教科の「これまで → これから」</h2>
+  <div class="kx">${Object.keys(K).map(id=>`<button class="kxi" data-go="${id}"><span class="ip">教科</span><b>${K[id].title}</b><small>${K[id].tag||''}</small>${ms(id)}</button>`).join('')}</div>
+  <p class="sub" style="margin-top:16px"><button class="btn" data-go="subj">11教科を1枚で見比べる</button></p>
+  <section class="colm"><h3>この特集について</h3><p>もとにした資料は、中央教育審議会の「答申（案）」（令和8年12月11日 第138回教育課程部会）です。記事の「P◯」は答申（案）本文のページです。黄色の「授業のイメージ」は、答申（案）の考え方をもとにこの資料で作った例です。告示・解説・国の通知で変わることがあります。くわしい根拠は、徹底分析版で確かめられます。</p></section>
   </div>`;
   app.querySelectorAll('.node').forEach(n=>{
     const id=n.dataset.id;
@@ -2179,35 +2524,10 @@ function viewHome(){
 }
 
 // ===== めくる =====
-function makeLeaf(){
-  const p=document.getElementById('paper');if(!p)return null;
-  const r=p.getBoundingClientRect();
-  const leaf=document.createElement('div');leaf.className='leaf';
-  const c=p.cloneNode(true);c.removeAttribute('id');c.classList.add('lc');
-  c.querySelectorAll('[id]').forEach(e=>e.removeAttribute('id'));
-  c.style.left=r.left+'px';c.style.top=r.top+'px';c.style.width=r.width+'px';
-  const s=document.createElement('div');s.className='shd';
-  leaf.append(c,s);document.body.appendChild(leaf);
-  return {leaf,r};
-}
+function makeLeaf(){return {}}
 function flip(o,fwd){
-  const {leaf,r}=o;const ox=fwd?r.left:r.left+r.width;
-  leaf.style.transformOrigin=ox+'px 50%';
-  const shd=leaf.querySelector('.shd');
-  shd.style.background=`linear-gradient(${fwd?90:270}deg,rgba(0,0,0,0) 35%,rgba(30,20,0,.45))`;
-  const under=document.createElement('div');under.className='under';
-  under.style.background=`linear-gradient(${fwd?90:270}deg,rgba(30,20,0,.35),rgba(30,20,0,0) 60%)`;
-  document.body.appendChild(under);
-  const d=520,ez='cubic-bezier(.55,.02,.3,1)';
-  const g=fwd?-1:1;
-  const a=leaf.animate([
-    {transform:'perspective(2400px) rotateY(0deg)',filter:'brightness(1)'},
-    {transform:`perspective(2400px) rotateY(${g*24}deg) skewY(${g*-1.2}deg)`,filter:'brightness(.97)',offset:.32},
-    {transform:`perspective(2400px) rotateY(${g*96}deg)`,filter:'brightness(.8)'}],{duration:d,easing:ez,fill:'forwards'});
-  shd.animate([{opacity:0},{opacity:1}],{duration:d,easing:ez,fill:'forwards'});
-  under.animate([{opacity:1},{opacity:0}],{duration:d+200,easing:'ease-out',fill:'forwards'});
-  const end=()=>{leaf.remove();under.remove()};
-  a.onfinish=end;setTimeout(()=>{if(leaf.isConnected)end()},d+600);
+  const m=document.getElementById('app');if(!m)return;
+  m.animate([{opacity:0,transform:`translateX(${fwd?28:-28}px)`},{opacity:1,transform:'none'}],{duration:260,easing:'cubic-bezier(.2,.8,.2,1)'});
 }
 
 // ===== 記事に入りこむ =====
@@ -2226,35 +2546,34 @@ document.addEventListener('click',e=>{
   const L=Math.max(P.left,0),W=Math.min(P.width,innerWidth);
   const z=document.createElement('div');z.className='zoomer';
   const num=pno(g),nm=pageName(g);
-  z.innerHTML=`<div class="zc"></div><div class="zh"><small style="display:block;font-size:.4em;color:var(--shu);text-align:center">第${num}面</small>${nm}</div>`;
+  z.innerHTML=`<div class="zc"></div><div class="zh"><small style="display:block;font-size:.4em;color:var(--shu);text-align:center">${K[g]?'教科':(T[g]?'特集':'ガイド')}</small>${nm}</div>`;
   if(!(el instanceof SVGElement)){const c=el.cloneNode(true);c.style.cssText=`width:${r.width}px;height:${r.height}px;margin:0;transform:none;box-shadow:none;animation:none;border:none;background:transparent`;z.querySelector('.zc').appendChild(c);}
   Object.assign(z.style,{left:r.left+'px',top:r.top+'px',width:r.width+'px',height:r.height+'px'});
   document.body.appendChild(z);ZBUSY=z;
   const zh=z.querySelector('.zh');if(innerWidth<760)zh.style.fontSize='26px';
   const a=z.animate([{left:r.left+'px',top:r.top+'px',width:r.width+'px',height:r.height+'px',borderWidth:'2px'},
-    {left:L+'px',top:'0px',width:W+'px',height:innerHeight+'px',borderWidth:'0px'}],{duration:520,easing:'cubic-bezier(.65,0,.2,1)',fill:'forwards'});
+    {left:L+'px',top:'0px',width:W+'px',height:innerHeight+'px',borderWidth:'0px'}],{duration:340,easing:'cubic-bezier(.65,0,.2,1)',fill:'forwards'});
   z.querySelector('.zc').animate([{opacity:1},{opacity:0}],{duration:240,fill:'forwards'});
-  zh.animate([{opacity:0,transform:'translate(-50%,-20%) scale(.85)'},{opacity:1,transform:'translate(-50%,-50%) scale(1)'}],{duration:320,delay:200,easing:'cubic-bezier(.2,.9,.3,1.2)',fill:'forwards'});
+  zh.animate([{opacity:0,transform:'translate(-50%,-20%) scale(.85)'},{opacity:1,transform:'translate(-50%,-50%) scale(1)'}],{duration:220,delay:120,easing:'cubic-bezier(.2,.9,.3,1.2)',fill:'forwards'});
   a.onfinish=()=>{if(ZBUSY!==z)return;NEXT={type:'zoom',z};el.__z=1;const sv=ZBUSY;ZBUSY=null;el.dispatchEvent(new MouseEvent('click',{bubbles:true}));el.__z=0;
     setTimeout(()=>{if(z.isConnected){NEXT=null;zoomOut(z)}},1400)};
 },true);
 function zoomOut(z){if(ZBUSY===z)ZBUSY=null;
   const zh=z.querySelector('.zh');
   if(zh)zh.animate([{opacity:1},{opacity:0,transform:'translate(-50%,-60%)'}],{duration:220,fill:'forwards'});
-  const a=z.animate([{opacity:1},{opacity:0}],{duration:420,delay:140,easing:'ease-out',fill:'forwards'});
-  a.onfinish=()=>z.remove();setTimeout(()=>{if(z.isConnected)z.remove()},900);
+  const a=z.animate([{opacity:1},{opacity:0}],{duration:260,delay:40,easing:'ease-out',fill:'forwards'});
+  a.onfinish=()=>z.remove();setTimeout(()=>{if(z.isConnected)z.remove()},600);
 }
 
 // ===== 開いたときの「新聞をひらく」 =====
 function unfold(){
   try{if(sessionStorage.getItem('hk_unfold'))return;sessionStorage.setItem('hk_unfold','1')}catch(e){}
   const u=document.createElement('div');u.className='unfold';
-  u.innerHTML='<div class="u1"><b>変化新報</b></div><div class="u2"><span>次の学習指導要領を読む ― 答申（案）特集</span></div>';
-  document.body.appendChild(u);
-  const o={duration:620,delay:280,easing:'cubic-bezier(.6,0,.3,1)',fill:'forwards'};
-  u.querySelector('.u1').animate([{transform:'rotateX(0deg)',opacity:1},{transform:'rotateX(86deg)',opacity:0}],o);
-  const a=u.querySelector('.u2').animate([{transform:'rotateX(0deg)',opacity:1},{transform:'rotateX(-86deg)',opacity:0}],o);
-  a.onfinish=()=>u.remove();setTimeout(()=>{if(u.isConnected)u.remove()},1400);
+  u.innerHTML='<div class="u1"><b class="wm">CURRICULUM<em>NEXT</em></b><i class="ul"></i><span>次の学習指導要領ニュース ― 答申（案）特集</span></div>';
+  document.body.appendChild(u);document.body.classList.add('unfolding');setTimeout(()=>document.body.classList.remove('unfolding'),2500);
+  u.querySelector('.ul').animate([{transform:'scaleX(0)'},{transform:'scaleX(1)'}],{duration:420,delay:80,easing:'cubic-bezier(.7,0,.2,1)',fill:'both'});
+  const a=u.animate([{transform:'translateY(0)'},{transform:'translateY(-100%)'}],{duration:560,delay:620,easing:'cubic-bezier(.7,0,.25,1)',fill:'forwards'});
+  a.onfinish=()=>u.remove();setTimeout(()=>{if(u.isConnected)u.remove()},1700);
   u.addEventListener('click',()=>u.remove());
 }
 
@@ -2286,8 +2605,9 @@ function route(){
   document.body.classList.toggle('inner',key!=='home');
   document.body.classList.toggle('home',key==='home');
   if(key!=='home'){const v=app.querySelector('.view');if(v&&!v.querySelector(':scope > .hashira'))v.insertAdjacentHTML('afterbegin',hashiraHTML(key))}
-  const nk=K[key]?'subj':(T[key]?'home':null);if(nk){const nb=document.querySelector('#nav [data-go="'+nk+'"]');if(nb)nb.classList.add('on')}
-  barh();reveal();
+  const nk=K[key]?'subj':null;if(T[key])document.querySelectorAll('#nav button.on').forEach(b=>b.classList.remove('on'));if(nk){const nb=document.querySelector('#nav [data-go="'+nk+'"]');if(nb)nb.classList.add('on')}
+  barh();reveal();document.body.classList.toggle('topic',!!ALL[key]);
+  {const nv=document.getElementById('nav'),ob=nv&&nv.querySelector('button.on');if(nv&&ob&&nv.scrollWidth>nv.clientWidth){nv.scrollTo({left:ob.offsetLeft-(nv.clientWidth-ob.offsetWidth)/2,behavior:firstLoad?'auto':'smooth'})}}
   if(firstLoad){firstLoad=false;if(!RM.matches)unfold()}
   else if(z)zoomOut(z);
   else if(leaf)flip(leaf,pno(key)>=pno(lastKey));
