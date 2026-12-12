@@ -1,0 +1,829 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>次期学習指導要領 答申（案）徹底分析</title>
+<meta name="description" content="中央教育審議会 答申（案）（令和8年12月11日 第138回教育課程部会）を本文405ページから読み解き、時数・内容・評価・制度・スケジュールを整理した資料">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=BIZ+UDPMincho&display=swap">
+<style>
+:root{
+  color-scheme:light;
+  --paper:#f5f6f8; --card:#ffffff; --ink:#1a2130; --ink-2:#4d5665; --ink-3:#7d8694;
+  --rule:#d9dde5; --rule-soft:#e9ecf1;
+  --acc:#2a78d6; --acc-soft:#dce9fa; --down:#c2452d; --down-soft:#fbe4dd; --up:#1d7a4a; --up-soft:#dff2e7;
+  --warn-bg:#fff4e8; --warn-ink:#8a4a12; --good-bg:#e8f4ee; --good-ink:#1d5c3a;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --paper:#15181d; --card:#1d2128; --ink:#eef1f5; --ink-2:#b7bec9; --ink-3:#8791a0;
+    --rule:#343a45; --rule-soft:#2a2f39;
+    --acc:#3987e5; --acc-soft:#1f3350; --down:#e2765f; --down-soft:#43241d; --up:#5cc48c; --up-soft:#173527;
+    --warn-bg:#3a2a18; --warn-ink:#f0c28e; --good-bg:#1a3326; --good-ink:#a8dcbf;
+  }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:"BIZ UDPGothic","Hiragino Sans","Yu Gothic",sans-serif;font-size:15.5px;line-height:1.85;font-feature-settings:"palt";}
+.wrap{max-width:900px;margin:0 auto;padding:40px 22px 90px}
+header.top{border-bottom:2px solid var(--ink);padding-bottom:22px;margin-bottom:26px}
+.eyebrow{font-size:12.5px;letter-spacing:.12em;color:var(--ink-3);margin:0 0 8px}
+h1{font-family:"BIZ UDPMincho","Hiragino Mincho ProN","Yu Mincho",serif;font-weight:400;font-size:33px;line-height:1.3;margin:0 0 12px;text-wrap:balance}
+.lede{font-size:16.5px;color:var(--ink-2);margin:0;max-width:66ch}
+.meta{font-size:12.5px;color:var(--ink-3);margin-top:12px;display:flex;gap:18px;flex-wrap:wrap}
+nav.toc{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:2px 18px;margin:0 0 34px;padding:14px 18px;background:var(--card);border:1px solid var(--rule);border-radius:6px}
+nav.toc a{color:var(--ink-2);text-decoration:none;font-size:13.5px;padding:3px 0}
+nav.toc a:hover{color:var(--acc)}
+h2{font-family:"BIZ UDPMincho","Hiragino Mincho ProN","Yu Mincho",serif;font-weight:400;font-size:25px;line-height:1.35;margin:56px 0 14px;padding-top:18px;border-top:1px solid var(--rule);text-wrap:balance}
+h2 .no{font-family:"BIZ UDPGothic",sans-serif;font-size:13px;color:var(--acc);display:block;letter-spacing:.1em;margin-bottom:2px}
+h3{font-size:17px;font-weight:700;margin:30px 0 8px}
+h4{font-size:15.5px;font-weight:700;margin:20px 0 6px;color:var(--ink-2)}
+p{margin:0 0 14px;max-width:72ch}
+ul,ol{padding-left:1.4em;margin:0 0 14px;max-width:72ch}
+li{margin-bottom:5px}
+a{color:var(--acc)}
+.pg{font-size:11.5px;color:var(--ink-3);white-space:nowrap;margin-left:4px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin:18px 0 10px}
+.tile{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:14px 14px 12px}
+.tile .k{font-size:12.5px;color:var(--ink-3)}
+.tile .v{font-size:22px;font-weight:700;line-height:1.3;margin:4px 0}
+.tile .d{font-size:13px;color:var(--ink-2);line-height:1.6}
+.note{background:var(--warn-bg);color:var(--warn-ink);border-radius:6px;padding:12px 16px;font-size:14px;margin:16px 0;max-width:none}
+.note strong{color:inherit}
+.good{background:var(--good-bg);color:var(--good-ink);border-radius:6px;padding:12px 16px;font-size:14px;margin:16px 0}
+.box{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:16px 20px;margin:16px 0}
+.box h4{margin-top:0}
+.tbl{overflow-x:auto;margin:14px 0 18px}
+table{border-collapse:collapse;font-size:13.5px;line-height:1.55;background:var(--card);min-width:100%}
+th,td{border:1px solid var(--rule);padding:6px 9px;vertical-align:top;text-align:left}
+th{background:var(--rule-soft);font-weight:700;white-space:nowrap}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.dn{color:var(--down);font-weight:700}
+td.upc{color:var(--up);font-weight:700}
+tr.sum td{font-weight:700;background:var(--rule-soft)}
+.tag{display:inline-block;font-size:11.5px;font-weight:700;padding:1px 7px;border-radius:10px;margin-right:6px;vertical-align:1px;white-space:nowrap}
+.t-fix{background:var(--acc-soft);color:var(--acc)}
+.t-tbd{background:var(--warn-bg);color:var(--warn-ink)}
+.t-new{background:var(--up-soft);color:var(--up)}
+.t-cut{background:var(--down-soft);color:var(--down)}
+.tl{list-style:none;padding:0;margin:14px 0;border-left:3px solid var(--rule);max-width:none}
+.tl li{position:relative;padding:4px 0 10px 20px;margin:0}
+.tl li::before{content:"";position:absolute;left:-8px;top:12px;width:13px;height:13px;border-radius:50%;background:var(--card);border:3px solid var(--ink-3)}
+.tl li.now::before{border-color:var(--acc);background:var(--acc)}
+.tl li.fut::before{border-style:dashed}
+.tl .when{font-weight:700;display:inline-block;min-width:9.5em}
+.bar{display:flex;align-items:center;gap:8px;font-size:13px;margin:3px 0}
+.bar .lab{width:7em;flex:none;color:var(--ink-2)}
+.bar .track{flex:1;background:var(--rule-soft);height:16px;border-radius:3px;position:relative;max-width:420px}
+.bar .fill{position:absolute;left:0;top:0;bottom:0;background:var(--down);border-radius:3px}
+.bar .val{width:9em;flex:none;font-variant-numeric:tabular-nums}
+.subj{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:4px 20px 8px;margin:18px 0}
+.subj h3{margin-top:16px;border-bottom:1px solid var(--rule-soft);padding-bottom:6px}
+.chg{border-left:4px solid var(--acc);padding:6px 12px;background:var(--acc-soft);border-radius:0 6px 6px 0;margin:10px 0 14px;font-size:14.5px}
+footer{margin-top:60px;padding-top:18px;border-top:1px solid var(--rule);font-size:12.5px;color:var(--ink-3)}
+@media print{body{background:#fff;font-size:11pt}.wrap{max-width:none;padding:0}nav.toc{display:none}h2{break-before:page}.subj,.box,table{break-inside:avoid}}
+@media (max-width:600px){h1{font-size:26px}.wrap{padding:26px 14px 60px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+<p class="eyebrow">次期学習指導要領 ／ 中央教育審議会 答申（案）の読み解き</p>
+<h1>次期学習指導要領は何が変わるのか<br>― 答申（案）405ページを全部読んで整理した</h1>
+<p class="lede">時数・内容・評価・教育課程の制度・スケジュールを、文部科学省が公表した答申（案）の本文から拾い、小学校の目線で並べ直しました。各項目の後ろの「P◯」は答申（案）本文のページです。</p>
+<div class="meta">
+<span>もとにした資料：答申（案）令和8年12月11日 第138回教育課程部会 資料1-1・1-2・2 ほか</span>
+<span>作成：2026年12月12日</span>
+<span>段階：<strong>答申の「案」。まだ確定ではない</strong></span>
+</div>
+</header>
+
+<nav class="toc" aria-label="目次">
+<a href="#latest">0. これが最新か（確認の結果）</a>
+<a href="#key">1. ひと目で分かる要点12</a>
+<a href="#schedule">2. いつ何が起きるか</a>
+<a href="#jisu">3. 授業時数はどう変わるか</a>
+<a href="#chosei">4. 調整授業時数制度</a>
+<a href="#yohaku">5. 「余白」と週のコマ数</a>
+<a href="#kozo">6. 学習指導要領の書き方が変わる</a>
+<a href="#hyoka">7. 学習評価</a>
+<a href="#joho">8. 情報の領域と総合的な探究の時間</a>
+<a href="#sosoku">9. 総則・特別支援・不登校・才能</a>
+<a href="#kyoka">10. 教科等ごとの変更点</a>
+<a href="#seisen">11. 減る・移る内容の一覧</a>
+<a href="#todo">12. 学校が今からやること</a>
+<a href="#tbd">13. まだ決まっていないこと</a>
+<a href="#src">14. 出典</a>
+</nav>
+
+<h2 id="latest"><span class="no">0</span>これが最新か ― 2026年12月12日に確かめた結果</h2>
+<div class="good"><strong>12月11日（金）第138回教育課程部会の「答申（案）」が、公表されている中でいちばん新しい資料です。</strong>答申そのもの（確定版）はまだ出ていません。</div>
+<ul>
+<li><strong>文部科学省の新着情報</strong>：12月11日に第138回の配付資料を掲載。その後、答申の確定版は載っていない。</li>
+<li><strong>次の会議</strong>：<strong>12月18日（金）13:00〜15:30 初等中等教育分科会（第156回）</strong>。議題の1つ目が「次期学習指導要領等の在り方及びその実現を支える方策等について（答申案）」。開催案内は12月11日掲載。資料は会議当日までに載る予定。</li>
+<li><strong>中教審総会</strong>：最新の開催は第145回（10月20日）のまま。答申を出す総会の日程は、まだ発表されていない。前回の改訂（2016年）は、部会の約2週間後に総会で答申した。</li>
+<li><strong>報道</strong>：12月7日の特別部会で答申（案）が「大筋で了承」、年内に答申の見通しと報じられている（時事通信・読売新聞・教育新聞ほか）。12月11日の会議で了承されたかを伝える記事・議事録は、まだ見当たらない。</li>
+<li><strong>12月7日版との違い</strong>：12月7日 第24回教育課程企画特別部会の資料1-1（保存先：学習指導要領ウォッチ/_保存PDF/20261208/d24_03.pdf）と1行ずつ比べた結果（当方で比較）、違いは言葉のそろえ直し3種類・4か所と、表紙の日付・会議名だけ（総合の名称を「総合的な探究の時間」にそろえた2か所／「３つの柱」→「三つの柱」／体育の例示を「小４～中２」→「小５～中２」）。中身の変更はない。</li>
+<li><strong>12月11日の大臣会見</strong>：情報の新教科・領域で時数が要ることによる、他教科への影響の懸念について質疑があった。</li>
+</ul>
+<p class="note">このページは「答申（案）」の内容です。12月18日の分科会と、その後の総会で文言が直る可能性があります。小・中学校の学習指導要領は年度末に改訂の予定で、告示案は年度内にもう一度パブリック・コメントを行う予定です（参考資料1）。</p>
+<p style="font-size:13px;color:var(--ink-3)">年表のうち、令和8年11月以前の会議の日付は、各会議の配付資料（文部科学省Webサイト）によります。</p>
+
+<h2 id="key"><span class="no">1</span>ひと目で分かる要点12</h2>
+<div class="tiles">
+<div class="tile"><div class="k">全面実施（小学校）</div><div class="v">令和12年度</div><div class="d">中学校は令和13年度。改訂は「本年度末」（令和8年度末）（P92）。先行実施は小学校で令和10年度から。</div></div>
+<div class="tile"><div class="k">年間の総授業時数</div><div class="v">変わらない</div><div class="d">小1 850・小2 910・小3 980・小4〜6 1015。中1〜3 1015。</div></div>
+<div class="tile"><div class="k">新しくできる時間</div><div class="v">情報の領域</div><div class="d">小3・4は各30コマ、小5・6は各35コマ。総合的な探究の時間の中に置く。</div></div>
+<div class="tile"><div class="k">ほかの教科（3年生以上の各学年）</div><div class="v">3〜4%減</div><div class="d">35コマ以下の教科（道徳・特活・外国語活動など）と1・2年生は減らさない。</div></div>
+<div class="tile"><div class="k">調整授業時数制度</div><div class="v">最大15%</div><div class="d">各教科を標準より下げ、ほかの教科・裁量的な時間・研修に回せる。国への申請は不要。</div></div>
+<div class="tile"><div class="k">目指す週のコマ数</div><div class="v">週27＋1</div><div class="d">授業27コマ＋研究・研修1コマ。まずは週29→28コマへ。</div></div>
+<div class="tile"><div class="k">「主体的に学習に取り組む態度」</div><div class="v">ABCをやめる（案）</div><div class="d">総合所見欄の個人内評価（ほかの子と比べず、その子自身の伸びやよさを見る評価）と、思考・判断・表現への「◯」の付記に変わる。</div></div>
+<div class="tile"><div class="k">評定への総括</div><div class="v">学年末だけにできる（方針）</div><div class="d">学年末だけにした場合、学期中は形成的評価（学習の途中で見取り、学び方の調整に生かす評価）が中心。学年末だけで総括できることを明確に示す方針。</div></div>
+<div class="tile"><div class="k">総合の名称</div><div class="v">総合的な探究の時間</div><div class="d">小中高で名称をそろえる。「探究の領域」と「情報の領域」の2本立て（小学校）。</div></div>
+<div class="tile"><div class="k">学習指導要領の形</div><div class="v">表形式＋デジタル</div><div class="d">「統合的な理解」「総合的な発揮」で構造化。Webで検索できる版をつくる。</div></div>
+<div class="tile"><div class="k">学年の扱い</div><div class="v">「◯学年相当」</div><div class="d">学年別の目標はつくらない。学年をまたいだ編成がしやすくなる。</div></div>
+<div class="tile"><div class="k">新しい特別の教育課程</div><div class="v">不登校・才能</div><div class="d">教育支援センターに通う子、特異な才能のある子向け。令和10年度から先行実施。</div></div>
+</div>
+
+<h3>この改訂を一言でいうと</h3>
+<p>答申（案）は改訂の柱を<strong>3つの方向性</strong>で示しています<span class="pg">P6</span>。</p>
+<ol>
+<li><strong>「深い学び」を確かなものにする</strong>：各教科の本質をつかみやすい学習指導要領（構造化・表形式化・デジタル化）、情報活用能力の抜本的向上、質の高い探究。</li>
+<li><strong>多様な子供たちを包摂する</strong>：調整授業時数制度、不登校・特異な才能のある子の特別の教育課程、高校の単位制の柔軟化。</li>
+<li><strong>実現できるようにする</strong>：内容と教科書の精選、「余白」をつくる、週のコマ数の適正化・平準化。</li>
+</ol>
+<p>目指す子供の姿は<strong>「自らの人生を舵取りすることができる民主的で持続可能な社会の創り手」</strong>。それを支える「両輪」として、「好き」を育み「得意」を伸ばすこと、自分の意見を形成して対話と合意ができることを挙げています<span class="pg">P6〜11</span>。</p>
+<p>前回（2017年）の改訂は「何ができるようになるか」を打ち出しました。今回はそれを<strong>新しく作り直すのではなく「実装」する改訂</strong>と位置付けています。課題として、①理念が授業まで届いていない（実装）、②子供の多様性に今の仕組みが追いつかない（包摂）、③教育課程の実施が負担になっている（実現可能性）の3つを挙げています<span class="pg">P4〜5</span>。</p>
+
+<h2 id="schedule"><span class="no">2</span>いつ何が起きるか</h2>
+<ul class="tl">
+<li><span class="when">令和6年12月25日</span>文部科学大臣が中教審に諮問。「標準総授業時数を今より増やさない」が前提。</li>
+<li><span class="when">令和7年9月25日</span>論点整理（教育課程企画特別部会）。3つの方向性（質・公正・実現可能性）が出る。</li>
+<li><span class="when">令和8年度〜</span>「教育課程柔軟化サキドリ研究校」332校を指定（調整授業時数制度を先取りして試す学校。参考資料4）。</li>
+<li><span class="when">令和8年7〜8月</span>教科等ごとのワーキンググループが「取りまとめ（案）」を出す（18本＋）。</li>
+<li><span class="when">令和8年9月25日</span>「次期学習指導要領等に向けた審議まとめ（案）」。</li>
+<li><span class="when">令和8年10月6日〜11月5日</span>審議まとめへの意見募集。<strong>17,757件</strong>（前回改訂時は2,974件）。10月に43団体からヒアリング（参考資料1）。子供への意見聴取も実施（参考資料2）。</li>
+<li><span class="when">令和8年11月25日</span>内容の精選の検討状況（算数「億・兆」の統合など）を示す。</li>
+<li><span class="when">令和8年12月7日</span>教育課程企画特別部会（第24回）に答申（案）。</li>
+<li class="now"><span class="when">令和8年12月11日</span>教育課程部会（第138回）に答申（案）。<strong>←このページの元資料</strong></li>
+<li class="fut"><span class="when">令和8年12月18日</span>初等中等教育分科会（第156回）で答申（案）を審議予定。</li>
+<li class="fut"><span class="when">日程未発表</span>中教審総会で答申。</li>
+<li class="fut"><span class="when">令和9年2月19日</span>サキドリフォーラム（仮称）15:00〜16:30 オンライン。事例集は今年度中（参考資料4）。</li>
+<li class="fut"><span class="when">令和8年度末</span>小・中学校の学習指導要領を改訂（本文P92「本年度末に学習指導要領を改訂」）。告示案は年度内にもう一度パブリック・コメントを行う予定（参考資料1）。高等学校は<strong>令和9年度末</strong>に改訂予定（P50）。</li>
+<li class="fut"><span class="when">令和9年度</span>サキドリ研究校を大幅に増やす（今年度中に追加募集）。社会科「用語の精選方針（仮称）」は令和9年秋までに。小学校の情報の研修教材は令和9年度末までに国が作る。</li>
+<li class="fut"><span class="when">令和10年度</span><strong>先行実施が始まる</strong>：調整授業時数制度（現行の標準時数を基礎に使える）、小学校の情報の領域（段階的に）、不登校・特異な才能の特別の教育課程。中学校の情報・技術科は令和11年度から段階的に。</li>
+<li class="fut"><span class="when">令和10年度末まで</span>「見取る姿」と「◯」の付け方を、小中学校に確実に周知。</li>
+<li class="fut"><span class="when">令和12年度</span><strong>小学校で全面実施</strong>。</li>
+<li class="fut"><span class="when">令和13年度</span>中学校で全面実施。</li>
+</ul>
+<p class="note">高等学校：改訂は令和9年度末の予定（P50）。単位制の柔軟化は令和11年度か12年度に先行実施し、具体の年度は今後決める（P50）。高校の全面実施年度は答申（案）本文には書かれていません（報道・解説サイトでは令和14年度＝2032年度と紹介）。</p>
+
+<h2 id="jisu"><span class="no">3</span>授業時数はどう変わるか</h2>
+<div class="chg"><strong>結論</strong>：年間の総授業時数は1コマも変わらない。小3以上の総合に「情報の領域」（小3・4は30コマ、小5・6は35コマ）が加わり、その分を国語・社会・算数・理科・音楽・図工・家庭・体育・外国語・総合（探究）から<strong>3〜4%ずつ「広く薄く」</strong>減らして生み出す。道徳・特別活動・外国語活動・1〜2年生は変わらない<span class="pg">P80〜83</span>。</div>
+
+<h3>時数の決め方（答申（案）の考え方）</h3>
+<ul>
+<li><span class="tag t-fix">言い切り</span><strong>標準総授業時数は今のまま</strong>。諮問の前提が「今より増やさない」。家庭学習の減少や、全国学力・学習状況調査の経年分析でスコアが下がっていることから、<strong>これ以上減らすことは「極めて慎重に」</strong>としている<span class="pg">P80〜81</span>。</li>
+<li><span class="tag t-fix">言い切り</span>新教科・領域は、特定の教科の時数を増やす<strong>唯一の例外</strong>。中身を各学年・各コマまで積み上げて必要時数を出した<span class="pg">P80</span>。</li>
+<li><span class="tag t-fix">言い切り</span>特定の教科だけから削らない。情報の学びはどの教科の基盤にもなり、端末の操作・タイピング・グラフの作り方・データ分析などを各教科から情報の領域へまとめられるため、<strong>同じ割合で広く薄く</strong>減らす<span class="pg">P81</span>。</li>
+<li><span class="tag t-fix">言い切り</span><strong>標準が35コマ以下の教科等は減らさない</strong>（週1コマ程度は学習の継続に必要）<span class="pg">P81</span>。</li>
+<li><span class="tag t-fix">言い切り</span>総合の「探究の領域」と「情報の領域」は、<strong>それぞれ別に標準授業時数を定める</strong><span class="pg">P80・82</span>。</li>
+<li>中学校は技術・家庭科を分け、「情報・技術科」（1・2年70、3年35）と「家庭科」（1・2年35、3年18）にする<span class="pg">P76・82</span>。</li>
+</ul>
+
+<h3>新旧の標準授業時数</h3>
+<p class="note">「3〜4%減」は<strong>3年生以上の各学年での減り方</strong>です。下の表の「6年間計」は減らない1・2年生を含むので、−2%台など小さく出ます（例：国語3年 245→236は−3.7%、6年間計では−2.1%）。</p>
+<p>答申（案）P82の「次期学習指導要領における標準授業時数（案）」とP83の「現行学習指導要領における標準授業時数」を突き合わせ、差を計算しました。<span style="color:var(--down);font-weight:700">赤</span>は減、<span style="color:var(--up);font-weight:700">緑</span>は増（新設）です。</p>
+<div class="tbl"><table><caption style="text-align:left;font-weight:700;padding:4px 0">小学校：新しい標準授業時数（案）と現行との差</caption><tr><th>教科等</th><th class="n">1年</th><th class="n">2年</th><th class="n">3年</th><th class="n">4年</th><th class="n">5年</th><th class="n">6年</th><th class="n">6年間計（現行→案）</th><th class="n">減り方</th></tr>
+<tr><td>国語</td><td class="n">306</td><td class="n">315</td><td class="n dn">236<br><small>(-9)</small></td><td class="n dn">236<br><small>(-9)</small></td><td class="n dn">169<br><small>(-6)</small></td><td class="n dn">169<br><small>(-6)</small></td><td class="n">1461 → 1431</td><td class="n">-2.1%</td></tr>
+<tr><td>社会</td><td class="n">－</td><td class="n">－</td><td class="n dn">68<br><small>(-2)</small></td><td class="n dn">87<br><small>(-3)</small></td><td class="n dn">96<br><small>(-4)</small></td><td class="n dn">101<br><small>(-4)</small></td><td class="n">365 → 352</td><td class="n">-3.6%</td></tr>
+<tr><td>算数</td><td class="n">136</td><td class="n">175</td><td class="n dn">169<br><small>(-6)</small></td><td class="n dn">169<br><small>(-6)</small></td><td class="n dn">169<br><small>(-6)</small></td><td class="n dn">169<br><small>(-6)</small></td><td class="n">1011 → 987</td><td class="n">-2.4%</td></tr>
+<tr><td>理科</td><td class="n">－</td><td class="n">－</td><td class="n dn">87<br><small>(-3)</small></td><td class="n dn">102<br><small>(-3)</small></td><td class="n dn">101<br><small>(-4)</small></td><td class="n dn">101<br><small>(-4)</small></td><td class="n">405 → 391</td><td class="n">-3.5%</td></tr>
+<tr><td>生活</td><td class="n">102</td><td class="n">105</td><td class="n">－</td><td class="n">－</td><td class="n">－</td><td class="n">－</td><td class="n">207 → 207</td><td class="n">±0</td></tr>
+<tr><td>音楽</td><td class="n">68</td><td class="n">70</td><td class="n dn">58<br><small>(-2)</small></td><td class="n dn">58<br><small>(-2)</small></td><td class="n dn">48<br><small>(-2)</small></td><td class="n dn">48<br><small>(-2)</small></td><td class="n">358 → 350</td><td class="n">-2.2%</td></tr>
+<tr><td>図画工作</td><td class="n">68</td><td class="n">70</td><td class="n dn">58<br><small>(-2)</small></td><td class="n dn">58<br><small>(-2)</small></td><td class="n dn">48<br><small>(-2)</small></td><td class="n dn">48<br><small>(-2)</small></td><td class="n">358 → 350</td><td class="n">-2.2%</td></tr>
+<tr><td>家庭</td><td class="n">－</td><td class="n">－</td><td class="n">－</td><td class="n">－</td><td class="n dn">58<br><small>(-2)</small></td><td class="n dn">53<br><small>(-2)</small></td><td class="n">115 → 111</td><td class="n">-3.5%</td></tr>
+<tr><td>体育</td><td class="n">102</td><td class="n">105</td><td class="n dn">101<br><small>(-4)</small></td><td class="n dn">102<br><small>(-3)</small></td><td class="n dn">87<br><small>(-3)</small></td><td class="n dn">87<br><small>(-3)</small></td><td class="n">597 → 584</td><td class="n">-2.2%</td></tr>
+<tr><td>外国語</td><td class="n">－</td><td class="n">－</td><td class="n">－</td><td class="n">－</td><td class="n dn">67<br><small>(-3)</small></td><td class="n dn">67<br><small>(-3)</small></td><td class="n">140 → 134</td><td class="n">-4.3%</td></tr>
+<tr><td>特別の教科 道徳</td><td class="n">34</td><td class="n">35</td><td class="n">35</td><td class="n">35</td><td class="n">35</td><td class="n">35</td><td class="n">209 → 209</td><td class="n">±0</td></tr>
+<tr><td>外国語活動</td><td class="n">－</td><td class="n">－</td><td class="n">35</td><td class="n">35</td><td class="n">－</td><td class="n">－</td><td class="n">70 → 70</td><td class="n">±0</td></tr>
+<tr><td>特別活動</td><td class="n">34</td><td class="n">35</td><td class="n">35</td><td class="n">35</td><td class="n">35</td><td class="n">35</td><td class="n">209 → 209</td><td class="n">±0</td></tr>
+<tr><td>総合（探究の領域）※</td><td class="n">－</td><td class="n">－</td><td class="n dn">68<br><small>(-2)</small></td><td class="n dn">68<br><small>(-2)</small></td><td class="n dn">67<br><small>(-3)</small></td><td class="n dn">67<br><small>(-3)</small></td><td class="n">280 → 270</td><td class="n">-3.6%</td></tr>
+<tr><td>総合（情報の領域）新</td><td class="n">－</td><td class="n">－</td><td class="n upc">30<br><small>(+30)</small></td><td class="n upc">30<br><small>(+30)</small></td><td class="n upc">35<br><small>(+35)</small></td><td class="n upc">35<br><small>(+35)</small></td><td class="n">0 → 130</td><td class="n">新設</td></tr>
+<tr class="sum"><td>合計</td><td class="n">850</td><td class="n">910</td><td class="n">980</td><td class="n">1015</td><td class="n">1015</td><td class="n">1015</td><td class="n">5785 → 5785</td><td class="n">±0</td></tr></table></div>
+<h4>6年間の合計で、どの教科がどれだけ減るか（小学校）</h4>
+<div class="bar"><span class="lab">国語</span><span class="track"><span class="fill" style="width:100%"></span></span><span class="val">−30コマ（-2.1%）</span></div>
+<div class="bar"><span class="lab">社会</span><span class="track"><span class="fill" style="width:43%"></span></span><span class="val">−13コマ（-3.6%）</span></div>
+<div class="bar"><span class="lab">算数</span><span class="track"><span class="fill" style="width:80%"></span></span><span class="val">−24コマ（-2.4%）</span></div>
+<div class="bar"><span class="lab">理科</span><span class="track"><span class="fill" style="width:47%"></span></span><span class="val">−14コマ（-3.5%）</span></div>
+<div class="bar"><span class="lab">音楽</span><span class="track"><span class="fill" style="width:27%"></span></span><span class="val">−8コマ（-2.2%）</span></div>
+<div class="bar"><span class="lab">図画工作</span><span class="track"><span class="fill" style="width:27%"></span></span><span class="val">−8コマ（-2.2%）</span></div>
+<div class="bar"><span class="lab">家庭</span><span class="track"><span class="fill" style="width:13%"></span></span><span class="val">−4コマ（-3.5%）</span></div>
+<div class="bar"><span class="lab">体育</span><span class="track"><span class="fill" style="width:43%"></span></span><span class="val">−13コマ（-2.2%）</span></div>
+<div class="bar"><span class="lab">外国語</span><span class="track"><span class="fill" style="width:20%"></span></span><span class="val">−6コマ（-4.3%）</span></div>
+<div class="bar"><span class="lab">総合（探究の領域）</span><span class="track"><span class="fill" style="width:33%"></span></span><span class="val">−10コマ（-3.6%）</span></div>
+<div class="tbl"><table><caption style="text-align:left;font-weight:700;padding:4px 0">中学校：新しい標準授業時数（案）と現行との差</caption><tr><th>教科等</th><th class="n">1年</th><th class="n">2年</th><th class="n">3年</th><th class="n">3年間計（現行→案）</th></tr>
+<tr><td>国語</td><td class="n dn">134<br><small>(-6)</small></td><td class="n dn">134<br><small>(-6)</small></td><td class="n dn">103<br><small>(-2)</small></td><td class="n">385 → 371</td></tr>
+<tr><td>社会</td><td class="n dn">101<br><small>(-4)</small></td><td class="n dn">100<br><small>(-5)</small></td><td class="n dn">137<br><small>(-3)</small></td><td class="n">350 → 338</td></tr>
+<tr><td>数学</td><td class="n dn">134<br><small>(-6)</small></td><td class="n dn">100<br><small>(-5)</small></td><td class="n dn">137<br><small>(-3)</small></td><td class="n">385 → 371</td></tr>
+<tr><td>理科</td><td class="n dn">101<br><small>(-4)</small></td><td class="n dn">134<br><small>(-6)</small></td><td class="n dn">137<br><small>(-3)</small></td><td class="n">385 → 372</td></tr>
+<tr><td>音楽</td><td class="n dn">44<br><small>(-1)</small></td><td class="n">35</td><td class="n">35</td><td class="n">115 → 114</td></tr>
+<tr><td>美術</td><td class="n dn">44<br><small>(-1)</small></td><td class="n">35</td><td class="n">35</td><td class="n">115 → 114</td></tr>
+<tr><td>保健体育</td><td class="n dn">101<br><small>(-4)</small></td><td class="n dn">100<br><small>(-5)</small></td><td class="n dn">103<br><small>(-2)</small></td><td class="n">315 → 304</td></tr>
+<tr><td>技術・家庭 → 情報・技術科</td><td class="n">70</td><td class="n">70</td><td class="n">35</td><td class="n">175 → 175</td></tr>
+<tr><td>家庭（独立した教科に）新</td><td class="n upc">35<br><small>(+35)</small></td><td class="n upc">35<br><small>(+35)</small></td><td class="n upc">18<br><small>(+18)</small></td><td class="n">0 → 88</td></tr>
+<tr><td>外国語</td><td class="n dn">134<br><small>(-6)</small></td><td class="n dn">134<br><small>(-6)</small></td><td class="n dn">137<br><small>(-3)</small></td><td class="n">420 → 405</td></tr>
+<tr><td>特別の教科 道徳</td><td class="n">35</td><td class="n">35</td><td class="n">35</td><td class="n">105 → 105</td></tr>
+<tr><td>総合的な学習の時間 → 総合的な探究の時間</td><td class="n dn">47<br><small>(-3)</small></td><td class="n dn">68<br><small>(-2)</small></td><td class="n dn">68<br><small>(-2)</small></td><td class="n">190 → 183</td></tr>
+<tr><td>特別活動</td><td class="n">35</td><td class="n">35</td><td class="n">35</td><td class="n">105 → 105</td></tr>
+<tr class="sum"><td>合計</td><td class="n">1015</td><td class="n">1015</td><td class="n">1015</td><td class="n">3045 → 3045</td></tr></table></div>
+
+<p>※小学校の総合は、現行の「総合的な学習の時間」（各学年70）と比べた数字です。新しい総合は「探究の領域」＋「情報の領域」で、<strong>総合全体では小3・4が98コマ（＋28）、小5・6が102コマ（＋32）</strong>になります。</p>
+
+<h3>表から読み取れること</h3>
+<ul>
+<li><strong>1・2年生は1コマも変わらない</strong>（情報の領域は3年生から。低学年は各教科の中で文字入力・撮影・録音、ID・パスワードの管理などを身に付ける）<span class="pg">P255</span>。</li>
+<li><strong>いちばん減るのは国語</strong>（6年間で30コマ）、次いで算数（24コマ）。割合で大きいのは外国語（−4.3%）、社会・総合（探究）（−3.6%）、理科・家庭（−3.5%）。</li>
+<li>3〜6年の国語は毎年6〜9コマ、算数は毎年6コマ減る。算数は3〜6年がすべて169コマになる。</li>
+<li>週あたりにすると、各教科の減り方は0.06〜0.26コマ程度。1つの単元がまるごと消える規模ではなく、<strong>内容の精選（第11章）と組み合わせて吸収する</strong>設計。</li>
+<li><strong>中学校の読み方に注意</strong>：現行の技術・家庭科（3年間175コマ）を、情報・技術科（175コマ）と家庭科（88コマ）の2教科に分ける。情報・技術科の175コマは「現行の技術分野の内容を含む」時数なので<span class="pg">P80</span>、<strong>2教科を合わせた＋88コマが、情報のために増えた分</strong>にあたる（当方の読み取り。本文に直接の記述はない）。数学・理科・社会は3年生で減り方が小さい（140→137）。</li>
+</ul>
+<div class="note">この表は「案」です。答申（案）本文は「新教科・領域で必要となる追加時数を確保するため、3〜4パーセント程度減じた後の新たな標準授業時数」と説明しています<span class="pg">P82</span>。情報の領域の時数は、学習活動を積み上げた試算（3年28・4年27・5年31・6年30項目程度、「1項目＝1コマとは限らない」）を基にしており、本文の別の箇所では「さらに精査が必要」とも書いています<span class="pg">P261</span>。最終的な数字は学校教育法施行規則の別表第一（教科ごとの標準授業時数を定めた表）の改正で決まります。</div>
+
+<h3>先行実施の間の時数</h3>
+<ul>
+<li>小学校は<strong>令和10年度から段階的に</strong>情報の領域を先行実施できるようにする。中学校は令和11年度から。経過措置の中身（時数をどこから出すか）は<span class="tag t-tbd">今後検討</span><span class="pg">P81</span>。</li>
+<li>前例として、外国語の移行措置（平成30・令和元年度の2年間、小3以上で外国語活動の時数を先に追加）を挙げている<span class="pg">P81注</span>。</li>
+<li>調整授業時数制度は、令和10年度からの先行実施期間に<strong>現行の標準授業時数を基礎として</strong>使えるようにする方向<span class="pg">P37</span>。</li>
+<li>施行規則の別表第一は、調整できる幅が分かりやすい書き方にする<span class="pg">P81</span>。</li>
+</ul>
+
+<h2 id="chosei"><span class="no">4</span>調整授業時数制度 ― 学校が時数を組み替えられる新しい仕組み</h2>
+<div class="chg">学習指導要領の<strong>内容はすべて扱う</strong>ことを前提に、教科ごとに標準授業時数を<strong>最大15%</strong>下回って編成できる。生み出した時間（＝調整授業時数）は、①ほかの教科等への上乗せ、②新しい教科の開設、③「裁量的な時間」に使える。<strong>国への申請は不要</strong>で、各学校の判断で使える<span class="pg">P30</span>。</div>
+
+<h3>しくみの全体（1階と2階）</h3>
+<p>答申（案）は柔軟な教育課程を2階建てで説明しています<span class="pg">P29</span>。</p>
+<div class="tbl"><table>
+<tr><th>階</th><th>対象</th><th>中身</th></tr>
+<tr><td>1階</td><td>学校全体の教育課程</td><td>義務教育＝調整授業時数制度（新設）、学年区分・週当たり時数・単位時間の柔軟化。高校＝単位制の大幅な柔軟化</td></tr>
+<tr><td>2階</td><td>個々の子供</td><td>不登校（教育支援センターに通う子）の特別の教育課程＝<strong>新設</strong>、特異な才能のある子の特別の教育課程＝<strong>新設</strong>、通級による指導＝拡充、日本語指導＝拡充</td></tr>
+</table></div>
+
+<h3>ルールの一覧</h3>
+<div class="tbl"><table>
+<tr><th>項目</th><th>答申（案）の中身</th><th>P</th></tr>
+<tr><td>下げられる幅</td><td>対象教科等それぞれ<strong>最大15%</strong>。全部を限度まで下げると小134コマ・中125コマ（小5・中2の場合）（週4コマ程度、全体の約13%）。小中で同じ幅</td><td>P36</td></tr>
+<tr><td>下げられない教科</td><td>標準が<strong>35コマ以下</strong>の教科等（道徳・特活・外国語活動など）。下げた結果35コマ未満になる下げ方も不可</td><td>P31</td></tr>
+<tr><td>総合</td><td>総合も調整の対象に<strong>加える</strong>（今の授業時数特例校＝国の指定で一部の教科の時数を減らし、ほかに回せる学校、では対象外だった）</td><td>P31</td></tr>
+<tr><td>上乗せできる先</td><td>標準授業時数があるすべての教科等。<strong>学校行事・クラブ・児童会への上乗せは不可</strong></td><td>P31</td></tr>
+<tr><td>上乗せ・新教科の上限</td><td>個別の上限なし（裁量的な時間に使った分を除いた全部）。特定教科の肥大化と担当教員の持ちコマ増に注意</td><td>P34</td></tr>
+<tr><td>裁量的な時間</td><td>全体で<strong>週2コマ（最大70コマ）程度</strong>。うち研究・研修等枠は<strong>週1コマ（最大35コマ）程度</strong>。いずれも「制度創設当初」の値で、施行状況を見て見直す</td><td>P35〜36</td></tr>
+<tr><td>年度途中</td><td>年度の途中でも取組を変更・見直しできる。裁量的な時間を確保しておけば、時数不足の教科に回せる</td><td>P31・56</td></tr>
+<tr><td>今の特例校制度</td><td>授業時数特例校と教育課程特例校（学習指導要領によらない特別な教育課程を組める学校。こちらは毎年1,900校超が指定）は、調整授業時数制度に<strong>統合</strong></td><td>P35</td></tr>
+<tr><td>手続き</td><td>国への申請は不要。市町村教委は<strong>教育課程編成届（学校が毎年教委に出す教育課程の届）に「活用の趣旨・内容・要件への適合」の記載を求める</strong>。計画訪問などで指導し、不適切なら是正</td><td>P38〜39</td></tr>
+<tr><td>公表</td><td>活用した編成の状況を、学校運営の基本方針とともに<strong>学校のWebサイトで公表</strong>。学校運営協議会がある学校は<strong>活用方針も含めて承認</strong>を受ける</td><td>P39・91</td></tr>
+<tr><td>運用</td><td>養護教諭・事務職員も含めた「チーム学校」で運用</td><td>P31</td></tr>
+</table></div>
+
+<h3>15%の根拠</h3>
+<ul>
+<li>今の授業時数特例校は10%まで。</li>
+<li>先行して取り組む研究開発学校68校の平均は、小124コマ（14%相当）・中126コマ（15%相当）。ほとんどが<strong>1コマ45分→40分</strong>などの短縮で時数を生み、特段の問題は出ていない<span class="pg">P36</span>。</li>
+<li>15%なら、裁量的な時間に70コマ使っても、上乗せ・新教科に小64・中55コマほどが残る<span class="pg">P36</span>。</li>
+</ul>
+<div class="tbl"><table>
+<tr><th>下げ幅</th><th class="n">10%</th><th class="n">11%</th><th class="n">12%</th><th class="n">13%</th><th class="n">14%</th><th class="n">15%</th></tr>
+<tr><td>小5で生まれるコマ</td><td class="n">93</td><td class="n">96</td><td class="n">105</td><td class="n">113</td><td class="n">123</td><td class="n">134</td></tr>
+<tr><td>中2で生まれるコマ</td><td class="n">82</td><td class="n">89</td><td class="n">100</td><td class="n">107</td><td class="n">114</td><td class="n">125</td></tr>
+</table></div>
+<p style="font-size:13px;color:var(--ink-3)">答申（案）P36の試算。新しい標準授業時数（案）が基準。</p>
+
+<h3>裁量的な時間の2つの枠</h3>
+<div class="box">
+<h4>学習枠（子供向けの教育プログラム）</h4>
+<p><strong>6つの要件</strong><span class="pg">P32</span>：①どの教科の内容にも当たらない、または1つの教科に当てはめにくい ②教科と重なるときは、教科で扱ったうえでの付け足し（発展・試行・個別の補充・縦割りなど） ③教育の目標の実現に特に役立つ ④学校教育目標・年間指導計画に基づく組織的な取組 ⑤発達の段階に合う ⑥転出入に配慮している</p>
+<p><strong>4つの類型と例</strong></p>
+<ul>
+<li>①個に応じた学習過程：マイ探究の深掘り、自己調整学習、個別指導・学習カウンセリング、下学年の学び直し</li>
+<li>②学習の素地：体験活動、企業との連携、言語能力・情報活用能力、認知機能の強化、学習方略・メタ認知（自分の考え方や学び方をふり返り、調整する力）</li>
+<li>③関係性の質：いじめ防止・安全教育、ソーシャルスキル（必要な子だけ対象にする形も可）</li>
+<li>④地域の特色：交流及び共同学習、地域の大人との探究、現代的な諸課題</li>
+</ul>
+<p>教科ごとの活用例も示されています。国語＝辞書を使った語彙プログラム、ビブリオバトル、複数の新聞を読み比べる学習<span class="pg">P145</span>／算数＝下の学年の学び直し、学習方略<span class="pg">P178</span>／理科＝発展的な観察・実験の体験プログラム<span class="pg">P194</span>／総合＝マイ探究の深掘り、縦割り<span class="pg">P339</span>／特活＝クラブの深掘り<span class="pg">P359</span>。</p>
+</div>
+<div class="box">
+<h4>研究・研修等枠（先生の組織的な研究・研修）</h4>
+<p><strong>3つの要件</strong><span class="pg">P33</span>：①学習改善・指導改善に直結する ②組織的・計画的 ③事前に計画し、管理職が実施状況を把握する</p>
+<p><strong>4つの類型</strong>：①教材研究・授業研究 ②学校が企画する研修（教委主催も含む） ③児童理解の情報共有・協議 ④地域・企業・他校種との連携（幼小・小中接続など）</p>
+<ul>
+<li><strong>学校・学年で同じ時間帯に行うのが基本</strong>（内容と勤務時間を把握できれば分けてもよい）。</li>
+<li>単なる打合せ・突発的な生徒指導の会議・事務連絡は対象外とする方向で<span class="tag t-tbd">検討</span>。</li>
+<li><strong>前提は、業務改善と日課の見直しで、勤務時間内に研修時間を確保すること</strong>。</li>
+</ul>
+</div>
+<div class="box">
+<h4>新しい教科をつくる場合の追加要件</h4>
+<p>学習枠の6要件に加えて、①目標・資質能力・指導と評価の計画が体系的 ②複数年度続ける ③指導要録に記録する ④設置者が確認する<span class="pg">P34</span>。</p>
+</div>
+
+<h3>そのほかの柔軟化</h3>
+<ul>
+<li><span class="tag t-new">変更</span><strong>1単位時間45分の規定を改める</strong>。施行規則の「一単位時間は四十五分」を、各学校が適切に定める趣旨に<span class="pg">P38</span>。</li>
+<li><span class="tag t-new">変更</span><strong>年間授業週数を「35週以上」から「40週を標準」に</strong>。「35週で割って週29コマ」という思い込みを解くため。総授業日数196日（40週）以上の学校は小約99%・中約98%<span class="pg">P38</span>。</li>
+<li><span class="tag t-new">変更</span>学年区分：学習指導要領で「◯学年相当」と書き、学年にとらわれない編成ができることを明確にする<span class="pg">P38</span>。</li>
+<li><span class="tag t-new">変更</span>特定の期間に集中して授業できることを解説で明確にする<span class="pg">P56</span>。</li>
+</ul>
+
+<h3>いつから使えるか</h3>
+<ul>
+<li>先行研究開発学校（国の指定で新しい教育課程を先に研究している学校）68校＋サキドリ研究校332校＝<strong>計400校</strong>が指定済み<span class="pg">P37</span>。</li>
+<li>サキドリ研究校は<strong>今年度中に追加募集、令和9年度に大幅に増やす</strong>（地方部も含めて）<span class="pg">P37</span>。</li>
+<li><strong>令和10年度から、現行の標準授業時数を基礎に制度を使える</strong>よう法令を改正する方向。2階部分（不登校・才能）も令和10年度から一体的に<span class="pg">P37</span>。</li>
+</ul>
+
+<h2 id="yohaku"><span class="no">5</span>「余白」の創出と週のコマ数</h2>
+<p>答申（案）のキーワードの1つが<strong>「余白」</strong>＝多様な子供たちの深い学びのための時間的なゆとりです。つくり方として、内容の精選、調整授業時数制度、教科書の精選、単元ベースの授業設計、週のコマ数の適正化・平準化、形骸化した取組の見直しを挙げています<span class="pg">P7</span>。</p>
+<h3>数字で見る現状</h3>
+<div class="tiles">
+<div class="tile"><div class="k">年1086コマ以上の学校（R7計画）</div><div class="v">小1.8%</div><div class="d">中2.5%。標準を週2コマ以上上回る水準。国の点検で大きく減ったが、今も平均で週1コマ程度多い<span class="pg">P54〜55</span></div></div>
+<div class="tile"><div class="k">週28コマ以下の学校（R7計画）</div><div class="v">小31.1%</div><div class="d">中10.4%<span class="pg">P55</span></div></div>
+<div class="tile"><div class="k">週29コマ以上の学校</div><div class="v">小 約70%</div><div class="d">中 約90%（概要資料）</div></div>
+</div>
+<h3>答申（案）が求めること</h3>
+<ul>
+<li><span class="tag t-fix">改訂を待たずに</span><strong>標準を大幅に上回る時数の見直しを徹底</strong>（1086コマ以上）。低学年の目安は、小1で956コマ以上（週28以上）、小2で1,016コマ以上（週29以上）、小3で1,051コマ以上（週30以上）を見直しの対象として令和7年の通知で示している<span class="pg">P55</span>。</li>
+<li><span class="tag t-fix">改訂を待たずに</span>40週で平準化して<strong>週29→28コマ</strong>に。編成の具体例は令和7年に国が提示済み。始業日の後ろ倒し、三連休をつくるなど休業日の工夫、人事異動の内示を早める好事例も紹介<span class="pg">P55</span>。</li>
+<li><span class="tag t-fix">次期学習指導要領で</span><strong>「週27コマの授業＋研究・研修等枠1コマ」を無理なく一般的にできる環境</strong>を整える。年度当初は少なく中盤以降は多く、のように週ごとにコマ数を変える運用もしやすくする<span class="pg">P56</span>。</li>
+<li>時数を上乗せしがちな「2つの懸念」（不測の事態、教科書が終わらない）は、裁量的な時間と教科書の精選で解消する。年度途中の時間割・時数計算の負担は校務支援システム・クラウド・AIで軽くする<span class="pg">P56</span>。</li>
+</ul>
+<h3>教科書の精選</h3>
+<ul>
+<li>「教科書<strong>を</strong>教える」網羅主義と、1時間ずつで考える「本時主義」から抜け出す<span class="pg">P57</span>。</li>
+<li><strong>調整授業時数制度で最大15%下げた時数でも、教科書の内容をおおむね扱えるように</strong>編纂する仕組みを、教科書検定調査審議会で具体的に検討する<span class="pg">P57</span>。</li>
+<li>教師用指導書で「必ず扱う内容／必要に応じて扱う内容」が分かるようにすることを教科書会社に求める案（算数・理科）<span class="pg">P177・193</span>。発展的内容やコラムには時数を配当しない（算数）<span class="pg">P59〜63</span>。</li>
+<li>内容の精選は「精選のための精選」ではなく<strong>「学力向上に資する精選」</strong><span class="pg">P58</span>。具体例は第11章の一覧へ。</li>
+</ul>
+
+<h2 id="kozo"><span class="no">6</span>学習指導要領そのものの書き方が変わる</h2>
+<p>今の学習指導要領には、①資質・能力の「深まり」が見えない、②3つの柱を一体で育てる姿が見えない、という課題があり、その結果「教科書を網羅して教える授業」「本時主義」から抜け出せていない、と答申（案）は指摘します<span class="pg">P12</span>。そこで<strong>構造化・表形式化・デジタル化</strong>を一体で進めます<span class="pg">P13</span>。</p>
+
+<h3>新しい用語</h3>
+<div class="tbl"><table>
+<tr><th>用語</th><th>意味</th><th>P</th></tr>
+<tr><td><strong>知識及び技能に関する統合的な理解</strong></td><td>個別の知識や技能が互いに関連付けられ、一般化されてまとまった理解になった状態。例（数学）：関数を使えば未知の状況を予測できる</td><td>P12</td></tr>
+<tr><td><strong>思考力、判断力、表現力等の総合的な発揮</strong></td><td>複雑な課題を解くために、個別の思考力・判断力・表現力等を組み合わせたり選んだりして働かせた状態。例：現実の事象を数式でモデル化し、未知の状況を予測して解決策を選ぶ</td><td>P12</td></tr>
+<tr><td>方向目標</td><td>上の2つの性格。「どこまで」という到達水準は示さない。個別の資質・能力（達成目標）とは区別して書く</td><td>P13</td></tr>
+<tr><td>表形式化</td><td>知・技（知識・技能）と思・判・表（思考・判断・表現）を並べた表で示す。「並列パターン」（社会・算数・理科・家庭など。知・技のまとまりごとに思・判・表を並べる）と「並行パターン」（国語・外国語・音楽・図工など。思・判・表の深まりを知・技が支える）。生活・道徳・総合・特活は独自の形</td><td>P16〜17</td></tr>
+<tr><td>◯学年相当</td><td>学年別の目標はつくらず、指導を想定する学年を「◯学年相当」と示す。単学年・2学年まとめ・記載なしを教科ごとに決める</td><td>P17</td></tr>
+<tr><td>デジタル学習指導要領</td><td>Webで提供し、検索・レイアウト変更・多様な形式での出力、生成AIが読めるデータ形式、学習指導要領コードから教材や全国学調の問題を探せる。保護者や地域も見られる</td><td>P20</td></tr>
+<tr><td>参考イメージ</td><td>構造化を生かした単元・授業づくりの例を教科ごとに示す。毎回つくることは想定せず、現場を縛らない</td><td>P21</td></tr>
+<tr><td>確かな知識</td><td>主要な概念を理解し、ほかの学習や生活でも使える知識。体験と結びついた（記号接地した）知識</td><td>P8</td></tr>
+<tr><td>余白</td><td>多様な子供たちの深い学びを実現するための時間的なゆとり</td><td>P7</td></tr>
+</table></div>
+<ul>
+<li><span class="tag t-fix">言い切り</span>構造化は<strong>内容を新しく足すものではなく、精選につながる</strong>もの<span class="pg">P13</span>。</li>
+<li><span class="tag t-fix">言い切り</span>審議の途中で使った「高次の資質・能力」という言葉は、次期学習指導要領では使わない<span class="pg">P14</span>。</li>
+<li><span class="tag t-fix">言い切り</span>「習っていない漢字は使ってはいけない」のような<strong>誤った学年の縛り</strong>が起きていることを本文が名指しし、相当学年以外で編成するときの留意点（系統性、機会均等、転出入）を総則に書く<span class="pg">P17</span>。</li>
+</ul>
+
+<h3>「学びに向かう力、人間性等」を4つの要素に整理</h3>
+<p>今は項目が羅列されて分かりにくく、「粘り強さ」と「自己調整」の2側面だけに狭く受け取られている、という反省から、4要素に整理します<span class="pg">P15</span>。</p>
+<div class="tbl"><table>
+<tr><th></th><th>要素</th><th>評価での扱い</th></tr>
+<tr><td rowspan="3">態度（学習の中で表に出やすい）</td><td>① 初発の思考や行動を起こす力・好奇心</td><td rowspan="3">「学びに向かう力の3要素」。思考・判断・表現の過程で見取り、特に表れたら「◯」</td></tr>
+<tr><td>② 学びの主体的な調整</td></tr>
+<tr><td>③ 他者との対話や協働</td></tr>
+<tr><td>情意・感性（表に出にくい）</td><td>④ 学びを方向付ける人間性</td><td>総合所見欄などの個人内評価（その子自身の伸びやよさを見る評価）</td></tr>
+</table></div>
+
+<h3>そのほかの整理</h3>
+<ul>
+<li><strong>見方・考え方</strong>：役割を「学ぶ本質的な意義」に絞り、教科の本質を外していないか確かめる「灯台」とする。解説ではなく<strong>学習指導要領本体の、目標のすぐ下の別欄</strong>に、「扱う対象」「物事を捉える視点」「考え方」の3要素で書く<span class="pg">P22</span>。</li>
+<li><strong>学習の基盤となる資質・能力</strong>：3つ（言語能力・情報活用能力・問題発見解決能力）から<strong>言語能力と情報活用能力の2つに絞る</strong>。問題発見・解決能力は教育課程全体で育てる<span class="pg">P23</span>。</li>
+<li><strong>デジタル学習基盤</strong>：今の記述は「5人に1台」の時代のもの。<strong>端末が常に使えることを前提</strong>に書き直す。端末は学習ツールであり、合理的配慮の基盤でもある<span class="pg">P24〜25</span>。</li>
+<li><strong>個に応じた学習過程の充実</strong>：総則の「個に応じた指導の充実」を発展させて新しい項目に。教師主語と学習者主語の2つの視点。認知心理学・学習科学に基づく学習方略、心理的安全性（失敗や質問をしても責められないと思える安心感）、アンコンシャスバイアス（本人も気づかない思い込み）への注意も書く<span class="pg">P26〜27</span>。</li>
+<li><strong>外化と内化</strong>：書く・話す・作るなどの「外化」を重視。AIで学習過程を省く「認知的オフロード」のやり過ぎに注意<span class="pg">P27</span>。</li>
+<li><strong>AI要約のコピペ</strong>への指導が不十分と指摘。口頭試問、テスト中のブラウザ制限などを例示<span class="pg">P25</span>。</li>
+<li><strong>宿題</strong>：一律の宿題から少しずつ離れ、家庭学習の内容・方法を子供が決められる方向へ段階的に（家庭環境の差に配慮）<span class="pg">P9</span>。</li>
+</ul>
+
+<h2 id="hyoka"><span class="no">7</span>学習評価 ― いちばん大きく変わるところ</h2>
+<div class="chg"><strong>結論</strong>：観点は3つのまま。ただし3つ目の「主体的に学習に取り組む態度」は、教科ごとにABCを付けて評定に入れる運用を<strong>やめる</strong>。代わりに、<strong>総合所見欄での個人内評価</strong>と、<strong>思考・判断・表現の観点別評価に付ける「◯」</strong>の組み合わせにする<span class="pg">P65</span>。</div>
+
+<h3>なぜ変えるのか（今の課題）<span class="pg">P64〜65</span></h3>
+<ul>
+<li>評価のほとんどが評定のために行われ、形成的評価と総括的評価が分かれていない。</li>
+<li>学期ごとに評定を確定して後から変えない学校が多い。通知表づくりの負担が大きいのに、学び直す動機になりにくい。</li>
+<li>「粘り強さ」が<strong>ノートの提出回数や締切を守るか</strong>という形式的な「勤勉さ」の評価になっている。「自己調整」は振り返りで見るが負担が大きく、子供は教師が期待する表現を気にしすぎる。</li>
+<li>毎時間、複数の観点で記録を残す「本時主義」の評価で、形成的評価の余白がない。</li>
+<li>小学校では、知・技も思・判・表も<strong>市販の単元テストで評価する例が多い</strong>。</li>
+<li>国の参考資料が評価を「文書づくりの手順」として示し、事務負担と受け止められている。</li>
+</ul>
+
+<h3>新旧の比較</h3>
+<div class="tbl"><table>
+<tr><th>観点</th><th>現行</th><th>答申（案）</th></tr>
+<tr><td>知識・技能</td><td>目標準拠評価（目標にどこまで届いたかでABCを付ける評価）→評定</td><td>変わらず目標準拠評価（ABC）→評定</td></tr>
+<tr><td>思考・判断・表現</td><td>目標準拠評価（ABC）→評定</td><td>目標準拠評価（ABC）→評定。<strong>学びに向かう力の3要素が継続的に見られたら「◯」を付記</strong>（例：B◯）</td></tr>
+<tr><td>主体的に学習に取り組む態度</td><td>目標準拠評価（ABC）→評定</td><td><strong>評定しない</strong>。総合所見欄などで個人内評価。名称は「学びに向かう力・人間性」などとすることが<span class="tag t-tbd">考えられる</span></td></tr>
+<tr><td>評定</td><td>小学校3段階、中学・高校5段階</td><td>概要資料の図は「小学校3段階、中学校・高校5段階」。本文に段階数を変える記述はない</td></tr>
+</table></div>
+
+<h3>「◯」の付け方<span class="pg">P66〜69</span></h3>
+<ul>
+<li><strong>国が教科ごとに「見取る姿」を示す</strong>。各教科の目標から3要素を抜き出し、一定の学年のまとまりごとに示すことが<span class="tag t-tbd">考えられる</span>（毎学年とは限らない）。<strong>単元ごとの見取る姿は示さず、単元ごとに◯を付けることも求めない</strong>。</li>
+<li>例（中学校数学）：知的好奇心をもって問題を見いだす／数学的な根拠に基づいて協働する／過程を振り返って改善しようとする。</li>
+<li>学校独自の着眼点づくりを一律には求めない。国のものを「そのまま使える」形で作る。子供向けの言葉に直すことはできる。</li>
+<li>判断は、特定の場面・課題ではなく、<strong>評価期間の思・判・表の学習過程全体を通じた「継続的な発揮」</strong>で見る。行動が少しずつ増え、いろいろな場面で安定して表れる状態。子供の特性で表れ方が違うことに注意。</li>
+<li>規準を立てて「達成したら◯」という方式にはしない（ABCが◯あり・なしに変わるだけで、材料集めが残るため）。</li>
+<li>◯は総括的評価の性格が弱く、形成的評価の性格もあわせ持つ。</li>
+<li><strong>してはいけないこと</strong>：全教科・大多数で◯を取ること自体を目的にする／姿が見られないのに、やる気を出させるためだけに◯を付ける。</li>
+<li>「評価しなくてよくなった」「軽視してよい」と誤解されないよう趣旨を周知する。</li>
+</ul>
+
+<h3>「◯」と評定の関係<span class="pg">P69</span></h3>
+<p>◯は独立した観点としては評定に影響しません。思・判・表の観点別評価の中で一体的に考慮され、その結果として評定に影響する、という整理です。例（5段階の評定の場合）：知・技A／思・判・表Bなら評定4か5。「B◯」なら5と判断することもあり得るが、自動的に1段上がるわけではない。決め方は教育委員会の方針と教師の専門的判断によります。小学校の3段階の評定での具体的な扱いは、本文に例示がありません。</p>
+
+<h3>評価の手順がシンプルになる<span class="pg">P71〜73</span></h3>
+<ul>
+<li><span class="tag t-cut">やめる</span>学校が「内容のまとまりごとの評価規準」を作ること。<strong>国が例を示す</strong>。</li>
+<li><span class="tag t-cut">やめる</span>「指導と評価の計画」という文書を作ることを手順として示すこと。「構想」として示す。</li>
+<li><span class="tag t-new">新</span><strong>単元の目標をそのまま単元の評価規準にする</strong>。規準を作るのは知・技と思・判・表だけ。</li>
+<li><span class="tag t-new">新</span>3つを一体で構想する：①育てたい資質・能力 → ②それが表れたかを見る<strong>評価課題</strong> → ③評価課題に向けた学習過程。この考え方は評価の参考資料を待たず、<strong>告示とともに国が示す</strong>。</li>
+<li>新しい流れ（6段階）：目標・評価規準の設定 → 評価課題のデザイン → 学習過程のデザイン → 形成的評価の計画的な実施 → 授業 → 総括的評価（観点別評価・評定）。</li>
+</ul>
+
+<h3>総括的評価の頻度と形成的評価<span class="pg">P72</span></h3>
+<p style="font-size:14px;color:var(--ink-2)">形成的評価＝学習の途中で見取って、子供の学び方の調整に生かす評価。総括的評価＝単元末・学期末・学年末に成績としてまとめる評価。</p>
+<ul>
+<li><span class="tag t-fix">方針</span><strong>評定への総括は学年末だけにできることを明確に示す</strong>方針（解説等でこれから示す）。その場合、学期中は形成的評価を中心にする。</li>
+<li>形成的評価＝一人一人の「目標と現在地の差」を見取り、学習の調整を促すこと。新しい取組ではなく、教師の専門性の中核と位置付ける。</li>
+<li>思・判・表は、ペーパーテストに偏った評価から抜け出し、論述・レポート・口頭試問・プレゼン・作品など、自分で学びを調整する課題を重視<span class="pg">P66</span>。</li>
+</ul>
+
+<h3>「統合的な理解・総合的な発揮」は評価するのか<span class="pg">P14・70</span></h3>
+<p><strong>当面、それだけを取り出して規準をつくり、直接評価することは求めません</strong>（抽象的な暗記を問う課題になる、到達水準がない、二重評価の負担、など）。ただし「A（十分満足できる）」を判断するときに踏まえたり、パフォーマンス課題（学んだ知識や技能を、実際の場面に近い課題で使わせて見る課題）に使ったりすることは十分考えられる、としています。</p>
+
+<h3>教科等ごとの評価の扱い</h3>
+<div class="tbl"><table>
+<tr><th>教科等</th><th>評価の要点</th><th>P</th></tr>
+<tr><td>国語</td><td>思・判・表は途中は形成的、単元の成果物で総括。知・技の「運用」の事項は複数単元を経て総括、「教養」の事項は単元末・学期末</td><td>P146</td></tr>
+<tr><td>社会・家庭・生活</td><td>学びに向かう力の3要素を思・判・表の過程で個人内評価として見取り、継続的に表れたら思・判・表に「◯」</td><td>P165・214・237</td></tr>
+<tr><td>算数・外国語</td><td>国が評価規準例を示し、学校が作る必要はなくなる。単元の目標＝単元の評価規準</td><td>P183・289</td></tr>
+<tr><td>音楽・図工</td><td>題材ごとに全観点を記録する前提をやめ、<strong>複数の題材・区分をまとめて総括してよい</strong>。思・判・表は作品だけでなく過程で</td><td>P224〜225</td></tr>
+<tr><td>体育</td><td>技能の優劣で評価しない。公正・協力などは「運動との関わり方」として知・技側へ。態度主義の評価にならないイメージを検討中</td><td>P277〜278</td></tr>
+<tr><td>道徳</td><td><strong>変わらない</strong>（記述式・大くくり・個人内評価・入試に使わない）</td><td>P312</td></tr>
+<tr><td>総合</td><td>文章で端的に書く基本は維持。細かな評価場面・過度な材料集めを求めない。単元の評価規準は「3観点×10要素」から5要素程度の視点例へ</td><td>P337・339</td></tr>
+<tr><td>特別活動</td><td>目標準拠評価をやめ、学びに向かう力を一体として個人内評価。<strong>成長が特に顕著な場合に「◯」</strong></td><td>P365</td></tr>
+</table></div>
+
+<h3>学校に示される時期</h3>
+<p><span class="tag t-fix">言い切り</span>「見取る姿」と運用方法（◯の付け方の実践例を含む）は、改訂後すぐに検討を始め、国立教育政策研究所（国研）の参考資料も含めて<strong>小中学校には令和10年度末までに確実に周知</strong>する<span class="pg">P67</span>。指導要録・通知表の様式の具体的な変更は、答申（案）本文には書かれていません。</p>
+
+<h2 id="joho"><span class="no">8</span>情報の領域と「総合的な探究の時間」</h2>
+<div class="chg">小学校の総合は<strong>「総合的な探究の時間」</strong>に名称が変わり、<strong>「探究の領域」と「情報の領域」の2つ</strong>で構成される。情報の領域は小3〜6年。中学校には「情報・技術科」ができ、家庭科は独立した教科になる<span class="pg">P76・79・332・347</span>。</div>
+
+<h3>情報活用能力の3つの要素<span class="pg">P75・241〜242</span></h3>
+<div class="tbl"><table>
+<tr><th>要素</th><th>中身</th><th>小学校で目指す姿</th></tr>
+<tr><td>① 活用（中核）</td><td>情報技術を使って探究的に課題を解決し、価値をつくる</td><td>必要な情報を集めて整理し、分かりやすく表しながら身近な課題を解決できる</td></tr>
+<tr><td>② 適切な取扱い</td><td>情報モラル、メディアリテラシー（報道機関の特徴や役割の理解を含む）、セキュリティ、個人情報・著作権、AIの適切な利用</td><td>特性やリスクを理解し、ルール・マナーを守って安全に使える</td></tr>
+<tr><td>③ 特性の理解</td><td>情報とコンピュータ、AI、アルゴリズム・プログラミング、デザイン、データ、メディア、社会的役割</td><td>基本的な仕組みを理解し、考えた手順をもとに解決策を考えて表せる</td></tr>
+</table></div>
+<p>②と③は、①を発揮するための要素と位置付けられています。情報活用能力は「情報技術の活用」に絞り、技術を使わない「情報の活用」は引き続き各教科で育てます<span class="pg">P243</span>。</p>
+
+<h3>小学校「情報の領域」の中身</h3>
+<ul>
+<li><strong>時数</strong>：小3・4は各30コマ、小5・6は各35コマ（案）<span class="pg">P80・82</span>。</li>
+<li><strong>2種類の学び方</strong><span class="pg">P244・255・333</span>
+<ul>
+<li><strong>ミニ探究ユニット</strong>：探究の流れの中で情報活用能力を学ぶ小単元。例：デジタルの良い面・悪い面を踏まえた「マイルール」づくり、プログラムでオリジナルロボットを動かす、生成AIの特性やリスクを踏まえた作品づくり。</li>
+<li><strong>情報ブロック</strong>：探究に入れにくい基礎を学ぶ小さなまとまり（タイピング、操作など）。</li>
+</ul></li>
+<li><strong>学年の系統の例</strong>（「受け取る情報の特徴」）<span class="pg">P255</span>：3年＝情報の特徴と偽・誤情報／4年＝発信・再構成の体験を通じて、AIの出力も含めて鵜呑みにしない姿勢／5・6年＝SNSの特性、エコーチェンバー（似た意見ばかりが響き合う状態）、フィルターバブル（好みに合う情報ばかり表示される状態）を踏まえて多角的に判断。</li>
+<li><strong>長時間利用の影響</strong>や、AIが認知や行動に与えるリスクも扱う<span class="pg">P76</span>。</li>
+<li><strong>プログラミング的思考の意味を広げる</strong>：課題を考え、AIへの指示やプログラミングで解決策を形にし、論理的・批判的に評価・改善し、責任をもって使うまで<span class="pg">P253</span>。</li>
+<li><strong>各教科から情報の領域へまとめるもの</strong>：タイピング（小3国語のローマ字入力は情報の領域が中心に。ローマ字自体は小3国語に残る）、映像メディアの操作、グラフの作り方、データ分析の方法。移す候補として、プログラミング、データ活用、産業と情報の関わり（小5社会）、情報機器と健康の関わり<span class="pg">P144・261</span>。どの教科のどこを移すかは<span class="tag t-tbd">これから整理</span>。</li>
+<li><strong>指導計画の工夫</strong>：1学期にまとめて置く案も示す。柔軟に組んでよい<span class="pg">P333</span>。</li>
+<li><strong>低学年</strong>：情報の領域は置かない。各教科の中で文字入力、写真・動画の撮影、録音、ID・パスワードの管理、正しい姿勢、許可なく人を撮らないことなどを学ぶ<span class="pg">P255</span>。</li>
+<li><strong>誰が教えるか</strong>：答申（案）本文に明記なし。国が<strong>授業動画を含む教材</strong>を作り少なくとも年1回更新、<strong>小学校向けの研修コンテンツを令和9年度末までに作り全担当教員に研修</strong>、複数校指導・遠隔授業・外部人材の活用、3Dプリンター等の整備を示す<span class="pg">P77・265〜266</span>。</li>
+<li>生成AIのガイドラインは令和8年度中に改定<span class="pg">P266</span>。</li>
+</ul>
+<div class="note">情報の領域は「情報技術を学ぶこと自体が総合の目的」と誤解されないよう、探究の領域と各教科を<strong>基盤として支える</strong>ものと位置付けられています<span class="pg">P244・332</span>。</div>
+
+<h3>総合的な探究の時間（探究の領域）で変わること</h3>
+<div class="tbl"><table>
+<tr><th>項目</th><th>答申（案）の中身</th><th>P</th></tr>
+<tr><td>名称</td><td>小中も「総合的な探究の時間」。小学校から高校まで同じ名称に</td><td>P79・347</td></tr>
+<tr><td>探究の定義</td><td>実社会・実生活から見いだした自分の興味・関心や問題意識をもとに課題を立て、試行錯誤しながら新しい価値（自分にとっての新しい意味も含む）をつくり続けるプロセス</td><td>P325</td></tr>
+<tr><td>探究の「質」</td><td>3つの視点で整理。<strong>課題の質</strong>（自分・他者・社会にとっての意味）／<strong>プロセスの質</strong>（知識や方略の活用、自己調整、協働）／<strong>成果の質</strong>（新しい意味や意欲、他者・社会への価値）。今の「高度化・自律化」7要素は置き換え</td><td>P325</td></tr>
+<tr><td>テーマ探究とマイ探究</td><td>テーマ探究＝教師が起点の共通テーマで興味を「広げる」。マイ探究＝個人が起点で興味を「深める」。小中は発達段階に応じて組み合わせる。1年1テーマでなく複数テーマ・並行も可</td><td>P326〜327</td></tr>
+<tr><td>研究系・行動系・創作系</td><td>探究の形を3つ示す。仮説を検証する研究系だけでなく、地域の課題に行動を起こす行動系、作品やアプリを作る<strong>創作系</strong>も</td><td>P328</td></tr>
+<tr><td>探究のプロセス</td><td>課題の設定→情報の収集→整理・分析→まとめ・表現は典型例にすぎず、たどること自体を目的にしない。「振り返り」はプロセスに位置付けない</td><td>P328</td></tr>
+<tr><td>探究と探究的な学び</td><td>課題・プロセス・成果の全部に子供の裁量があるもの＝探究。小中でも取り入れる</td><td>P329</td></tr>
+<tr><td>節目の探究</td><td>最終学年などに節目の探究（例：小6の卒業研究）を置くことが「望ましい」</td><td>P329</td></tr>
+<tr><td>外化</td><td>論述・レポート・プレゼン・作品制作などの機会を学習指導要領に明記</td><td>P327</td></tr>
+<tr><td>考えるための技法</td><td>10個を並べただけの形をやめ、「発散」と「収束」で分類</td><td>P342</td></tr>
+<tr><td>全体計画</td><td>育てたい資質・能力を簡潔に。学習活動・指導方法・体制・評価は単元計画に書けばよく、全体計画への記載は必須にしない</td><td>P339</td></tr>
+<tr><td>評価</td><td>単元の評価規準は「3観点×10要素」から5要素程度の視点例へ。過度な材料集めを求めない</td><td>P337・339</td></tr>
+<tr><td>行事の代替</td><td>儀式的行事、文化的・健康安全・体育的行事の準備は原則代替しない（学習発表会は除く）。遠足・集団宿泊・勤労生産奉仕は、探究として成り立つ部分だけ代替できる</td><td>P340</td></tr>
+<tr><td>AI</td><td>「偽の熟達」（一見高度な探究に見えても、実際には力が育っていないこと）に注意。一次情報の検証、試行錯誤の履歴、口頭での説明、現場体験を重視。詳細はガイドラインで</td><td>P334</td></tr>
+<tr><td>地域との連携</td><td>総合は教育課程の「出島」（教科の間や学校と社会の壁をこえて交流する窓口）。外部の関わり方を「出会い・伴走・協働」の3層で示す。依頼のマナー（下調べしてから頼む）も</td><td>P342〜346</td></tr>
+</table></div>
+
+<h2 id="sosoku"><span class="no">9</span>総則・特別支援教育・不登校・特異な才能</h2>
+<h3>総則の構成が3か所変わる<span class="pg">P98</span></h3>
+<ol>
+<li><strong>「授業時数に関する共通的事項」を独立した項目にする</strong>（調整授業時数制度の運用を含む）。</li>
+<li><strong>「個に応じた学習過程の充実」の項目を新しく立てる</strong>（今は自己調整などと個に応じた指導が別の場所に分かれている）。</li>
+<li><strong>「特別な配慮を必要とする児童への指導」を、教育課程の実施の項目から「編成」の項目へ移す</strong>。1階と2階を合わせて1つの教育課程だと示すため。</li>
+</ol>
+<p>「6つの問い」に沿った章立ては原則として引き継ぎ、長い文や重複を整理して小見出しを付ける（スリム化）。</p>
+<h3>総則で変わるそのほかの点</h3>
+<ul>
+<li><strong>学級経営</strong>：目指すのは「学級全体のウェルビーイング」（心も体も満たされ、よい状態でいること）。生活面に加え、柔軟な教育課程のもとで学びを支える「学びの面」も書く。チーム学年経営も効果的<span class="pg">P99</span>。</li>
+<li><strong>生徒指導</strong>：発達支持的生徒指導（問題が起きる前から、すべての子の成長を日常的に支える生徒指導）を踏まえ、特別活動を「要」とする<span class="pg">P99</span>。</li>
+<li><strong>キャリア・パスポート</strong>：国の<strong>例示資料を廃止</strong>。蓄積はクラウドでの個人管理が基本で、<strong>学校間の引継ぎは求めない</strong><span class="pg">P99・362〜363</span>。</li>
+<li><strong>外国人児童生徒</strong>：日本語の補充にとどめず教育課程全体で資質・能力を育てる。指導のガイドラインは令和8年度中に策定予定<span class="pg">P100〜102</span>。</li>
+<li><strong>幼小接続</strong>：「架け橋期」（5歳児から小1までの2年間）の「架け橋期のカリキュラム」を<strong>5歳児のカリキュラムと小1のスタートカリキュラムの総称</strong>と位置付ける。スタートカリキュラムは入学当初だけでなく<strong>年間を見通したもの</strong>に。対象時期は学校の実態で柔軟に。国が多様なモデルを示す<span class="pg">P103・116・210</span>。</li>
+<li><strong>家庭・地域との連携</strong>：「地域の人々」に加え、大学・研究機関・企業・NPOとの協働を位置付ける<span class="pg">P103〜104</span>。</li>
+<li><strong>部活動・地域クラブ活動</strong>：両方を書く。地域クラブ活動の位置付けと学校との連携を新しく書く<span class="pg">P105</span>。</li>
+<li><strong>多様な見解のある事柄</strong>：偏った扱いをしない留意を、社会科だけでなく総則の共通事項として示す<span class="pg">P105</span>。</li>
+<li><strong>カリキュラム・マネジメント（カリマネ）</strong>：「教科等横断＝単元配列表づくり」が目的化している反省から、<strong>「カリマネの3ステップ」</strong>に作り直す。Ⅰねらいの明確化 → Ⅱ編成・実施・調整と環境整備（時数・日課・単元配列、年度途中の変更も可、形骸化した取組の見直し）→ Ⅲ評価・改善（カリマネのためだけの調査は必須でない）。<strong>調整授業時数制度で自校の課題を解決することをカリマネの中核</strong>に置く<span class="pg">P87〜89</span>。</li>
+</ul>
+
+<h3>特別支援教育</h3>
+<ul>
+<li><strong>重層的な指導・支援</strong>：①通常の学級での多様性を前提にした授業・学級づくり → ②校内委員会による組織的・個別の支援 → ③通級 → ④特別支援学級、の順で学びの場を考える。国は<strong>校内委員会の位置付けと役割</strong>を明確にする<span class="pg">P120</span>。</li>
+<li><strong>合理的配慮</strong>：「意思の表明 → 建設的対話による合意形成 → 過重な負担のない範囲で提供」の流れを<strong>総則に</strong>位置付ける。1人1台端末を基礎的環境整備として総則に明記。配慮の内容は個別の教育支援計画に書き、学校間で引き継ぐ<span class="pg">P121</span>。</li>
+<li><strong>通級による指導</strong>：自立活動を取り入れることを明確に。特例として、①自立活動を行ったうえで必要な場合に<strong>教科の指導を行える</strong>、②本人・保護者と合意のうえ<strong>教科等の目標・内容の一部を障害の状態に応じたものに替えられる</strong>（いずれも設置者の定めによる）。小中の授業時数の下限は定めない方向<span class="pg">P122</span>。</li>
+<li><strong>特別支援学級</strong>：調整授業時数制度を適用。必要な配慮のないまま大半の時間を通常の学級で過ごしている場合は<strong>学びの場の変更を検討</strong><span class="pg">P123〜124</span>。</li>
+<li>個別の指導計画は、ほかの計画との重複を除いて精選し、負担を軽くする<span class="pg">P120</span>。</li>
+<li>特別支援学校：自立活動の内容を表形式に。全項目を扱う必要はないと明確に<span class="pg">P125〜128</span>。</li>
+</ul>
+
+<h3>新設：不登校児童生徒の特別の教育課程<span class="pg">P371〜388</span></h3>
+<div class="tbl"><table>
+<tr><th>項目</th><th>中身</th></tr>
+<tr><td>対象</td><td>当面は義務教育段階。校内・校外の教育支援センターに通い、学びに向かおうとしている子（休養を優先すべき時期を除く）。欠席が続きがちで不登校になる可能性が高い子も対象になり得る</td></tr>
+<tr><td>手続き</td><td>状態の把握 → 学習方針の検討 → 本人・保護者の意向確認。指導計画は<strong>校長の承認を得て教育委員会へ届け出</strong>。年度途中に始めたり終えたりできる。一部の教科だけでもよい</td></tr>
+<tr><td>授業時数</td><td>一律に決めず、<strong>校長が柔軟に設定</strong>。計画段階で<strong>標準を下回る時数</strong>を設定でき、途中で調整してよい</td></tr>
+<tr><td>個別の指導計画</td><td>本人も作成に関わる。項目＝学びで意識したい視点／教育内容（順序含む）／目標・ねらい／指導方法（期間・教材）／授業時数／振り返り（本人の言葉で）／フィードバック（励まし中心）。国が「2階シート（仮称）」として様式を示す</td></tr>
+<tr><td>評価</td><td>最終的な評価は学校。A：在籍学年と同じ評価／B：在籍学年の一部や下学年の規準で評価し<strong>評定に「※」</strong>（例「4※」）／C：個人内評価を記述し<strong>評定欄は「※」のみ</strong>（「1」や「－」にしない）。指導要録は計画の写しの添付で記入に替えられる</td></tr>
+<tr><td>指導者</td><td>条件付きで教員免許のない指導員も指導できる（担任が管理、定期的な教師との面談、研修）</td></tr>
+<tr><td>開始</td><td><strong>令和10年度から先行実施</strong>できるようにする。手引き・研修動画を作る</td></tr>
+</table></div>
+
+<h3>新設：特定分野に特異な才能のある児童生徒の特別の教育課程<span class="pg">P390〜404</span></h3>
+<ul>
+<li>まず通常の教育課程（裁量的な時間を含む）で支援し、それで足りない子だけが対象。<strong>当分の間は少ない事例から</strong>段階的に。</li>
+<li><strong>在籍学年のまま</strong>の「部分早修」（一部の教科だけ上の学年・学校段階の内容を先に学ぶ）と「拡充」（学びを広げ深める）が基本。飛び級は対象外。才能を定義で線引きしたり、ラベルを貼ったりしない。心理検査は必須ではない。</li>
+<li>相当する教科等（総合の一部・全部、各教科の一部・全部）の内容と時数を<strong>実施しないことができる</strong>。代わりに上の学校段階の内容、大学教員の支援を受けたマイ探究、大学の科目受講など。入試対策を助長しないことが前提。</li>
+<li>移動時間を含めて出席扱いが基本（最終判断は教委）。評価は相当教科の評価規準で観点別評価・評定。<strong>指導要録本体には特例の実施を書かない</strong>。</li>
+<li>令和10年度から先行実施できるようにする。</li>
+</ul>
+
+<h2 id="kyoka"><span class="no">10</span>教科等ごとの変更点（小学校を中心に）</h2>
+<p>答申（案）第2部第2章（P130〜368）の要点です。<span class="tag t-fix">確定的</span>は本文が「〜とする」「〜すべき」と書いているもの、<span class="tag t-tbd">未確定</span>は「検討」「考えられる」にとどまるものです。どの教科も、統合的な理解・総合的な発揮の具体的な文案は別添資料にあり、告示に向けて文部科学省が引き続き検討します。</p>
+
+<div class="subj"><h3 id="k-kokugo">国語</h3>
+<div class="chg">単元を<strong>「話や文章の機能」</strong>でつなぎ、読む・書く・話すを関連させて学ぶ教科に組み直す。知識・技能は「運用しながら深める事項」と「教養として深める事項」の2つに。</div>
+<ul>
+<li><strong>課題</strong>：話す・書く・読むが別々の学習と受け取られ、文章の種類ごとに細切れの指導。短い単元で総括評価まで済ませ、形成的評価が回らない。検索結果のAI要約をそのままコピペ<span class="pg">P132〜133</span>。</li>
+<li><span class="tag t-fix">確定的</span><strong>「話や文章の機能」</strong>で思・判・表の指導事項を整理し直す。本文に出ている名称（一部）：「事柄の整理と理解」「主張の構築と吟味」「思いや経験の表出と想像」「考えの共有と深化」。例：「論説を読む」「意見文を書く」「提案のスピーチ」を「主張の構築と吟味」でつなぐ<span class="pg">P135・138</span>。</li>
+<li>学習過程を簡素に。話す・書く＝考えの形成／表現・推敲。聞く・読む＝構造と内容の理解・解釈／考えの形成<span class="pg">P138</span>。</li>
+<li>見方・考え方は「自他の言葉」を対象に、意味や働き・使い方に着目し、多様な立場を理解してよりよく伝え合うこと<span class="pg">P136</span>。</li>
+<li><span class="tag t-new">充実</span>事実と意見の区別、情報の信頼性・妥当性の吟味を系統的に。文脈の中で使う語彙。読書のきっかけづくり（学校司書との連携）<span class="pg">P140</span>。</li>
+<li><span class="tag t-cut">精選</span>「漢字の読み書き」と「偏やつくり・由来」を1つの事項に統合。過程別の細かい事項と言語活動例を、機能ごとの事項にまとめる<span class="pg">P142</span>。</li>
+<li>教科書は<strong>「基幹教材」と「関連教材」</strong>に分け、時数を調整するときは関連教材の扱いで加減<span class="pg">P143</span>。</li>
+<li><strong>ローマ字は小3国語のまま</strong>。ローマ字入力のタイピングは情報の領域が中心<span class="pg">P144</span>。</li>
+<li><strong>書写</strong>：小学校では手書きを丁寧に指導。書くことが難しい子には代わりの手段を用意<span class="pg">P145</span>。</li>
+<li>生成AIは授業のねらいに合うときだけ。要約や最初の考えを書くことが目的の単元では不用意に使わない<span class="pg">P144</span>。</li>
+<li>教科をまたいで課題になる語句を3種類（日常語／教科で意味が違う語／教科特有の語）に整理<span class="pg">P144</span>。</li>
+</ul></div>
+
+<div class="subj"><h3 id="k-shakai">社会</h3>
+<div class="chg">用語の暗記から、場面を越えて使える<strong>「概念」の理解</strong>へ。<strong>6年の歴史は通史として網羅しない</strong>と明記。主権者教育と情報の妥当性の確認を強める。</div>
+<ul>
+<li><strong>課題</strong>：断片的な知識が中心の授業（背景に教科書の分量と入試）。10代の投票率43.45%。ICTが資料提示と自由検索どまり<span class="pg">P148〜150</span>。</li>
+<li>見方・考え方の対象を「社会的事象や言説」に。思考力に「自らの考えを批判的に捉え直す力」を加える<span class="pg">P152〜153</span>。</li>
+<li><span class="tag t-cut">精選</span>3年「地域に見られる生産や販売の仕事」は<strong>どちらかに重点</strong>／4年「県内の特色ある地域」は<strong>地場産業か資源の保護・活用のいずれか</strong>／5年「産業と情報との関わり」の情報の特性は情報の領域へ／6年「歴史上の主な事象」は<strong>通史として網羅しない</strong><span class="pg">P157</span>。</li>
+<li><span class="tag t-new">充実</span>国際情勢、防災・環境、生成AIの社会への影響、食料安全保障、金融経済、自衛隊、領土、経済安全保障、拉致問題、アイヌ、こども基本法・障害者差別解消法、旧優生保護法・ハンセン病など（学年は未記載）<span class="pg">P160</span>。</li>
+<li><strong>主権者教育</strong>：模擬選挙・模擬議会、選挙管理委員会との連携、児童会と連携<span class="pg">P161〜162</span>。</li>
+<li>「教科書等における用語等の精選方針（仮称）」を令和9年秋までに<span class="pg">P158〜159</span>。</li>
+</ul></div>
+
+<div class="subj"><h3 id="k-sansu">算数</h3>
+<div class="chg">割合・比・分数など定着に課題のある内容の配列を改善。<strong>4年「億・兆」は3年「万」の学習へ統合</strong>、「起こり得る場合」は中学の確率へ。小4で小数と分数の関係に触れる。</div>
+<ul>
+<li><strong>課題</strong>：学年が上がるほど「楽しい」が減る。割合・比・分数が定着していない子が相当数。単元テストだけでまとめの確認や学び直しが少ない（小学校で特に）<span class="pg">P167〜169</span>。</li>
+<li>領域を「分野」に統一し、小学校〜数学Ⅰを6分野で整理：数と式／図形／変化と関係／データと確からしさ／論証／社会を読み解く数学<span class="pg">P171</span>。</li>
+<li><span class="tag t-cut">精選・移行</span>4年「億・兆」→3年「万（万・十万・百万・千万）」の学習へ統合／小学校「起こり得る場合」→中学校の確率で統一的に／中学校のヒストグラムの一部→小学校の柱状グラフの学習へ／正多角形でのプログラミングを必須にしない／<strong>小5は過密なので他学年への振り分けも含めて重点的に精選</strong>／a・haと帯分数は換算練習より概念理解を中心に<span class="pg">P59〜63</span>。</li>
+<li><span class="tag t-new">充実</span>分数概念のため、<strong>小4「小数とその表し方や計算」で小数と分数の関係（例：0.2と1/5）に触れる</strong>（概要資料）。論理的に説明する活動を充実<span class="pg">P175</span>。</li>
+<li>英語表記を「Arithmetic」から「Mathematics」に。教科名を算数・数学で統一するかは<span class="tag t-tbd">検討</span><span class="pg">P170</span>。</li>
+<li>「数学的活動」は個々の内容としては規定せず、教科全体で充実<span class="pg">P182</span>。</li>
+<li>分散学習（間をあけてくり返す）・検索練習（小テストなどで思い出す）など学習科学の知見で既習の定着を確かめる。帰納的な問題解決と教師主導の演繹的な指導を使い分ける<span class="pg">P178</span>。</li>
+</ul></div>
+
+<div class="subj"><h3 id="k-rika">理科</h3>
+<div class="chg">小中高共通で<strong>物理・化学・生物・地学の4分野</strong>に整理。小学校に分野横断の新しい内容<strong>「理科と日常生活」</strong>を新設。見方・考え方の対象を「自然や社会の事象・言説」に広げ、批判的に考察する。</div>
+<ul>
+<li><strong>課題</strong>：学校段階が上がるほど「楽しい」が減る。小学校に分野横断の内容がない。センサーなどのデジタル化が遅れている<span class="pg">P185〜186</span>。</li>
+<li>小学校は3〜6年の4年間で1つとして統合的な理解・総合的な発揮を示す。<strong>小学校の学習内容を難しくするものではない</strong>と国が周知<span class="pg">P190</span>。</li>
+<li><span class="tag t-cut">精選</span>「種子の中の養分」と「植物の発芽」を統合／水溶液を小学校で粒子モデルと関連づける／顕微鏡などの扱い方を単独で指導・評価する技能とすることを見直す／雲・太陽の動きの観察にICT併用／「電気の利用」でのプログラミングを必須にしない<span class="pg">P59〜63</span>。</li>
+<li>観察・実験は欠かせない。ただし探究的な学びを毎単元・毎時間求めるものではない。理科教育設備整備費補助金を見直す<span class="pg">P195〜196</span>。</li>
+<li>中学・高校に「科学ガイダンス」を新設<span class="pg">P191</span>。</li>
+</ul></div>
+
+<div class="subj"><h3 id="k-seikatsu">生活</h3>
+<div class="chg">AIで代わりのきかない「実感を伴う知」を育てる教科として、<strong>身体性・対象と自分・他者と自分・自己認識</strong>の4つで意義を整理。柱書（目標の冒頭に置く、全体をまとめた一文）は「身体性を伴う体験と多様な表現活動」に。</div>
+<ul>
+<li>9項目・3階層の内容構成は<strong>維持</strong><span class="pg">P209</span>。</li>
+<li><strong>動物飼育</strong>：学校での飼育を基本としつつ、<strong>借りて飼う（ホスティング）や近くの施設の動物との継続的な触れ合いも、学校での飼育と同等</strong>と明確に。魚や昆虫も可<span class="pg">P212</span>。</li>
+<li>1年で栽培だけ・2年で飼育だけ、という形も可能と示す。複数の内容を組み合わせた単元、2年間を見通した単元構成も<span class="pg">P59〜63・211</span>。</li>
+<li>生活科を結節点に、1年間を通した合科的・関連的な指導（いくつかの教科の内容を合わせたり関連付けたりする指導）を年間指導計画で見える化<span class="pg">P210</span>。</li>
+<li>評価は他教科と同じく観点別評価。学びに向かう力は個人内評価、継続的な発揮で思・判・表に「◯」<span class="pg">P214</span>。</li>
+</ul></div>
+
+<div class="subj"><h3 id="k-ongaku">音楽・図画工作</h3>
+<div class="chg">思いをもつことと工夫して表すことを一連の過程として捉え、思・判・表の範囲を広げる。<strong>音楽は「歌唱・器楽」と「音楽づくり」</strong>の区分に。図工は発想・構想から工夫して表すまでを思・判・表に。</div>
+<ul>
+<li><span class="tag t-cut">精選</span>音楽：歌唱と器楽を1つの区分に統合、知識と技能を1文に。ハ長調・イ短調など具体性の高い記述は「内容の取扱い」へ移すことを<span class="tag t-tbd">検討</span><span class="pg">P220・223</span>。</li>
+<li>音楽：様々な歌い方・楽器に応じた<strong>身体の使い方</strong>を重視。1つの教材を歌唱・器楽・合奏で使える教科書に<span class="pg">P220・223</span>。</li>
+<li>図工：<strong>鑑賞の技能</strong>（作品から特徴を見付ける、情報を読み取る）を新たに示す。「共同してつくりだす活動」は活動そのものを目的とする示し方を改める<span class="pg">P220〜223</span>。</li>
+<li>漫画・アニメ・映像などメディア芸術を、端末の基本機能で表現・鑑賞する機会を充実<span class="pg">P222</span>。</li>
+<li>評価は複数の題材をまとめて総括してよい。生成AIに表現の過程を委ねるのは不適切、知的財産の指導を充実<span class="pg">P224〜225</span>。</li>
+</ul></div>
+
+<div class="subj"><h3 id="k-katei">家庭</h3>
+<div class="chg">領域を<strong>A家族・家庭と生涯発達／B生活の経営と消費生活／C食生活／D衣生活／E住生活</strong>の5つに再編（食・衣・住の順）。消費者教育・金融経済教育を明示。</div>
+<ul>
+<li><span class="tag t-cut">精選</span>「調理の基礎」の細かい項目を1つに統合／布を用いた製作は<strong>「なぜその縫い方を用いるのか」</strong>を重視／A(1)「自分の成長と家族・家庭生活」とA(3)「家族や地域の人々との関わり」を統合／<strong>「住まいの主な働き」は高校へ移行</strong><span class="pg">P230〜231</span>。</li>
+<li><span class="tag t-new">充実</span>キャッシュレス化、リスク管理を含む家計管理（発達段階を踏まえて）<span class="pg">P230</span>。生活文化の継承を重視する学習は中学校・高等学校で扱う<span class="pg">P235</span>。</li>
+<li>課題：小中の問題解決的な学習で教師が課題を設定してしまっている<span class="pg">P227〜229</span>。</li>
+</ul></div>
+
+<div class="subj"><h3 id="k-taiiku">体育</h3>
+<div class="chg"><strong>小1〜4は「運動遊び」</strong>（遊びの要素を取り入れた学習）、<strong>小5〜中2はルール等を簡易にした「運動」</strong>、中3以降は選択。公正・協力などの指導事項は「学びに向かう力」から外し、<strong>「運動との関わり方」</strong>として知識・技能を中心に整理。</div>
+<ul>
+<li>小4までは具体的な運動のやり方ではなく、<strong>身に付けさせたい「動き」</strong>で示す。例：幅跳びと高跳び→「跳の運動」<span class="pg">P59〜63・274</span>。</li>
+<li>運動領域は<strong>2年間のまとまり</strong>で計画するのが基本。毎年すべてを行う状況をなくす<span class="pg">P274〜276</span>。</li>
+<li>「簡易」は技能の水準を下げるという意味ではない、と本文が断っている<span class="pg">P274</span>。</li>
+<li><strong>水泳</strong>：「浮き沈みしながら長く浮く」を必修とし、泳ぎ方はいずれか一方の指導も可。全員の学習機会を確保。地域のプールへの集約、民間委託も<span class="pg">P59〜63・277〜278</span>。</li>
+<li>保健：「概念」と「それに関わる原則」で統合的な理解を示す。例：感染症は病原体に感染することで起こる／要因を踏まえた予防で病気を防げる（概要資料）。地域の保健など実感しにくい内容は扱う段階を見直す<span class="pg">P59〜63</span>。</li>
+<li>暑さ対策（暑熱順化＝体を少しずつ暑さに慣らすこと・体育館の空調）、小学校の専科指導の充実<span class="pg">P277</span>。</li>
+</ul></div>
+
+<div class="subj"><h3 id="k-gaikokugo">外国語活動・外国語</h3>
+<div class="chg">「言語活動」を<strong>「コミュニケーション活動」</strong>（主に思・判・表）と<strong>「コミュニケーション活動を支える活動」</strong>（主に知・技）に再整理。国が<strong>基盤語彙リスト</strong>を作る。AIの適切な活用を学習指導要領に明記。</div>
+<ul>
+<li>AI時代に外国語を学ぶ意義：言葉・文化・コミュニケーションへの深い理解／考えが磨かれ人間関係が豊かになること<span class="pg">P282</span>。</li>
+<li>目標は5領域別ではなく3つの柱で。<strong>小中の学年ごとの目標を一律に作る義務はなくす</strong><span class="pg">P284</span>。</li>
+<li>小学校外国語科では日本語と英語の語順の違いへの気付きを促す。自分のこと・日本のこと・<strong>住んでいる地域のこと</strong>、自分の意見を言える話題を増やす<span class="pg">P285〜287</span>。</li>
+<li>CEFR（ヨーロッパ言語共通参照枠＝外国語の力を6段階で示す国際的な目安。A1はいちばん初めの段階）の目安：小学校A1程度まで<span class="pg">P287</span>。指導する語彙数は見直す（数は<span class="tag t-tbd">未定</span>）。</li>
+<li>AI翻訳を出せば済む宿題は出さない。AIとの会話練習は人どうしのコミュニケーションのための手段<span class="pg">P286</span>。</li>
+<li>評価規準例は国が示し、学校での作成は不要に<span class="pg">P289</span>。</li>
+</ul></div>
+
+<div class="subj"><h3 id="k-dotoku">特別の教科 道徳</h3>
+<div class="chg">「考え、議論する道徳」の<strong>実装</strong>。<strong>1つの教材を複数時間（翌週の2コマ目など）で扱う</strong>ために、教科書に「深める教材」を入れる。目標・内容項目の枠組み・評価・35時間は<strong>変わらない</strong>。</div>
+<ul>
+<li>「深める教材」の目安（読み物教材と合わせて35教材）：<strong>小学校低学年0・中学年4・高学年8</strong>・中学校13<span class="pg">P316</span>。</li>
+<li>問題解決的な学習で扱う「問題」を2つに絞って解説で示す：A価値の実現をめぐる葛藤（分かっていても実行が難しい）／B価値の対立をめぐる葛藤（友情と公正など）<span class="pg">P315</span>。</li>
+<li>各学年で全内容項目を扱う扱いは維持<span class="pg">P313</span>。低学年の「わがままをしないで」は文言を変えず、主体性を抑える趣旨ではないと解説で明確に<span class="pg">P311</span>。</li>
+<li><strong>チームで行う道徳授業</strong>（教師が交代で学年の学級を回る）が可能と明確に<span class="pg">P319</span>。</li>
+<li>情報モラル：炎上投稿のリポストなど単純に正誤を決めにくい問いも扱う。AIの使い方も教材で扱える<span class="pg">P318</span>。</li>
+<li>評価：記述式・大くくり・個人内評価・入試に使わない、で<strong>変わらない</strong><span class="pg">P312</span>。</li>
+</ul></div>
+
+<div class="subj"><h3 id="k-tokkatsu">特別活動</h3>
+<div class="chg">「確かな民主主義の担い手を育み、共生社会を実現する基盤」と位置付け、<strong>学級経営・生徒指導・特別支援教育の「要」</strong>に。子供の意見表明、子供主体のルールづくりを充実。評価は<strong>個人内評価＋顕著な成長に「◯」</strong>。</div>
+<ul>
+<li>3つの視点のうち「社会参画」を<strong>「社会創造」</strong>に改める<span class="pg">P356</span>。</li>
+<li>学級活動(1)アを<strong>「学級における生活づくりへの参画」</strong>に。学校の課題を学年・異学年で話し合うことも認める<span class="pg">P358</span>。</li>
+<li>学級活動(2)で<strong>自殺予防</strong>などを扱うことを内容の取扱いに明示。障害を含む多様な個性・背景の尊重も明記<span class="pg">P354</span>。</li>
+<li><strong>児童会</strong>：学校のきまりなどについて児童が提案し、教師と話し合って学校運営に関わる「意見表明」の記載を新設（最終責任は校長）。安易な多数決に流れず、納得解・暫定解をつくる<span class="pg">P359・349</span>。</li>
+<li><strong>クラブ活動</strong>：「主として4年生以上」の縛りを柔軟に（3年以上・5年以上も）。期間を集中して行う、地域の団体が担うことも可<span class="pg">P359〜360</span>。</li>
+<li>学校行事：「文化的行事」を<strong>「文化・学習発表的行事」</strong>に改称<span class="pg">P341・361</span>。</li>
+<li>合意形成と意思決定のプロセスを示す（課題設定→発散→収束→実践・振り返り）<span class="pg">P364〜365</span>。</li>
+<li>キャリア・パスポートの国の例示資料を廃止、学校による引継ぎを求めない<span class="pg">P362〜363</span>。</li>
+<li>用語：「自主的」「自発的」は原則「主体的」に統一<span class="pg">P355</span>。</li>
+</ul></div>
+
+<h2 id="seisen"><span class="no">11</span>減る・まとまる・移る内容の一覧（小学校）</h2>
+<p>「現行◯年」は今の学習指導要領での学年を補ったものです（本文には学年の記載なし）。答申（案）本文に例として書かれているものを集めました（P59〜63、各教科の章）。本文は「例示」「参考例」としており、全部の一覧ではありません。最終的には告示・解説の作成過程で具体化されます<span class="pg">P58</span>。</p>
+<div class="tbl"><table>
+<tr><th>教科</th><th>学年・内容</th><th>どう変わるか</th></tr>
+<tr><td>国語</td><td>漢字の読み書き／偏やつくり・由来</td><td>1つの事項に統合</td></tr>
+<tr><td>国語</td><td>3年 タイピング（ローマ字入力）</td><td>情報の領域が中心に（ローマ字は国語に残る）</td></tr>
+<tr><td>国語</td><td>思・判・表の過程別の事項と言語活動例</td><td>「話や文章の機能」ごとの事項にまとめる</td></tr>
+<tr><td>社会</td><td>3年 生産や販売の仕事</td><td>どちらかに重点を置いて一体的に</td></tr>
+<tr><td>社会</td><td>4年 県内の特色ある地域</td><td>地場産業と資源の保護・活用は、いずれか一方</td></tr>
+<tr><td>社会</td><td>5年 産業と情報との関わり</td><td>情報の特性は情報の領域へ。社会科は産業の役割に重点</td></tr>
+<tr><td>社会</td><td>6年 歴史上の主な事象</td><td>通史として網羅するものではないと明記</td></tr>
+<tr><td>算数</td><td>4年 億・兆</td><td>3年「万」の学習に統合</td></tr>
+<tr><td>算数</td><td>起こり得る場合（現行6年）</td><td>中学校の確率で統一的に学ぶ</td></tr>
+<tr><td>算数</td><td>柱状グラフ</td><td>中学校のヒストグラムの一部を小学校へ（移入）</td></tr>
+<tr><td>算数</td><td>正多角形とプログラミング（現行5年）</td><td>必須にしない</td></tr>
+<tr><td>算数</td><td>5年全体</td><td>過密なので他学年への振り分けも含めて重点的に精選</td></tr>
+<tr><td>算数</td><td>a・ha、帯分数</td><td>換算練習より概念理解を中心に</td></tr>
+<tr><td>算数</td><td>4年 小数</td><td>小数と分数の関係（0.2と1/5）に触れる（追加）</td></tr>
+<tr><td>理科</td><td>種子の中の養分／植物の発芽</td><td>統合</td></tr>
+<tr><td>理科</td><td>水溶液</td><td>小学校で粒子のモデルと関連づけ、中学校との重複を整理</td></tr>
+<tr><td>理科</td><td>顕微鏡などの扱い方</td><td>単独で指導・評価する技能とすることを見直す</td></tr>
+<tr><td>理科</td><td>電気の利用のプログラミング（現行6年）</td><td>必須にしない</td></tr>
+<tr><td>理科</td><td>雲・太陽の動きの観察</td><td>ICTを併用</td></tr>
+<tr><td>理科</td><td>3〜6年</td><td>分野横断の「理科と日常生活」を新設（追加）</td></tr>
+<tr><td>生活</td><td>栽培・飼育</td><td>1年で栽培だけ・2年で飼育だけも可。複数内容を組み合わせた単元</td></tr>
+<tr><td>音楽</td><td>歌唱・器楽</td><td>1つの区分に統合。知識と技能を1文に</td></tr>
+<tr><td>図工</td><td>共同してつくりだす活動</td><td>活動そのものを目的とする示し方を改める</td></tr>
+<tr><td>家庭</td><td>調理の基礎</td><td>細かい項目を1項目に統合</td></tr>
+<tr><td>家庭</td><td>布を用いた製作</td><td>個別の縫い方の習得より製作の目的を重視</td></tr>
+<tr><td>家庭</td><td>A(1)とA(3)</td><td>小学校は「自分の成長と家族や地域の人々との関わり」に整理（中学校は「自分と家族や地域の人々との関わり・協働」）</td></tr>
+<tr><td>家庭</td><td>住まいの主な働き</td><td>高校へ移行</td></tr>
+<tr><td>体育</td><td>運動領域</td><td>2年間のまとまりで計画。毎年すべてを行わない</td></tr>
+<tr><td>体育</td><td>幅跳び・高跳びなど</td><td>種目でなく「跳の運動」など動きで示す</td></tr>
+<tr><td>体育</td><td>水泳</td><td>「浮き沈みしながら長く浮く」を必修。泳ぎ方はいずれか一方も可</td></tr>
+<tr><td>外国語</td><td>社会的な話題につながる内容</td><td>「身近な事柄」等に</td></tr>
+<tr><td>道徳</td><td>読み物教材</td><td>数を精選し「深める教材」へ（中学年4・高学年8）</td></tr>
+<tr><td>総合</td><td>全体計画・評価規準</td><td>簡素に（3観点×10要素→5要素程度）</td></tr>
+<tr><td>特活</td><td>キャリア・パスポート</td><td>国の例示資料を廃止、引継ぎを求めない</td></tr>
+</table></div>
+
+<h2 id="todo"><span class="no">12</span>学校が今からやること（教務主任・管理職の目で）</h2>
+<p>答申（案）の記述から、時期ごとに整理しました。カッコ内は根拠のページです。</p>
+<h3>今すぐ（改訂を待たずにできること）</h3>
+<ol>
+<li><strong>来年度の年間計画の時数を点検する</strong>。1086コマ以上、低学年の目安（小1 956・小2 1,016・小3 1,051）を超えていないか。予備の上乗せが週2コマ分を超えていないか（P55）。</li>
+<li><strong>40週で平準化した週28コマ以下の時程を試算する</strong>。国が令和7年に示した編成例を参照（P55）。</li>
+<li><strong>「主体的に学習に取り組む態度」の材料集めを見直す</strong>。ノート提出や締切で評価する運用は、答申（案）が名指しで問題にしている（P64）。</li>
+<li><strong>学期ごとの評定確定をやめられるか、教育委員会の方針を確かめる</strong>（P72）。</li>
+<li>サキドリ研究校の<strong>追加募集（今年度中）</strong>に応じるか、教育委員会と相談する（P37）。2/19のサキドリフォーラム（オンライン）で事例を見る。</li>
+<li>キャリア・パスポートの運用を軽くする（例示資料の廃止・引継ぎ不要の方向）（P99）。</li>
+</ol>
+<h3>令和9年度（告示・周知の年）</h3>
+<ol>
+<li>告示された学習指導要領・デジタル版を読み合わせ、総則の新しい構成（授業時数の共通的事項／個に応じた学習過程／特別な配慮の位置）に合わせて教育課程の書類の枠組みを組み替える準備（P98）。</li>
+<li>令和10年度の先行実施に向けて、調整授業時数制度で<strong>どの教科を何%下げ、何に回すか</strong>を試算する（45分→40分の短縮で生むかも含めて）（P36〜37）。</li>
+<li>研究・研修等枠を全校同じ時間帯で週時程に組み込む案をつくる。その前に、業務改善で勤務時間内に研修時間が取れているかを点検する（P33）。</li>
+<li>小学校の情報の領域の研修（国が令和9年度末までに教材を用意）、担当、端末・備品を洗い出す（P265）。</li>
+<li>校内委員会の役割（重層的な支援、通級の見立て）と合理的配慮の手順を整理する（P120〜121）。</li>
+</ol>
+<h3>令和10〜11年度（先行実施の期間）</h3>
+<ol>
+<li>調整授業時数制度を使う場合：教育課程編成届に趣旨・内容・要件への適合を記載、学校Webサイトで公表、学校運営協議会の承認（P38〜39・91）。</li>
+<li>情報の領域を段階的に始める（経過措置の中身は国がこれから示す）（P81）。</li>
+<li>不登校の特別の教育課程を校内教育支援センターで使うか、教育委員会と協議（届出・2階シート・評価の「※」）（P371〜388）。</li>
+<li>令和10年度末までに示される「見取る姿」と「◯」の運用を読み合わせ、令和11年度に試行（P67）。</li>
+<li>単元の目標＝評価規準、評価課題から考える単元構想を校内研究の軸にする（P71〜73）。</li>
+</ol>
+<h3>令和12年度（小学校の全面実施）</h3>
+<ol>
+<li>新しい標準授業時数・総合的な探究の時間（2領域）・新しい評価（◯の付記）で教育課程を編成する。</li>
+<li>指導要録・通知表を新しい評価に合わせる（様式は国の通知を待つ）。</li>
+</ol>
+
+<h2 id="tbd"><span class="no">13</span>まだ決まっていないこと</h2>
+<p>答申（案）の段階で「検討」「考えられる」「今後」にとどまっているものです。告示や通知で決まります。</p>
+<ul>
+<li>情報の領域の<strong>最終的な時数</strong>（案は30・35コマ。積み上げ試算は「さらに精査が必要」）、担当者、他教科から移す内容の確定、先行実施の経過措置の中身（P81・261）。</li>
+<li>3つ目の観点の<strong>名称</strong>（「学びに向かう力・人間性」などが考えられる）、◯を付ける学年のまとまり、小学校3段階評定での◯の扱い（P65〜69）。</li>
+<li><strong>指導要録・通知表の様式</strong>（答申（案）本文に具体なし）。</li>
+<li>調整授業時数制度の上限（15%・70・35）は「制度創設当初」の値で、施行状況を見て見直す。研究・研修等枠から単なる打合せを除くか（P33・35〜37）。</li>
+<li>学校運営協議会の承認対象の例示（P39）。</li>
+<li>15%下げた時数で扱える教科書の作り方（教科書検定調査審議会で検討）（P57）。</li>
+<li>「◯学年相当」を単学年・複数学年・記載なしのどれにするか（教科ごと）。表の具体的な形（P17〜19）。</li>
+<li>デジタル学習指導要領の具体的な機能（P20）。</li>
+<li>算数の割合・比・分数の配列の具体、帯分数の扱い、教科名の統一（P170・175）。</li>
+<li>外国語の基盤語彙リストの中身と語彙数（P287）。</li>
+<li>体育の「運動との関わり方」の評価イメージ、小5以降の種目の示し方、水泳の具体（P275〜278）。</li>
+<li>道徳の「深める教材」の具体像と学習指導要領での示し方（P316〜317）。</li>
+<li>特活の学級活動(1)〜(3)の新しい項目名、児童会の合意に裁量的な時間を使う形（P358・367）。</li>
+<li>総合・特活の目標の文言（P335・356）。</li>
+<li>教職員定数改善の規模（数字なし）、拠点校の設置（P92・94）。</li>
+<li>高校の単位制の柔軟化を先行実施する年度（令和11年度か12年度）（P50）。</li>
+</ul>
+
+<h2 id="src"><span class="no">14</span>出典</h2>
+<p>すべて文部科学省・中央教育審議会の公表資料です。ページ番号は資料1-1（答申（案）本文）の本文ページです。</p>
+<ul>
+<li>教育課程部会（第138回）配付資料（令和8年12月11日）<br><a href="https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo3/004/siryo/mext_00018.html">https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo3/004/siryo/mext_00018.html</a>
+<ul>
+<li>資料1-1 答申（案）第1・2部（405ページ）<a href="https://www.mext.go.jp/content/20261211-mxt_kyoiku01-000053989_02.pdf">PDF</a></li>
+<li>資料1-2 第3部 資料編（1〜4）</li>
+<li>資料2 答申（案）【概要】<a href="https://www.mext.go.jp/content/20261211-mxt_kyoiku01-000053989_07.pdf">PDF</a></li>
+<li>参考資料1 審議まとめへの関係団体ヒアリング・意見募集の結果／参考資料2 子供への意見聴取／参考資料3 新教科・領域と各教科の関連性／参考資料4 サキドリ研究校事業</li>
+</ul></li>
+<li>教育課程企画特別部会（第24回）配付資料（令和8年12月7日）<br><a href="https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo3/101/siryo/mext_00067.html">https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo3/101/siryo/mext_00067.html</a></li>
+<li>初等中等教育分科会（第156回）開催案内（令和8年12月18日開催）<br><a href="https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo3/kaisai/1423016_00045.htm">https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo3/kaisai/1423016_00045.htm</a></li>
+<li>文部科学大臣記者会見録（令和8年12月11日）<br><a href="https://www.mext.go.jp/b_menu/daijin/detail/mext_00759.html">https://www.mext.go.jp/b_menu/daijin/detail/mext_00759.html</a></li>
+<li>報道（補助）：<a href="https://www.kyobun.co.jp/article/2026120701">教育新聞 12/7</a>／<a href="https://www.jiji.com/jc/article?k=2026120700540&g=soc&m=rss">時事通信 12/7</a>／<a href="https://news.yahoo.co.jp/articles/44aba0511f683200188ffb524aabd17663c457ed">読売新聞（Yahoo!ニュース）</a></li>
+</ul>
+
+<footer>
+<p>このページは、答申（案）の本文を読んで要約したものです。引用は短くとどめ、表現は書き手の言葉に直しています。答申（案）の段階のため、今後の会議・告示で内容が変わることがあります。確認日：2026年12月12日（土）。</p>
+</footer>
+</div>
+</body>
+</html>
