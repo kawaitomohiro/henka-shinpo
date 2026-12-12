@@ -2704,13 +2704,16 @@ function tsmall(lines){if(lines.sm)return lines.sm;const hs=lines.map(l=>l[3]).s
 function tord(lines){if(lines.ord)return lines.ord;const gt=(lines.gut||49)-1.5;const cl=i=>lines[i][0]<gt?0:1;const yk=i=>lines[i][1]-(tnorm(lines[i][4]).length<=1?1:0);
   lines.ord=lines.map((l,i)=>i).sort((x,y)=>cl(x)-cl(y)||yk(x)-yk(y)||lines[x][0]-lines[y][0]);lines.cl=cl;return lines.ord}
 const T_ITEM=/^\s*(?:[・⚫➢•]|l(?=[^\x00-\x7f]))/,T_HEAD=/^\s*(【[^】]*】\s*$|＜[^＞]*＞\s*$|[A-DＡ-Ｄ]\)|[ア-ンｱ-ﾝ][\s　]|（\d+）|\(\d+\)|\d{1,3}\s*$|[⚫➢•]\s*$)/;
-function trefine(lines,r){
+function trefine(lines,r,ctx){
   const SM=tsmall(lines);
   r=[...new Set(r)].filter(i=>!T_HEAD.test(lines[i][4])&&!SM[i]);
   if(!r.length)return [];
   const ord=tord(lines),cl=lines.cl,pos=new Map(ord.map((x,k)=>[x,k]));
   r.sort((x,y)=>pos.get(x)-pos.get(y));
   const hc=cl(r[0]);r=r.filter(i=>cl(i)===hc);
+  // 箇条の切れ目をまたいでいたら、この資料の文にいちばん合う箇条だけ残す
+  if(ctx){const segs=[[]];r.forEach((i,k)=>{if(k>0&&T_ITEM.test(lines[i][4]))segs.push([]);segs[segs.length-1].push(i)});
+    if(segs.length>1){const CB=tbig(ctx);const sc=s=>{const b=tbig(s.map(i=>lines[i][4]).join(''));let c=0;b.forEach(x=>{if(CB.has(x))c++});return c};segs.sort((x,y)=>sc(y)-sc(x));r=segs[0]}}
   // 項目のはじめまで戻す（前の行が文の終わりならそこで止める）
   let f=pos.get(r[0]);
   for(let k=0;k<3&&!T_ITEM.test(lines[ord[f]][4])&&!/。/.test(lines[ord[f]][4]);k++){const q=ord[f-1];if(q==null||cl(q)!==hc||SM[q]||T_HEAD.test(lines[q][4])||/。\s*$/.test(lines[q][4])||Math.abs(lines[q][1]-lines[ord[f]][1])>6)break;f--}
@@ -2723,10 +2726,10 @@ function trefine(lines,r){
 }
 function tmatch(lines,ctx){
   if(!lines||!lines.length)return [];
-  const r=trefine(lines,tmatch1(lines,ctx));if(r.length)return r;
+  const r=trefine(lines,tmatch1(lines,ctx),ctx);if(r.length)return r;
   // 長い文は1文ずつ照らす（はっきり一致するものだけ）
   const ss=ctx.split(/[。／→]/).filter(s=>tnorm(s).length>=12);
-  if(ss.length>1){for(const s of ss){const e=texact(lines,s);if(e){const x=trefine(lines,e);if(x.length)return x}}}
+  if(ss.length>1){for(const s of ss){const e=texact(lines,s);if(e){const x=trefine(lines,e,s);if(x.length)return x}}}
   return [];
 }
 function tmatch1(lines,ctx){
@@ -2735,7 +2738,7 @@ function tmatch1(lines,ctx){
   const C=[...tbig(ctx)].filter(b=>!/^[ぁ-ん]{2}$/.test(b));
   if(C.length<3)return [];
   const W=new Map();let tw=0;for(const b of C){const w=Math.log((N+1)/((df.get(b)||0)+.5));W.set(b,w);tw+=w}
-  const SM=tsmall(lines);const LB=lines.map((l,i)=>SM[i]?new Set():tbig(l[4]));
+  const SM=tsmall(lines);const LB=lines.map((l,i)=>SM[i]?new Set():tbig(l[4]+(lines[i+1]&&!SM[i+1]?tnorm(lines[i+1][4]).slice(0,1):'')));
   const near=(i,j)=>Math.abs(lines[i][0]-lines[j][0])<10&&Math.abs(lines[i][1]-lines[j][1])<8;
   let best=null,bs=0,bs2=0;
   for(let i=0;i<lines.length;i++){
