@@ -1528,6 +1528,9 @@ body.hasmini .toast{bottom:80px}
 
 #rq::after,#rqg::after,#rq2::after,#again::after,#mtb::after,#mtf::after,#mtp::after,[data-replay]::after,[data-dsr]::after{content:none!important}
 
+@keyframes qflash{0%,60%{box-shadow:0 0 0 4px var(--blue)}100%{box-shadow:0 0 0 0 transparent}}
+.qz.qflash{animation:qflash 1.4s ease-out}
+
 </style>
 </head>
 <body>
@@ -1678,7 +1681,7 @@ k_kokugo:{g:'国',title:'国語',tag:'3・4年は各9コマ減、5・6年は各6
  links:[['tangen','読む・書く・話すを1本の線で'],['joho','ローマ字入力は情報の領域へ'],['ai','国語とAI'],['chosei','新聞の読み比べに時間を回す']]},
 k_shakai:{g:'社',title:'社会',tag:'3〜6年で計13コマ減',grades:[3,4,5,6],one:'用語を覚える授業から、<b>ほかの場面でも使える「考え方（概念）」をつかむ</b>授業へ。',
  before:['6年の歴史で人物と出来事を全部','3年の生産と販売を両方しっかり','4年は特色ある地域を3つ'],
- after:['6年の歴史は「通史として網羅しない」<span class="pg">P157</span>','3年は生産か販売のどちらかに重点','4年の3つの地域のうち、地場産業と資源の保護・活用はどちらか一方に','5年「産業と情報」の情報の特性は情報の領域へ'],
+ after:['6年の歴史は「通史として網羅しない」<span class="pg">P157</span>','3年は生産か販売のどちらかに重点<span class="pg">P157</span>','4年の3つの地域のうち、地場産業と資源の保護・活用はどちらか一方に<span class="pg">P157</span>','5年「産業と情報」の情報の特性は情報の領域へ'],
  ex:{t:'6年 歴史を問いで貫く',s:[['これまで','縄文から順に1時間ずつ。テストは用語の穴埋め'],['これから','学習指導要領に示す内容は扱ったうえで、細かく網羅せず、問いに沿って重点を置く時代を決める'],['問いの例','「人々はどうやって国をまとめてきたのか」'],['まとめ','「今の日本で、国をまとめるのに大事なことは？」を根拠をもって書く']]},
  more:'考える力に「自分の考えを批判的に見直す力」が加わる<span class="pg">P152〜153</span>。主権者教育：模擬選挙・模擬議会、選挙管理委員会との連携。10代の投票率は43.45%<span class="pg">P149・161〜162</span>。防災、生成AIの社会への影響、金融経済などの扱いを見直す・充実させる（小中高全体。今も扱っているものを含む）<span class="pg">P160</span>。',
  links:[['seisen','歴史は網羅しない'],['joho','情報の特性は情報の領域へ'],['k_tokkatsu','児童会と主権者教育']]},
@@ -2625,7 +2628,7 @@ function viewQuiz(){
     const c=document.getElementById('q'+i),top=c?c.getBoundingClientRect().top:0;viewQuiz();const c2=document.getElementById('q'+i);if(c2){scrollBy(0,c2.getBoundingClientRect().top-top);const e=c2.querySelector('.qe');if(e){const r=e.getBoundingClientRect(),bb=document.getElementById('backbar'),lim=innerHeight-(document.body.classList.contains('hasbar')&&bb?bb.offsetHeight:0)-12;if(r.top>lim-60)scrollBy({top:Math.min(r.bottom-lim,r.top-((parseInt(getComputedStyle(document.documentElement).getPropertyValue('--barh'))||60)+70)),behavior:'smooth'})}}}));
   app.querySelectorAll('[data-re]').forEach(b=>b.onclick=()=>{const i=+b.dataset.re;qRetry.add(i);qKeep.add(i);const c=document.getElementById('q'+i),top=c?c.getBoundingClientRect().top:0;viewQuiz();const c2=document.getElementById('q'+i);if(c2)scrollBy(0,c2.getBoundingClientRect().top-top)});
   app.querySelectorAll('[data-qm]').forEach(b=>b.onclick=()=>{qMode=b.dataset.qm;try{sessionStorage.setItem('cn_qmode',qMode)}catch(e){}qKeep=new Set();qRetry=new Set();if(qMode==='rand')qSet=null;viewQuiz();const h=app.querySelector('.qmode');if(h){const qb=app.querySelector('.qbar');scrollTo(0,h.getBoundingClientRect().top+scrollY-(parseInt(getComputedStyle(document.documentElement).getPropertyValue('--barh'))||60)-(qb?qb.offsetHeight:0)-14)}});
-  app.querySelectorAll('[data-nx]').forEach(b=>b.onclick=()=>{const cs=[...app.querySelectorAll('.qz')],me=b.closest('.qz'),my=me.getBoundingClientRect().top;const c=cs.find((x,k)=>k>=+b.dataset.nx&&x.getBoundingClientRect().top>my+20);if(!c)return;const qb=app.querySelector('.qbar');const off=(parseInt(getComputedStyle(document.documentElement).getPropertyValue('--barh'))||60)+(qb?qb.offsetHeight:0)+14;scrollTo({top:c.getBoundingClientRect().top+scrollY-off,behavior:'smooth'})});
+  app.querySelectorAll('[data-nx]').forEach(b=>b.onclick=()=>{const cs=[...app.querySelectorAll('.qz')],me=b.closest('.qz'),my=me.getBoundingClientRect().top;const c=cs[+b.dataset.nx];if(!c)return;const ct=c.getBoundingClientRect().top;if(Math.abs(ct-my)<20){c.classList.remove('qflash');void c.offsetWidth;c.classList.add('qflash');const f=c.querySelector('.op button');if(f)f.focus({preventScroll:true});return}const qb=app.querySelector('.qbar');const off=(parseInt(getComputedStyle(document.documentElement).getPropertyValue('--barh'))||60)+(qb?qb.offsetHeight:0)+14;scrollTo({top:c.getBoundingClientRect().top+scrollY-off,behavior:'smooth'})});
   const rq=document.getElementById('rq');if(rq)rq.onclick=()=>{rq.outerHTML='<span class="qconf">本当に消しますか？ <button class="btn w" id="rqy">消す</button> <button class="btn" id="rqn">やめる</button></span>';
     document.getElementById('rqy').onclick=()=>{qa={};qsave();qMode='all';qRetry=new Set();try{sessionStorage.setItem('cn_qmode','all')}catch(e){}viewQuiz();scrollTo(0,0)};document.getElementById('rqn').onclick=()=>viewQuiz()};
   const rqg=document.getElementById('rqg');if(rqg)rqg.onclick=()=>{rqg.outerHTML=`<span class="qconf">ここに出ている問題のうち、答えた${L.filter(i=>qa[i]!==undefined).length}問の答えを消しますか？ <button class="btn w" id="rgy">消す</button> <button class="btn" id="rgn">やめる</button></span>`;
@@ -2980,7 +2983,7 @@ function texact(lines,ctx){
 let TV=null,TLOAD=null;
 function tload(){if(window.TLINES)return Promise.resolve();if(TLOAD)return TLOAD;
   TLOAD=new Promise(res=>{const s=document.createElement('script');s.src=TDIR+'lines.js?v=3';s.onload=()=>{for(const k in (window.TGUT||{}))if(TLINES[k])TLINES[k].gut=TGUT[k];res()};s.onerror=()=>res();document.head.appendChild(s)});return TLOAD}
-function topen(p,grp,ctx,sp){
+function topen(p,grp,ctx,sp,fromBtn){
   if(!TV){TV=document.createElement('div');TV.className='tv';TV.setAttribute('role','dialog');TV.setAttribute('aria-modal','true');
     TV.innerHTML=`<div class="tvbg" data-tvx></div><section class="tvp" aria-label="答申（案）の本文">
      <header class="tvh"><div class="tvt"><small>答申（案）の本文をそのまま見る</small><b>P<span class="tvn"></span></b></div>
@@ -2994,7 +2997,7 @@ function topen(p,grp,ctx,sp){
     TV.querySelector('.tvz').onclick=()=>{TV.classList.toggle('zoom');TV.querySelector('.tvz').textContent=TV.classList.contains('zoom')?'元の大きさ':'拡大';tscroll()};
     document.addEventListener('keydown',e=>{if(e.key==='Escape'&&TV.classList.contains('on'))tclose()});
   }
-  TV.grp=grp&&grp.length?grp:[p];TV.ctx=ctx;TV.sp=(sp===undefined||isNaN(sp))?null:sp;if(TV.sp&&!TV.grp.includes(TV.sp))TV.grp=TV.grp.concat(TV.sp).sort((x,y)=>x-y);if(TV.sp&&TV.grp.includes(TV.sp))p=TV.sp;
+  TV.grp=grp&&grp.length?grp:[p];TV.ctx=ctx;TV.sp=(sp===undefined||isNaN(sp))?null:sp;if(TV.sp&&!TV.grp.includes(TV.sp))TV.grp=TV.grp.concat(TV.sp).sort((x,y)=>x-y);if(TV.sp&&TV.grp.includes(TV.sp)&&fromBtn)p=TV.sp;
   if(!TV.classList.contains('on')){try{history.pushState({seq:curS,tv:1},'')}catch(e){}}
   TV.classList.add('on');document.body.classList.add('tvon');
   tshow(p);
@@ -3032,7 +3035,8 @@ document.addEventListener('click',e=>{
   if(e.metaKey||e.ctrlKey||e.shiftKey)return;
   e.preventDefault();e.stopPropagation();
   const spe=a.closest('[data-sp]');
-  topen(+a.dataset.p,(a.dataset.g||'').split(',').filter(Boolean).map(Number),tctx(a),spe?+spe.dataset.sp:undefined);TV.from=a;
+  const fromBtn=!!e.target.closest('.qsrcb')&&!e.target.closest('a.tref');
+  topen(+a.dataset.p,(a.dataset.g||'').split(',').filter(Boolean).map(Number),tctx(a),spe?+spe.dataset.sp:undefined,fromBtn);TV.from=a;
 },true);
 
 // ===== 見ていた画面に戻る（履歴） =====
